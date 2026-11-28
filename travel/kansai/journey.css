@@ -310,3 +310,10 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 .trip-highlights .highlight{display:flex;flex-direction:column;align-items:stretch}
 .trip-highlights .highlight-title{padding-bottom:6px}
 .trip-highlights img[alt*="怀斯"]{object-fit:cover;object-position:50% 55%}
+.burger-guide{border:1px solid var(--line);border-radius:10px;padding:18px;margin:20px 0;background:#fff8ed}
+.burger-guide>summary{font-weight:750;cursor:pointer;line-height:1.6}
+.burger-guide>p{margin:12px 0 18px}
+.burger-additions{border-top:1px solid var(--line);margin-top:22px;padding-top:20px}
+.burger-additions>h4{font-size:1.1rem;margin-bottom:8px}
+.burger-additions>p{margin-bottom:14px}
+.burger-fit{font-size:.94rem;font-weight:650;color:var(--rust);margin:10px 0}
