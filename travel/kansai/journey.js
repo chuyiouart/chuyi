@@ -4,13 +4,17 @@ const get = (id) => document.getElementById(id);
 const html = (text = "") => String(text).replace(/[&<>"']/g, (ch) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 })[ch]);
-const tabs = {plan:"行程", map:"地图与路线", shop:"购物清单", art:"画展与活动", pictures:"参考图"};
+const tabs = {plan:"行程", food:"餐食", map:"真实地图", shop:"购物清单", art:"画展与活动", pictures:"参考图"};
 const allowed = new Set(Object.keys(tabs));
 const params = new URLSearchParams(location.search);
 const fragment = new URLSearchParams(location.hash.slice(1));
-const secret = fragment.get("key") || "";
+let secret = fragment.get("key") || "";
+if(!secret){try{secret=localStorage.getItem("kansai-travel:device-access:v1")||"";}catch{}}
 let selectedView = allowed.has(params.get("view")) ? params.get("view") : "plan";
-let selectedDay = "all";
+let selectedDay = /^[0-7]$/.test(params.get("day")) ? params.get("day") : "all";
+let openMeal = params.get("meal") || "";
+let selectedMapArea=params.get("area") || "umeda";
+let selectedMapId=params.get("place") || "";
 let data;
 
 function picture(file, cssClass = "", eager = false) {
@@ -24,16 +28,26 @@ function picture(file, cssClass = "", eager = false) {
 }
 
 function coverImage() {
-  const cover = data.gallery.find((photo) => photo.role === "cover");
+  const cover = data.gallery.find((photo) => photo.role === "ayao-cover") || data.gallery.find((photo) => photo.role === "cover");
   get("cover-art").innerHTML = cover ? `<img src="${html(cover.embedded || `./assets/${cover.file}`)}" alt="${html(cover.title)}" width="${cover.width}" height="${cover.height}" fetchpriority="high"><figcaption>${html(cover.credit)}</figcaption>` : "";
   get("cover-art").hidden = !cover;
+}
+
+function uiIcon(view){
+ const atlas=data.gallery.find(p=>p.role==="ayao-icons");
+ if(!atlas)return "";
+ const i=({plan:0,food:1,map:2,shop:3,art:4,pictures:6})[view]||0;
+ return `<span class="ui-icon" aria-hidden="true" style="background-image:url('${html(atlas.embedded||`./assets/${atlas.file}`)}');background-position:${(i%4)*100/3}% ${Math.floor(i/4)*100}%"></span>`;
 }
 
 function tripHighlights() {
   const highlights = [
     {day:0, file:"kyoto-night.webp", text:"京都 · 清水寺夜游"},
-    {day:3, file:"uji-koshoji.webp", text:"宇治 · 红叶与任天堂"},
-    {day:5, file:"sky-tree.webp", text:"大阪 · 梅田圣诞市集"}
+    {day:1, file:"otagi-rakan.webp", text:"岚山 · 爱宕念佛寺"},
+    {day:2, file:"nara-deer.webp", text:"奈良 · 小鹿〔暂定〕"},
+    {day:3, file:"nintendo-entrance.webp", text:"任天堂博物馆 · 已购票"},
+    {day:5, file:"sky-tree.webp", text:"梅田 · 圣诞市集"},
+    {day:6, file:"wyeth-preview.webp", text:"怀斯画展 · 已排／待购票"}
   ];
   return `<div class="trip-highlights" aria-label="旅行亮点">${highlights.map(({day,file,text}) => {
     const photo = data.gallery.find((item) => item.file === file);
@@ -45,7 +59,7 @@ function tripHighlights() {
 
 function action(url, label) {
   if (!url || !/^https:\/\/|^\.\/assets\//.test(url)) return "";
-  return `<a class="action" href="${html(url)}" target="_blank" rel="noopener noreferrer">${html(label)} ↗</a>`;
+  return `<a class="action" href="${html(url)}" target="_blank" rel="noopener noreferrer">${html(label)}</a>`;
 }
 
 function google(query) {
@@ -81,7 +95,7 @@ function period(day, key, label) {
 }
 
 function overview() {
-  return `<div class="overview"><div class="overview-row head"><span>日期 / 住宿</span><span>上午 — 午饭</span><span>下午 · 13:30—18:00</span><span>晚上</span></div>${data.days.map((day,i) => `<article class="overview-row"><div><button class="daynum" data-day="${i}" aria-label="查看${html(day.short)}详情">${html(day.short)} ${html(day.week)}</button><p class="small">${html(day.city)}</p><p class="soft small">${html(day.hotel)}</p></div>${period(day,"am","上午 — 午饭")}${period(day,"pm","下午")}${period(day,"night","晚上")}</article>`).join("")}</div>`;
+  return `<div class="overview"><div class="overview-row head"><span>日期 / 住宿</span><span>上午 — 午饭</span><span>下午 · 13:30—18:00</span><span>晚上</span></div>${data.days.map((day,i) => `<article class="overview-row"><div><button class="daynum" data-day="${i}" aria-label="查看${html(day.short)}详情">${html(day.short)} ${html(day.week)}</button><p class="small">${html(day.city)}</p><p class="soft small">${html(day.hotel)}</p><button class="meal-jump" data-food-day="${i}">午晚餐 · 各3选</button></div>${period(day,"am","上午 — 午饭")}${period(day,"pm","下午")}${period(day,"night","晚上")}</article>`).join("")}</div>`;
 }
 
 function eventRow(event) {
@@ -95,7 +109,32 @@ function plan() {
   if (selectedDay === "all") return header + tripHighlights() + dayPicker() + overview();
   const day = data.days[Number(selectedDay)];
   const transit = data.transport.find((item) => item.day === day.short);
-  return header + dayPicker() + title(`${day.short} ${day.week} · ${day.theme}`, `住宿  ${day.hotel}`) + (transit ? transitPanel(transit, true) : "") + `<div class="split day-split"><ol class="timeline">${day.events.map(eventRow).join("")}</ol><aside class="day-aside">${(day.photos || []).map((file) => picture(file,"day-photo")).join("")}<div class="notes"><h3>当天备注</h3><ul>${day.notes.map(([name, note]) => `<li><strong>${html(name)}</strong><p class="small">${html(note)}</p></li>`).join("")}</ul></div></aside></div>`;
+  return header + dayPicker() + title(`${day.short} ${day.week} · ${day.theme}`, `住宿  ${day.hotel}`) + (transit ? transitPanel(transit, true) : "") + `<div class="split day-split"><ol class="timeline">${day.events.map(eventRow).join("")}</ol><aside class="day-aside">${(day.photos || []).map((file) => picture(file,"day-photo")).join("")}<div class="notes"><h3>当天备注</h3><ul>${day.notes.map(([name, note]) => `<li><strong>${html(name)}</strong><p class="small">${html(note)}</p></li>`).join("")}</ul></div></aside></div><div class="day-dining"><h3>当天午餐与晚餐</h3><p class="soft">每餐三个原有选择，部分餐次另有汉堡加选；点开查看照片、楼层、营业时间与菜单。</p>${data.dining.meals.filter(m=>m.day===Number(selectedDay)).map(m=>mealBlock(m,false)).join("")}</div>`;
+}
+
+function restaurantCard(id, meal, index) {
+  const place = data.dining.restaurants.find(r=>r.id===id);
+  const nav = `https://www.google.com/maps/dir/?${new URLSearchParams({api:"1",destination:place.query})}`;
+  const label = meal.burgerOnly ? "和牛汉堡加选 · 未订座" : meal.birthday ? "生日晚餐候选" : meal.planned===id ? "原定午餐 · 未订座" : index===0 ? "顺路建议" : "备选";
+  return `<article class="restaurant-card" data-restaurant="${html(id)}">${picture(place.photo,"food-photo")}<div class="restaurant-body">${statusTag(label)}<h4>${html(place.name)}</h4><p class="restaurant-jp" lang="ja">${html(place.jp)}</p><p class="food-budget">${html(place.budget)}</p>${place.familyBudget ? `<p class="small">${html(place.familyBudget)}</p>` : ""}<p class="food-order">${html(place.dishes)}</p>${place.tripFit ? `<p class="burger-fit">${html(place.tripFit)}</p>` : ""}<dl class="food-facts"><div><dt>楼层</dt><dd>${html(place.floor)}</dd></div><div><dt>营业</dt><dd>${html(place.hours)}</dd></div><div><dt>找店</dt><dd>${html(place.find)}</dd></div></dl>${place.note ? `<p class="restaurant-note">${html(place.note)}</p>` : ""}${addLinks(action(nav,"导航去这里"),action(place.menu,place.menuLabel || "查看菜单"),action(place.campaign,"联名菜单"),action(place.booking,"查看预约"))}${place.menuNote ? `<p class="small soft menu-note">${html(place.menuNote)}</p>`:""}<details class="food-source"><summary>营业信息来源</summary>${action(place.source,"门店官方资料")}<p class="small soft">整理于${html(place.checked || data.dining.checked)}，未公开的最后点餐或楼层细节以店内公告为准。</p></details></div></article>`;
+}
+
+function mealBlock(meal, expanded) {
+  const places=meal.options.map(id=>data.dining.restaurants.find(r=>r.id===id));
+  const cover=data.gallery.find(p=>p.file===places[0].photo);
+  const day=data.days[meal.day];
+  const image=cover ? `<img class="meal-cover" src="${html(cover.embedded || `./assets/${cover.file}`)}" alt="${html(cover.title)}" width="${cover.width}" height="${cover.height}" loading="lazy">` : "";
+  return `<details class="meal-section ${meal.birthday ? "birthday-meal" : ""}" id="meal-${html(meal.id)}" ${expanded || openMeal===meal.id ? "open" : ""}><summary>${image}<span class="meal-summary"><span class="meal-kicker">${html(day.short)} ${html(day.week)} · ${meal.slot==="lunch"?"午餐":"晚餐"} · ${html(meal.time)}</span><strong>${html(meal.title)}</strong><span class="meal-area">${html(meal.area)} · ${html(meal.status)}</span><span class="meal-options">${places.map(p=>html(p.name.split(" · ")[0])).join(" / ")}${meal.additionalOptions?.length ? " · ＋和牛汉堡加选" : ""}</span><span class="meal-hint">查看三个选择${meal.additionalOptions?.length ? "与汉堡加选" : ""}及找店信息</span></span><span class="meal-toggle" aria-hidden="true">＋</span></summary><div class="meal-expanded"><p class="meal-route">${html(meal.note)}</p><div class="restaurant-grid">${meal.options.map((id,index)=>restaurantCard(id,meal,index)).join("")}</div>${meal.additionalOptions?.length ? `<section class="burger-additions"><h4>沿路和牛汉堡 · 这顿也可选</h4><p class="small soft">从以下加选或上面三家中选一家即可，无需再加吃一顿。均未订座。</p><div class="restaurant-grid">${meal.additionalOptions.map((id,index)=>restaurantCard(id,{burgerOnly:true},index)).join("")}</div></section>` : ""}</div></details>`;
+}
+
+function burgerGuide(){
+ if(selectedDay!=="all")return "";
+ return `<details class="burger-guide"><summary>和牛汉堡 · 三家顺路加选＋一家京都特色备选</summary><p class="small soft">按你喜欢的纯肉和牛汉堡方向筛选。11/30京都站前、12/3心斋桥、12/4梅田已放到对应餐次；两家Wagyu to Worldwide是同品牌，择一即可。DRAGON BURGER日期未定，周三休息。生日晚餐保留原来三个选择。</p><div class="restaurant-grid">${data.dining.burgerIds.map((id,index)=>restaurantCard(id,{burgerOnly:true},index)).join("")}</div></details>`;
+}
+
+function food() {
+  const meals=data.dining.meals.filter(m=>selectedDay==="all" || m.day===Number(selectedDay));
+  return title("沿途好好吃饭", "每餐三个原有选择，另有顺路和牛汉堡加选。照片、楼层与导航都在一起。") + `<div class="food-intro"><div><span class="eyebrow">THE TABLE · KANSAI</span><h3>一天两顿，顺路坐下来</h3><p>逛店、看展、赏枫之间，把吃饭和休息留出来。生日那一晚，三个选择都保留。</p><button data-food-day="2">看生日晚餐</button></div><div class="food-stats"><strong>8天 · 16餐</strong><span>48个基础候选位置 · 3餐汉堡加选</span><span>实景与菜品参考图</span></div></div>` + dayPicker() + `<p class="food-guide-note">${html(data.dining.intro)} <span>更新 ${html(data.dining.checked)}</span></p>${burgerGuide()}<div class="meal-list">${meals.map(m=>mealBlock(m,selectedDay!=="all")).join("")}</div>`;
 }
 
 function hotelPanel() {
@@ -111,44 +150,26 @@ function savedPanel() {
   return `<h3 class="subhead">你的收藏 · 顺路安排</h3><p class="small soft">从已保存的关西地点中选出与行程同区的店和景点，备选按体力选逛。</p><div class="entries saved-entries">${data.savedStops.map((place) => `<article class="entry"><p class="small soft">${html(place.area)} · ${html(place.day)}</p><h4>${html(place.name)}</h4><p class="small">${html(place.note)}</p>${addLinks(action(google(place.query),"地图定位"))}</article>`).join("")}</div>`;
 }
 
-function paintMap(stage, section) {
-  const canvas = stage.querySelector("canvas");
-  const context = canvas.getContext("2d");
-  const w = canvas.width = 660;
-  const h = canvas.height = 470;
-  context.strokeStyle = "#d3ddce";
-  context.lineWidth = 1;
-  for (let x = 30; x < w; x += 40) {
-    context.beginPath(); context.moveTo(x,0); context.lineTo(x,h); context.stroke();
-  }
-  for (let y = 30; y < h; y += 40) {
-    context.beginPath(); context.moveTo(0,y); context.lineTo(w,y); context.stroke();
-  }
-  for (const line of section.lines) {
-    context.strokeStyle = line === section.lines[0] ? "#527e69" : "#b16a50";
-    context.lineWidth = 3;
-    context.setLineDash([7,6]);
-    context.beginPath();
-    line.forEach((i,j) => {
-      const point = section.points[i];
-      context[j ? "lineTo" : "moveTo"](w*point.x/100,h*point.y/100);
-    });
-    context.stroke();
-  }
+function embeddedGoogle(query){return `https://www.google.com/maps?${new URLSearchParams({q:query,output:"embed",hl:"zh-CN"})}`;}
+function mapContent(){
+ const guide=data.placeGuide;
+ const area=guide.areas.find(a=>a.id===selectedMapArea)||guide.areas[0];
+ selectedMapArea=area.id;
+ const points=guide.places.filter(p=>area.id==="all"||p.area===area.id);
+ const current=points.find(p=>p.id===selectedMapId);
+ const query=current?.query||area.query;
+ const frame=current?embeddedGoogle(query):(area.embed||embeddedGoogle(query));
+ return `<div class="map-controls"><label>选择区域<select data-map-area aria-label="地图区域">${guide.areas.map(a=>`<option value="${html(a.id)}" ${a.id===area.id?"selected":""}>${html(a.name)}</option>`).join("")}</select></label><p>${html(area.note)}</p><span class="map-count">${points.length} 个地点</span></div><div class="real-map-layout"><div class="real-map-main"><div class="real-map-caption"><div><span class="eyebrow">GOOGLE MAPS · LIVE</span><h3>${html(current?.name||area.name)}</h3></div>${action(google(query),"打开Google地图")}</div><iframe class="real-map-frame" title="Google地图 · ${html(current?.name||area.name)}" src="${html(frame)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="real-map-detail" aria-live="polite"><p>${html(current?.floor||"可在地图中缩放、移动、查看街道与车站。")}</p>${current?`<p lang="ja" class="small soft">${html(current.jp)}</p><p class="small">${html(current.note)}</p>${current.hours?`<p class="small">营业 ${html(current.hours)}</p>`:""}${current.budget?`<p class="small">预算 ${html(current.budget)}／人</p>`:""}${addLinks(action(`https://www.google.com/maps/dir/?${new URLSearchParams({api:"1",destination:current.query})}`,"从当前位置导航"),action(current.source,"地点官方资料"))}`:""}<p class="map-network-note">真实地图需要联网。离线时仍可查看右侧地点名、楼层和保存的行程；恢复网络后打开Google地图导航。</p></div></div><div class="map-place-list" aria-label="${html(area.name)}地点索引">${points.map(p=>`<article class="map-place ${current?.id===p.id?"is-selected":""}"><div class="map-place-heading"><span class="small soft">${html(p.kind)}</span><button data-map-preview="${html(p.id)}" aria-label="在地图预览${html(p.name)}" aria-pressed="${current?.id===p.id}">地图预览</button></div><a class="map-place-name" href="${html(google(p.query))}" target="_blank" rel="noopener noreferrer">${html(p.name)}</a><p class="small soft" lang="ja">${html(p.jp)}</p>${p.floor?`<p class="map-floor">${html(p.floor)}</p>`:""}</article>`).join("")}</div></div>`;
 }
-
-function showPlace(panel, group, index) {
-  const place = data.maps[group].points[index];
-  panel.querySelectorAll("[data-pin]").forEach((button) => button.setAttribute("aria-pressed", String(Number(button.dataset.pin) === index)));
-  panel.querySelector(".place-readout").innerHTML = `<h3>${html(place.cn)}</h3><p class="soft">${html(place.jp || place.query)}</p>${place.floor ? `<p>${html(place.floor)}</p>` : ""}${place.detail ? `<p class="small">${html(place.detail)}</p>` : ""}${place.lat ? `<p class="coordinates small">${place.lat.toFixed(5)}, ${place.lon.toFixed(5)} · 约略点位</p>` : ""}${addLinks(action(google(place.query),"Google Maps"),action(place.url,"官网"))}`;
+function mapLocationState(){
+ const url=new URL(location.href);
+ url.searchParams.set("area",selectedMapArea);
+ if(selectedMapId)url.searchParams.set("place",selectedMapId);else url.searchParams.delete("place");
+ history.replaceState(null,"",url);
 }
-
-function mapPanel(section, group) {
-  return `<div class="map-panel" data-map="${group}"><h3>${html(section.name)}</h3><p class="small soft">${html(section.description)}</p><div class="map-stage"><canvas aria-hidden="true"></canvas>${section.points.map((p,i) => `<button aria-label="${html(p.cn)}" data-pin="${i}" style="left:${p.x}%;top:${p.y}%">${i+1}</button>`).join("")}</div><div class="map-key">${section.points.map((p,i) => `<button data-pin="${i}">${i+1} · ${html(p.short || p.cn)}</button>`).join("")}</div><div class="place-readout" aria-live="polite"></div></div>`;
-}
-
+function refreshMap(){get("map-explorer").innerHTML=mapContent();mapLocationState();}
 function maps() {
-  return title("地图与路线", "交通按日本时间列出。票价为每人单程，出租车按车辆计。步行距离和候车时间是规划估算。") + hotelPanel() + `<h3 class="subhead">每日分段交通</h3><p class="small soft transit-caveat">车次为截至11月18日可查的候选。出发当天请用站内屏和运营方时刻表确认。</p>${data.transport.map(route => transitPanel(route)).join("")}<h3 class="subhead">方位图</h3><div class="map-grid">${data.maps.map(mapPanel).join("")}</div>` + savedPanel();
+ return title("真实地图，照着走", "地点名直接跳转Google地图；“地图预览”在本页查看。楼层和入口单独标明。")+`<p class="map-intro">${html(data.placeGuide.note)}</p><section id="map-explorer">${mapContent()}</section>`+`<details class="map-hotel-details"><summary>京都住处与定位截图</summary>${hotelPanel()}</details><h3 class="subhead">每天怎么走</h3><p class="small soft transit-caveat">以下为分段交通、单程票价与步行估算。所列车次按11月18日资料整理，当天核对站内屏与运营方时刻表。</p>${data.transport.map(route=>transitPanel(route)).join("")}`;
 }
 
 function checked(key) {
@@ -158,8 +179,10 @@ function checked(key) {
 
 function shops() {
   const checklist = data.shopping.map((item) => `<label><input type="checkbox" data-check="${html(item.id)}" ${checked(item.id) ? "checked" : ""}><span><strong>${html(item.title)}</strong><br><span class="small soft">${html(item.detail)}</span></span></label>`).join("");
-  const stores = data.stores.map((store) => `<article class="entry">${picture(store.photo,"entry-photo")}<h3>${html(store.cn)}</h3><p class="small soft">${html(store.jp)} · ${html(store.en)}</p><p><strong>${html(store.floor)}</strong></p><p class="small">${html(store.find)}</p>${store.ask ? `<details><summary>给店员看的日文</summary><p>${html(store.ask)}</p></details>` : ""}${addLinks(action(google(store.query),"地图定位"),action(store.source,"官网"))}</article>`).join("");
-  return title("购物清单", "勾选记录保存在当前浏览器。Apple TV 和望远镜以当天库存为准。") + `<div class="split"><div><h3>要买 / 要看</h3><div class="checklist">${checklist}</div>${action("https://www.yodobashi.com/product/100000001010266130/","Apple TV 商品页")}</div><aside class="notes"><h3>跟店员说</h3><p lang="ja">デッサン用のペン型消しゴムと消しゴム鉛筆を探しています。</p><p class="small">我在找素描用的笔式橡皮和橡皮铅笔。</p></aside></div><h3 class="subhead">梅田目标商店</h3><div class="entries">${stores}</div>`;
+  const storeCard = (store) => `<article class="entry">${picture(store.photo,"entry-photo")}<h3>${html(store.cn)}</h3><p class="small soft">${html(store.jp)} · ${html(store.en)}</p><p><strong>${html(store.floor)}</strong></p>${store.plan ? `<p>${statusTag(store.status)} ${html(store.plan)}</p>` : ""}${store.hours ? `<p class="small">营业：${html(store.hours)}</p>` : ""}<p class="small">${html(store.find)}</p>${store.ask ? `<details><summary>给店员看的日文</summary><p>${html(store.ask)}</p></details>` : ""}${addLinks(action(google(store.query),"地图定位"),action(store.source,"官网"),action(store.secondarySource,"品牌／门店补充资料"))}</article>`;
+  const stores=data.stores.filter(s=>!s.addedNov29).map(storeCard).join("");
+  const addedStores=data.stores.filter(s=>s.addedNov29).map(storeCard).join("");
+  return title("购物清单", "勾选记录保存在当前浏览器。Apple TV 和望远镜以当天库存为准。") + `<div class="split"><div><h3>要买 / 要看</h3><div class="checklist">${checklist}</div>${action("https://www.yodobashi.com/product/100000001010266130/","Apple TV 商品页")}</div><aside class="notes"><h3>跟店员说</h3><p lang="ja">デッサン用のペン型消しゴムと消しゴム鉛筆を探しています。</p><p class="small">我在找素描用的笔式橡皮和橡皮铅笔。</p></aside></div><h3 class="subhead">新加入 · 片山文三郎与Carhartt</h3><div class="entries">${addedStores}</div><h3 class="subhead">梅田其他目标商店</h3><div class="entries">${stores}</div>`;
 }
 
 function art() {
@@ -172,36 +195,47 @@ function pictures() {
   return title("参考图", "点图可查看原图或来源。楼层和入口以现场标识及官方最新版本为准。") + groups.map(([label,role]) => `<h3 class="subhead">${label}</h3><div class="gallery">${data.gallery.filter((photo) => (photo.role || "guide") === role).map((photo) => picture(photo.file)).join("")}</div>`).join("");
 }
 
-const renderers = {plan, map:maps, shop:shops, art, pictures};
+const renderers = {plan, food, map:maps, shop:shops, art, pictures};
 function render() {
-  get("views").innerHTML = Object.entries(tabs).map(([id,label]) => `<button data-view="${id}" aria-pressed="${id === selectedView}">${label}</button>`).join("");
+  const url=new URL(location.href);
+  if(!new URLSearchParams(url.hash.slice(1)).get("key")&&secret)url.hash=new URLSearchParams({key:secret}).toString();
+  url.searchParams.set("view",selectedView);
+  if(selectedDay!=="all")url.searchParams.set("day",selectedDay);else url.searchParams.delete("day");
+  if(openMeal)url.searchParams.set("meal",openMeal);else url.searchParams.delete("meal");
+  history.replaceState(null,"",url);
+  get("views").innerHTML = Object.entries(tabs).map(([id,label]) => `<button data-view="${id}" aria-pressed="${id === selectedView}">${uiIcon(id)}<span>${label}</span></button>`).join("");
   get("view").innerHTML = renderers[selectedView]();
-  get("view").querySelectorAll("[data-map]").forEach((panel) => {
-    const group = Number(panel.dataset.map);
-    paintMap(panel.querySelector(".map-stage"), data.maps[group]);
-    showPlace(panel, group, 0);
-  });
+  if(selectedView==="map")mapLocationState();
 }
 
 function bind() {
   get("trip").addEventListener("click", (event) => {
     const button = event.target.closest("button");
     if (!button) return;
-    if (button.dataset.view) {
+    if (button.dataset.foodDay !== undefined) {
+      selectedView="food";
+      selectedDay=button.dataset.foodDay;
+      openMeal=selectedDay==="2" ? "2-dinner" : "";
+      render();
+      (get("view").querySelector(selectedDay==="2" ? "#meal-2-dinner" : ".day-pick") || get("views")).scrollIntoView({block:"start",behavior:"smooth"});
+    } else if (button.dataset.view) {
       selectedView = button.dataset.view;
       render();
       get("views").querySelector(`[data-view=${selectedView}]`).focus({preventScroll:true});
     } else if (button.dataset.day) {
       selectedDay = button.dataset.day;
+      openMeal="";
       render();
       get("view").querySelector(`.day-pick [data-day="${selectedDay}"]`).focus();
-    } else if (button.dataset.pin) {
-      const panel = button.closest("[data-map]");
-      showPlace(panel, Number(panel.dataset.map), Number(button.dataset.pin));
+    } else if (button.dataset.mapPreview) {
+      selectedMapId=button.dataset.mapPreview;
+      refreshMap();
+      get("map-explorer").querySelector(".real-map-caption").scrollIntoView({block:"start",behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
     }
   });
   get("trip").addEventListener("change", (event) => {
     const input = event.target;
+    if(input.hasAttribute("data-map-area")){selectedMapArea=input.value;selectedMapId="";refreshMap();return;}
     if (input.dataset.check) {
       try { localStorage.setItem(`kansai-travel:v1:check:${input.dataset.check}`, input.checked ? "1" : "0"); }
       catch { /* Storage may be unavailable in private browsing. */ }
@@ -222,7 +256,7 @@ function decode(value) {
 
 async function unlock() {
   if (!/^[A-Za-z0-9_-]{43}$/.test(secret)) {
-    get("message").textContent = "请用带专用密钥的完整链接打开。";
+    get("message").textContent = "请用完整的行程链接打开，或在下方粘贴链接。";
     return;
   }
   try {
@@ -232,6 +266,7 @@ async function unlock() {
     const key = await crypto.subtle.importKey("raw",decode(secret),"AES-GCM",false,["decrypt"]);
     const clear = await crypto.subtle.decrypt({name:"AES-GCM",iv:decode(payload.iv)},key,decode(payload.content));
     data = JSON.parse(new TextDecoder().decode(clear));
+    try{localStorage.setItem("kansai-travel:device-access:v1",secret);}catch{}
     get("trip-dates").textContent = data.dates;
     coverImage();
     get("locked").hidden = true;
@@ -248,9 +283,24 @@ async function unlock() {
     try {
       await navigator.serviceWorker.register("./sw.js", {scope:"./"});
       const registration = await navigator.serviceWorker.ready;
-      if (registration.active) get("offline").textContent = "离线资料已保存";
+      const reportReady=()=>{ get("offline").textContent="行程与配图已存离线"; };
+      if (registration.installing) {
+        registration.installing.addEventListener("statechange", event=>{if(event.target.state==="activated")reportReady();});
+      } else if (registration.active) reportReady();
     } catch { get("offline").textContent = "当前浏览器未保存离线资料"; }
   }
 }
 
+get("restore-access").addEventListener("submit",async(event)=>{
+ event.preventDefault();
+ const button=event.currentTarget.querySelector("button");
+ try{
+  const link=new URL(get("access-link").value.trim());
+  const supplied=new URLSearchParams(link.hash.slice(1)).get("key")||"";
+  if(!/^[A-Za-z0-9_-]{43}$/.test(supplied))throw new Error("invalid access link");
+  secret=supplied;button.disabled=true;get("message").textContent="正在打开你的关西行程…";
+  await unlock();
+ }catch{get("message").textContent="请粘贴完整的本次行程链接，再点打开行程。";}
+ finally{button.disabled=false;}
+});
 unlock();

@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 11910,
+      "format": "webp",
+      "height": 351,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-11-29-india-copper-anthropomorph-angular-balance-480.webp",
+      "quality": 84,
+      "sha256": "a52e877b724ac2e8a995a2713d3501494fc71dbf1e5149f739166ad7638edeb7",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 30324,
+      "format": "webp",
+      "height": 562,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-11-29-india-copper-anthropomorph-angular-balance-768.webp",
+      "quality": 84,
+      "sha256": "57d079d0df3b2ffbe15dff1a188d35d2701b920c028fd140acbf8deaa46c8f8e",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 90004,
+      "format": "webp",
+      "height": 937,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-11-29-india-copper-anthropomorph-angular-balance-1280.webp",
+      "quality": 84,
+      "sha256": "adfb19ee8f9760044d6be135768693b39cea41946621b4c727c44163239a8ad1",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 147185,
+    "format": "jpeg",
+    "height": 937,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-11-29-india-copper-anthropomorph-angular-balance-fallback.jpg",
+    "quality": 84,
+    "sha256": "fb007443a02b0ac22cd32308cac770b4460691365193ca197130629542e5b2b5",
+    "width": 1280
+  },
+  "original_bytes": 1030694,
+  "original_height": 2488,
+  "original_path": "assets/daily/2026-11-29-india-copper-anthropomorph-angular-balance.jpg",
+  "original_sha256": "3f23912a89b209fae8c632e826069fa97d2c6884b6da3a384597c4766aeb124c",
+  "original_url": "https://openaccess-cdn.clevelandart.org/2004.31/2004.31_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-11-29-india-copper-anthropomorph-angular-balance-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-11-29-india-copper-anthropomorph-angular-balance-480.webp?v=a52e877b724a 480w, 2026-11-29-india-copper-anthropomorph-angular-balance-768.webp?v=57d079d0df3b 768w, 2026-11-29-india-copper-anthropomorph-angular-balance-1280.webp?v=adfb19ee8f97 1280w"
+}
