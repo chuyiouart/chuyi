@@ -179,8 +179,10 @@ function checked(key) {
 
 function shops() {
   const checklist = data.shopping.map((item) => `<label><input type="checkbox" data-check="${html(item.id)}" ${checked(item.id) ? "checked" : ""}><span><strong>${html(item.title)}</strong><br><span class="small soft">${html(item.detail)}</span></span></label>`).join("");
-  const stores = data.stores.map((store) => `<article class="entry">${picture(store.photo,"entry-photo")}<h3>${html(store.cn)}</h3><p class="small soft">${html(store.jp)} · ${html(store.en)}</p><p><strong>${html(store.floor)}</strong></p><p class="small">${html(store.find)}</p>${store.ask ? `<details><summary>给店员看的日文</summary><p>${html(store.ask)}</p></details>` : ""}${addLinks(action(google(store.query),"地图定位"),action(store.source,"官网"))}</article>`).join("");
-  return title("购物清单", "勾选记录保存在当前浏览器。Apple TV 和望远镜以当天库存为准。") + `<div class="split"><div><h3>要买 / 要看</h3><div class="checklist">${checklist}</div>${action("https://www.yodobashi.com/product/100000001010266130/","Apple TV 商品页")}</div><aside class="notes"><h3>跟店员说</h3><p lang="ja">デッサン用のペン型消しゴムと消しゴム鉛筆を探しています。</p><p class="small">我在找素描用的笔式橡皮和橡皮铅笔。</p></aside></div><h3 class="subhead">梅田目标商店</h3><div class="entries">${stores}</div>`;
+  const storeCard = (store) => `<article class="entry">${picture(store.photo,"entry-photo")}<h3>${html(store.cn)}</h3><p class="small soft">${html(store.jp)} · ${html(store.en)}</p><p><strong>${html(store.floor)}</strong></p>${store.plan ? `<p>${statusTag(store.status)} ${html(store.plan)}</p>` : ""}${store.hours ? `<p class="small">营业：${html(store.hours)}</p>` : ""}<p class="small">${html(store.find)}</p>${store.ask ? `<details><summary>给店员看的日文</summary><p>${html(store.ask)}</p></details>` : ""}${addLinks(action(google(store.query),"地图定位"),action(store.source,"官网"),action(store.secondarySource,"品牌／门店补充资料"))}</article>`;
+  const stores=data.stores.filter(s=>!s.addedNov29).map(storeCard).join("");
+  const addedStores=data.stores.filter(s=>s.addedNov29).map(storeCard).join("");
+  return title("购物清单", "勾选记录保存在当前浏览器。Apple TV 和望远镜以当天库存为准。") + `<div class="split"><div><h3>要买 / 要看</h3><div class="checklist">${checklist}</div>${action("https://www.yodobashi.com/product/100000001010266130/","Apple TV 商品页")}</div><aside class="notes"><h3>跟店员说</h3><p lang="ja">デッサン用のペン型消しゴムと消しゴム鉛筆を探しています。</p><p class="small">我在找素描用的笔式橡皮和橡皮铅笔。</p></aside></div><h3 class="subhead">新加入 · 片山文三郎与Carhartt</h3><div class="entries">${addedStores}</div><h3 class="subhead">梅田其他目标商店</h3><div class="entries">${stores}</div>`;
 }
 
 function art() {
