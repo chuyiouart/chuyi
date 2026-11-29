@@ -1,0 +1,34 @@
+{
+  "agent_output": "[480]\nThe actual 480 WebP was opened and inspected. At mobile scale, the complete copper object remains clearly readable: the rounded top, broad central plate, long lateral arms, inward-curving hooked ends, splayed lower legs, green-brown surface, and ground shadow are distinct. No visible blockiness, ringing, banding, stretching, smearing, or other compression/scaling artifact is present. mobile_readability=true; artifacts=false; ocr_exact_match=N/A.\n\n[768]\nThe actual 768 WebP was opened and inspected. At mobile scale, the full silhouette and its width changes remain clear, including the rounded top, shoulder transitions, tapering arm bands, curled terminals, central body, and two pointed lower legs. The mottled green and brown corrosion texture remains legible without visible compression or scaling artifacts. mobile_readability=true; artifacts=false; ocr_exact_match=N/A.\n\n[1280]\nThe actual 1280 WebP was opened and inspected. The entire object is sharp and clearly readable at mobile scale; its hooked arm ends, broad-to-narrow contour transitions, lower split, pointed contacts, granular surface, patina, and soft cast shadow remain distinct. No visible blocking, ringing, banding, warping, or resampling artifact is present. mobile_readability=true; artifacts=false; ocr_exact_match=N/A.\n\n[fallback]\nThe actual JPEG fallback was opened and inspected. At mobile scale, the complete copper form, both curled arm ends, rounded upper section, broad central plate, splayed lower legs, uneven green-brown patina, and ground shadow are clearly readable. No visible JPEG blocking, ringing, smearing, stretching, or other compression/scaling artifact is present. mobile_readability=true; artifacts=false; ocr_exact_match=N/A.",
+  "agent_output_sha256": "9a743f5a0bf1755c1563abbc57abf682e03be3d907fa1dce8f7031babcc14cf0",
+  "agent_prompt": "[480]\nOUART Daily Art responsive visual QA for asset 480. Inspect the actual opened image as it would appear scaled on a mobile screen. Determine whether the artwork's main subject remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual assessment explicitly stating mobile readability and artifacts status.\n\n[768]\nOUART Daily Art responsive visual QA for asset 768. Inspect the actual opened image as it would appear scaled on a mobile screen. Determine whether the artwork's main subject remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual assessment explicitly stating mobile readability and artifacts status.\n\n[1280]\nOUART Daily Art responsive visual QA for asset 1280. Inspect the actual opened image as it would appear scaled on a mobile screen. Determine whether the artwork's main subject remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual assessment explicitly stating mobile readability and artifacts status.\n\n[fallback]\nOUART Daily Art responsive visual QA for asset fallback. Inspect the actual opened image as it would appear scaled on a mobile screen. Determine whether the artwork's main subject remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual assessment explicitly stating mobile readability and artifacts status.",
+  "agent_prompt_sha256": "092eccfcba300c986a92d5a5faba067465d836caa7e868edd4b392380dc9bfab",
+  "date": "2026-11-29",
+  "results": {
+    "1280": {
+      "artifacts": false,
+      "image_sha256": "adfb19ee8f9760044d6be135768693b39cea41946621b4c727c44163239a8ad1",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "480": {
+      "artifacts": false,
+      "image_sha256": "a52e877b724ac2e8a995a2713d3501494fc71dbf1e5149f739166ad7638edeb7",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "768": {
+      "artifacts": false,
+      "image_sha256": "57d079d0df3b2ffbe15dff1a188d35d2701b920c028fd140acbf8deaa46c8f8e",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "fallback": {
+      "artifacts": false,
+      "image_sha256": "fb007443a02b0ac22cd32308cac770b4460691365193ca197130629542e5b2b5",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    }
+  },
+  "schema_version": 1
+}
