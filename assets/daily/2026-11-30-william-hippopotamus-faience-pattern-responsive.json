@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 18710,
+      "format": "webp",
+      "height": 641,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-11-30-william-hippopotamus-faience-pattern-480.webp",
+      "quality": 84,
+      "sha256": "ddf16ce858df18741e1f44346722da73af999b906e1739095d3def4339587feb",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 40114,
+      "format": "webp",
+      "height": 1025,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-11-30-william-hippopotamus-faience-pattern-768.webp",
+      "quality": 84,
+      "sha256": "511efe74e64e79a12e6c888bd6626896c4685e862d7bf6410827c596d6e662df",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 88818,
+      "format": "webp",
+      "height": 1709,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-11-30-william-hippopotamus-faience-pattern-1280.webp",
+      "quality": 84,
+      "sha256": "f871c68cd53ae4b234807a32ff4b60f8cc05a39206aeac813a1704f0942451b2",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 207294,
+    "format": "jpeg",
+    "height": 1709,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-11-30-william-hippopotamus-faience-pattern-fallback.jpg",
+    "quality": 84,
+    "sha256": "d4e2711b608b4105b000e57c99b53ca5597cf2995110181f77a04b6ca3a8d6bc",
+    "width": 1280
+  },
+  "original_bytes": 1239268,
+  "original_height": 3870,
+  "original_path": "assets/daily/2026-11-30-william-hippopotamus-faience-pattern.jpg",
+  "original_sha256": "a77463f4c6dddcd91bd1a39198aee134a8f782510c7ec9cc1bfe60bc2d39f762",
+  "original_url": "https://images.metmuseum.org/CRDImages/eg/original/DP248993.jpg",
+  "original_width": 2899,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-11-30-william-hippopotamus-faience-pattern-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-11-30-william-hippopotamus-faience-pattern-480.webp?v=ddf16ce858df 480w, 2026-11-30-william-hippopotamus-faience-pattern-768.webp?v=511efe74e64e 768w, 2026-11-30-william-hippopotamus-faience-pattern-1280.webp?v=f871c68cd53a 1280w"
+}
