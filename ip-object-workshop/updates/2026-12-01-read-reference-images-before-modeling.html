@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="让GPT-6协助分开可见事实、结构假设和缺失视角，再由人用灰模或局部样核对，避免从单张图直接猜制造结构。" />
+  <title>参考图好看，不等于结构已经看懂 | IP 实物化实战营</title>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../course.css" />
+  <link rel="stylesheet" href="../update-article.css" />
+</head>
+<body class="update-page">
+  <header class="update-header">
+    <a href="../#updates">← 返回每日公开更新</a>
+    <a class="update-brand" href="../#course-intro">IP 实物化实战营</a>
+  </header>
+  <main class="update-article">
+    <header class="update-article-title">
+      <p class="update-meta"><time datetime="2026-12-01">2026-12-01</time> · 视频</p>
+      <h1>参考图好看，不等于结构已经看懂</h1>
+      <p class="update-lead">一张参考图常常很有吸引力：颜色、表情和姿态都很完整。真正开始做实物时，却会立刻碰到图里没有回答的问题——侧面有多厚，脚底怎样接触，背面有没有转折，哪些线是分件，哪些只是光影。
+
+今天处理的是怎样用GPT-6协助拆看参考图，又不让它替人补出不存在的结构。目标不是从单张图直接得到可制造模型，而是把可见事实、结构假设和缺失证据分开，整理成第一轮建模或局部样能检查的清单。</p>
+    </header>
+    <figure class="update-hero">
+      <picture><source type="image/webp" srcset="../assets/updates/2026-12-01/01-website-hero-480.webp?v=636122d84f7b 480w, ../assets/updates/2026-12-01/01-website-hero-768.webp?v=0f4696888fc4 768w, ../assets/updates/2026-12-01/01-website-hero-1280.webp?v=b0847a607f9b 1280w" sizes="(max-width: 680px) 100vw, 760px" /><img src="../assets/updates/2026-12-01/01-website-hero-fallback.png?v=191fa46632a7" srcset="../assets/updates/2026-12-01/01-website-hero-480.webp?v=636122d84f7b 480w, ../assets/updates/2026-12-01/01-website-hero-768.webp?v=0f4696888fc4 768w, ../assets/updates/2026-12-01/01-website-hero-1280.webp?v=b0847a607f9b 1280w" sizes="(max-width: 680px) 100vw, 760px" alt="参考图好看，不等于结构已经看懂" width="1280" height="720" loading="eager" decoding="async" fetchpriority="high" /></picture>
+      <figcaption>课程流程示意图，不是往期学员案例。</figcaption>
+    </figure>
+    <section class="update-section"><h2>具体问题</h2><p>一张参考图常常很有吸引力：颜色、表情和姿态都很完整。真正开始做实物时，却会立刻碰到图里没有回答的问题——侧面有多厚，脚底怎样接触，背面有没有转折，哪些线是分件，哪些只是光影。</p><p>今天处理的是怎样用GPT-6协助拆看参考图，又不让它替人补出不存在的结构。目标不是从单张图直接得到可制造模型，而是把可见事实、结构假设和缺失证据分开，整理成第一轮建模或局部样能检查的清单。</p></section><section class="update-section"><h2>核心判断</h2><p>参考图能证明的，只是画面中真实可见的轮廓、遮挡、接触和表面线索。背面、厚度、内部支撑与材料性能如果没有多视图、尺寸、源文件或实物依据，就只能作为待验证假设。</p><p>GPT-6适合从图和说明中归组特征、比较几种结构读法、提醒缺少的视角。人工要负责确认图片来源、逐条对照原图，并用数字灰模、局部样或实测检查结果。工具能帮忙把问题说清，不能把视觉推测变成制造事实。</p></section><section class="update-section"><h2>步骤或标准</h2><p>把参考图先拆成看得见、可以猜、必须补证据三层，再让首轮模型只回答最关键的结构问题。</p><ul><li>先确认参考图的来源、使用权限、对象和版本；涉及他人隐私、受保护角色或来源不清的图片，不直接用于课程分析或后续制作。</li><li>把可见信息单独列出：正面轮廓、体块转折、遮挡、接触点、材质表面和光线方向；看不到的背面、厚度与内部连接保持为空，不凭习惯补齐。</li><li>给GPT-6限定任务：归组可见特征、提出两到三个结构假设、指出还缺哪些视角或尺寸；要求它把观察、推测和缺口分开，不输出‘已经可制造’结论。</li><li>由人逐条对照原图，删掉图中没有依据的描述；相互冲突的假设同时保留，标明需要补拍正侧背面、源文件、尺寸或实物样中的哪一种证据。</li><li>把确认后的信息转成首轮建模清单：只搭大体块、负形、支撑和关键连接，不急着做表情纹理与表面细节；每项写清完成后怎样检查。</li><li>先做无细节数字灰模或局部结构样，再从约定视角比较轮廓、厚度、重心和接触；不符合就回到假设和缺口修正，不把AI整理稿当成实测结果。</li></ul></section><section class="update-section"><h2>常见错误</h2><p>参考图分析最容易出错的地方，是把画面效果、AI推测和真实结构混在一起。</p><ul><li>把光影边界当成真实分件线。后果是模型被切出不存在的接缝，打印、装配和表面处理都会跟着走错。</li><li>让GPT-6补齐单张图看不到的背面与内部结构。后果是推测被写成事实，后续建模缺少可追溯依据。</li><li>只分析颜色、表情和装饰，不看底面、重心与遮挡。后果是外观接近参考图，实体却可能站不稳或无法分件。</li><li>没有确认图片来源和使用边界就直接照做。后果是版权、隐私或角色归属问题被带进模型与公开内容。</li><li>AI给出结构清单后直接进入完整制作。后果是缺失视角、尺寸和材料表现没有经过灰模或局部样验证，返工范围被放大。</li></ul></section><section class="update-section"><h2>与短期课程的关系</h2><p>这项练习属于阶段1的方向与结构转译。做完后要能拿出图片来源说明、可见特征、待证假设、缺失视角和首轮建模检查清单。进入阶段2前，要确认对象、版本、范围与验收条件互相对应。</p><p>3天聚焦路线可以围绕一组参考资料完成结构拆解、数字灰模和一次关键复查；4–5天可在灰模通过后继续人工修模或连接打印实测。来源、侧背面、尺寸或支撑仍不清楚时，不为了赶进度直接做完整模型。</p></section><section class="update-section"><h2>事实 / 案例 / 完成度边界</h2><p>本文依据长期课程的阶段1范围、参考资料整理、AI辅助分析和人工验收方法编写。当天视觉规划用原创软胶角色‘拆影’、三种结构读法和一次壳体截面检查解释怎样区分观察与推测。配图是课程方向示意，不是真实学员、真实课堂或GPT-6自动完成的制造案例。</p><p>3–5天通常只能围绕一个明确对象完成有限分析、灰模、局部样和检查。课程不承诺GPT-6从单张图恢复准确三维结构，不承诺原生生成可制造模型、自动通过切片、完整软胶量产、商业级成品、流量、订单或销售结果；版权确认、复杂结构、材料测试和外协按真实条件另行评估。</p></section><section class="update-section"><h2>报名入口</h2><p>如果你已有 IP / 角色资产，可以提交有权使用的参考图、角色设定、现有模型或实物、目标尺寸、最想理清的结构问题和可到课时间。我们会先确认现有依据，再判断第一轮模型该验证什么。</p><p>如果你只有想法、草图或初步设定，也可以提交原创设想、已有草图、希望做成的实物形式、目标和可到课时间。我们会先把视觉想法拆成能检查的体块与结构问题，再安排青岛3–5天短训。公开报名地址：https://wj.qq.com/s2/27296919/9499/</p></section>
+    <div class="update-gallery"><picture><source type="image/webp" srcset="../assets/updates/2026-12-01/02-core-explanation-480.webp?v=64d607f0e81a 480w, ../assets/updates/2026-12-01/02-core-explanation-768.webp?v=188777cea659 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-01/02-core-explanation-fallback.png?v=2dde26283eff" srcset="../assets/updates/2026-12-01/02-core-explanation-480.webp?v=64d607f0e81a 480w, ../assets/updates/2026-12-01/02-core-explanation-768.webp?v=188777cea659 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="参考图好看，不等于结构已经看懂 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-01/03-real-application-480.webp?v=e9b22985ecbb 480w, ../assets/updates/2026-12-01/03-real-application-768.webp?v=8eb303f84666 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-01/03-real-application-fallback.png?v=08e1a4940e65" srcset="../assets/updates/2026-12-01/03-real-application-480.webp?v=e9b22985ecbb 480w, ../assets/updates/2026-12-01/03-real-application-768.webp?v=8eb303f84666 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="参考图好看，不等于结构已经看懂 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-01/04-social-promotion-480.webp?v=8f5761b8f00e 480w, ../assets/updates/2026-12-01/04-social-promotion-768.webp?v=9513cfb73e8f 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-01/04-social-promotion-fallback.png?v=f4e6bd2b9628" srcset="../assets/updates/2026-12-01/04-social-promotion-480.webp?v=8f5761b8f00e 480w, ../assets/updates/2026-12-01/04-social-promotion-768.webp?v=9513cfb73e8f 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="参考图好看，不等于结构已经看懂 配图" width="768" height="960" loading="lazy" decoding="async" /></picture></div>
+    <aside class="update-boundary">
+      <strong>课程边界</strong>
+      <p>3–5 天短训按起点确认范围：3 天聚焦一个优先目标，4–5 天串联首版项目流程；不承诺商业级量产、人人进入正式展览或必然产生销售。</p>
+    </aside>
+    <section class="update-cta">
+      <p>长期招生｜青岛｜3–5 天短训｜评估后预约跟班｜每班最多 10 人。<a href="../#enrollment">查看当前学习方案与费用</a></p>
+      <a href="https://wj.qq.com/s2/27296919/9499/" target="_blank" rel="noopener">填写报名资料 →</a>
+    </section>
+  </main>
+</body>
+</html>
