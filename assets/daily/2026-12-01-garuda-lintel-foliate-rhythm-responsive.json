@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 27880,
+      "format": "webp",
+      "height": 257,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-01-garuda-lintel-foliate-rhythm-480.webp",
+      "quality": 84,
+      "sha256": "2937a5fd2f629555e76a7e7ba341013f5ec3e60c4b9628af1a2e73be969cd719",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 54342,
+      "format": "webp",
+      "height": 411,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-01-garuda-lintel-foliate-rhythm-768.webp",
+      "quality": 84,
+      "sha256": "4c779f89958351d01c30beac6d75eb2174300f2562e0831fde8ae88e66a13c75",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 121866,
+      "format": "webp",
+      "height": 685,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-01-garuda-lintel-foliate-rhythm-1280.webp",
+      "quality": 84,
+      "sha256": "bc90f23689a5320e92c0b54adaced118bb83f187a8c412d0627366aa6fa72f63",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 188692,
+    "format": "jpeg",
+    "height": 685,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-01-garuda-lintel-foliate-rhythm-fallback.jpg",
+    "quality": 84,
+    "sha256": "2bd79585fdd1f7b850a7c6233e8b85f7cb0d9506124347574672d133773fd419",
+    "width": 1280
+  },
+  "original_bytes": 1989296,
+  "original_height": 1819,
+  "original_path": "assets/daily/2026-12-01-garuda-lintel-foliate-rhythm.jpg",
+  "original_sha256": "fcabcae94b2407484476254d6e934186bee52c0c82f9f236936744cee7dfd0e5",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1967.37/1967.37_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-01-garuda-lintel-foliate-rhythm-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-01-garuda-lintel-foliate-rhythm-480.webp?v=2937a5fd2f62 480w, 2026-12-01-garuda-lintel-foliate-rhythm-768.webp?v=4c779f899583 768w, 2026-12-01-garuda-lintel-foliate-rhythm-1280.webp?v=bc90f23689a5 1280w"
+}
