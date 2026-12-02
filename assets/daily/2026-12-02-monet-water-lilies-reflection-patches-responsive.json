@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 21380,
+      "format": "webp",
+      "height": 223,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-02-monet-water-lilies-reflection-patches-480.webp",
+      "quality": 84,
+      "sha256": "43cfb3e0751287c4e7b5f6179d9705896efcac903166ccc63ddb57766199b907",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 44538,
+      "format": "webp",
+      "height": 357,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-02-monet-water-lilies-reflection-patches-768.webp",
+      "quality": 84,
+      "sha256": "18972c96edb542b69aadbad25a36cd8de5e4cc29e773982b5b9d4e1f662764bc",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 118942,
+      "format": "webp",
+      "height": 595,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-02-monet-water-lilies-reflection-patches-1280.webp",
+      "quality": 84,
+      "sha256": "f203ee62f6f62227939814839d5f6d2d34cecd4ff77828c53a7621c0737fe7b2",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 185842,
+    "format": "jpeg",
+    "height": 595,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-02-monet-water-lilies-reflection-patches-fallback.jpg",
+    "quality": 84,
+    "sha256": "53bbf0136321bea6e48e52595dce18b7b6ae2bd2b8440118ff60b98ae6d53f75",
+    "width": 1280
+  },
+  "original_bytes": 1719394,
+  "original_height": 1581,
+  "original_path": "assets/daily/2026-12-02-monet-water-lilies-reflection-patches.jpg",
+  "original_sha256": "a43abfac21743591b3ac4f0a6045f54f05964fefa01697c8fe5fb91b55e2e292",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-02-monet-water-lilies-reflection-patches-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-02-monet-water-lilies-reflection-patches-480.webp?v=43cfb3e07512 480w, 2026-12-02-monet-water-lilies-reflection-patches-768.webp?v=18972c96edb5 768w, 2026-12-02-monet-water-lilies-reflection-patches-1280.webp?v=f203ee62f6f6 1280w"
+}
