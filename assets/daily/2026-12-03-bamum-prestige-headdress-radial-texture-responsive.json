@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 53964,
+      "format": "webp",
+      "height": 580,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-03-bamum-prestige-headdress-radial-texture-480.webp",
+      "quality": 84,
+      "sha256": "49c2d6fb39050d857e20563ab9a671d3a7675add49612ba81d64f04b556027b3",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 121634,
+      "format": "webp",
+      "height": 928,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-03-bamum-prestige-headdress-radial-texture-768.webp",
+      "quality": 84,
+      "sha256": "c9792102305525762cae9ecba0f45ad4f413391e1f5d9b77dfd02eb51690152c",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 300084,
+      "format": "webp",
+      "height": 1546,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-03-bamum-prestige-headdress-radial-texture-1280.webp",
+      "quality": 84,
+      "sha256": "2f9db74971d7d3df37e7d3b556d5150781009c02ca42b2d8bafb44eb592f7458",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 442845,
+    "format": "jpeg",
+    "height": 1546,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-03-bamum-prestige-headdress-radial-texture-fallback.jpg",
+    "quality": 84,
+    "sha256": "654fcdfc09177b1b5e5fb6b309f197b22cc44adaaf8d690251f4d7277214a4b7",
+    "width": 1280
+  },
+  "original_bytes": 2961200,
+  "original_height": 3400,
+  "original_path": "assets/daily/2026-12-03-bamum-prestige-headdress-radial-texture.jpg",
+  "original_sha256": "5c491d7dedaa2a62b557263040779dd17fdad8f3d43aa3a49fe780b13f0f4e9b",
+  "original_url": "https://openaccess-cdn.clevelandart.org/2024.70/2024.70_print.jpg",
+  "original_width": 2815,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-03-bamum-prestige-headdress-radial-texture-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-03-bamum-prestige-headdress-radial-texture-480.webp?v=49c2d6fb3905 480w, 2026-12-03-bamum-prestige-headdress-radial-texture-768.webp?v=c97921023055 768w, 2026-12-03-bamum-prestige-headdress-radial-texture-1280.webp?v=2f9db74971d7 1280w"
+}
