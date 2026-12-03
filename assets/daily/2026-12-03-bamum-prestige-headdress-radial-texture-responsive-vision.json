@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "agent_prompt": "Inspect this exact responsive artwork asset as it would appear scaled on a mobile screen. Determine whether the artwork's principal subject and major color/texture relationships remain clearly readable, and whether there are any visible compression, resampling, banding, ringing, blocking, blur, or other scaling artifacts. This is an official museum collection image with no GPT-generated text, so OCR exact match must be reported as the literal string \"N/A\". Return a concise but complete visual assessment and explicit booleans for vision_mobile_readable and artifacts.",
+  "agent_prompt_sha256": "10390f7e178b7d6bbae3232a76f4c0c7d9e781f7ff812a00f6f19ab737f27a16",
+  "agent_output": "480: The headdress remains clearly readable at mobile scale: its tapering conical body, dense outward-projecting tan elements, dark blue-black diamond network, red top, and red lower triangular band are distinct. Textile texture and overlapping projections remain coherent, with no visible blocking, ringing, banding, jagged resampling, or unintended blur. ocr_exact_match=\"N/A\"; vision_mobile_readable=true; artifacts=false.\n\n768: The principal conical headdress and its radiating bristle-like projections are clear at mobile scale. Tan fibers, dark indigo diamond lines, sparse red accents, and the rounded lower edge retain separation and depth; no visible compression blocks, ringing, banding, resampling artifacts, or unintended softness is present. ocr_exact_match=\"N/A\"; vision_mobile_readable=true; artifacts=false.\n\n1280: The artwork is fully readable when scaled for mobile: the layered projections, underlying diamond lattice, red crown and lower border, woven surface, and cast shadow remain distinct. Fine textile structure and overlaps are preserved cleanly without visible blocking, banding, ringing, jagged scaling edges, or blur. ocr_exact_match=\"N/A\"; vision_mobile_readable=true; artifacts=false.\n\nfallback: The fallback preserves the same clear subject hierarchy and color/texture relationships at mobile scale, including the conical silhouette, radiating tan projections, dark lattice, red accents, woven lower panel, and shadow. There is no visible JPEG blocking, ringing, banding, resampling artifact, or unintended blur. ocr_exact_match=\"N/A\"; vision_mobile_readable=true; artifacts=false.",
+  "agent_output_sha256": "6c54820264bd154f4c87eb7b9e2e7a9b784fa007ead579c40f2855a189a89b55",
+  "results": {
+    "480": {
+      "image_sha256": "49c2d6fb39050d857e20563ab9a671d3a7675add49612ba81d64f04b556027b3",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "c9792102305525762cae9ecba0f45ad4f413391e1f5d9b77dfd02eb51690152c",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "2f9db74971d7d3df37e7d3b556d5150781009c02ca42b2d8bafb44eb592f7458",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "654fcdfc09177b1b5e5fb6b309f197b22cc44adaaf8d690251f4d7277214a4b7",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
