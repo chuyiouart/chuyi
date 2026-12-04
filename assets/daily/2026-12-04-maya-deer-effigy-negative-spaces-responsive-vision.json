@@ -1,0 +1,34 @@
+{
+  "agent_output": "480: Opened pixels show the complete dark earthenware deer-effigy vessel against a neutral dark-to-light background. The raised head, long upright neck, open oval vessel body, short tail, incised pale motifs, pedestal foot, and small form beneath the chest remain clearly distinguishable at mobile scale. vision_mobile_readable=PASS; artifacts=PASS (no visible compression or scaling artifacts); ocr_exact_match=N/A.\n768: Opened pixels show the same complete deer-effigy vessel with clear head profile, ear/antler forms, eye and mouth, curved neck, open rim, rounded body, incised motifs, tail, foot, and small form below the chest. Fine incised lines remain legible without visible blockiness, ringing, or distortion. vision_mobile_readable=PASS; artifacts=PASS (no visible compression or scaling artifacts); ocr_exact_match=N/A.\n1280: Opened pixels show the complete deer-effigy vessel sharply and clearly. The head and neck silhouette, vessel opening, rounded body, engraved surface designs, tail, pedestal, and lower small form are all readable; tonal transitions and edges show no visible compression or resizing defects. vision_mobile_readable=PASS; artifacts=PASS (no visible compression or scaling artifacts); ocr_exact_match=N/A.\nfallback: Opened pixels show the complete deer-effigy vessel clearly at mobile scale, including the head, long neck, open vessel body, incised motifs, short tail, pedestal base, and small lower form. Surface texture and outlines remain coherent, with no visible compression or scaling artifacts. vision_mobile_readable=PASS; artifacts=PASS (no visible compression or scaling artifacts); ocr_exact_match=N/A.",
+  "agent_output_sha256": "1392674abe8033efadc41fef8df97844a5fceada4c5a472687879402693ab98e",
+  "agent_prompt": "Inspect this exact Daily Art responsive asset at mobile-display scale. Determine whether the artwork's main subject remains clearly readable and whether compression or scaling introduces visible artifacts. Report the visible subject and a strict PASS/FAIL for vision_mobile_readable and artifacts. This is an official collection image with no GPT-generated text, so OCR exact match must be reported as N/A. Do not infer quality from dimensions or metadata; judge the opened pixels only.",
+  "agent_prompt_sha256": "503e5dac56a631dc0bdf0a0da4428d5a95a31dcc78ba53c3bb2888f3466274c5",
+  "date": "2026-12-04",
+  "results": {
+    "1280": {
+      "artifacts": false,
+      "image_sha256": "6eec27b8ffd6c15b2293c3acc01cad700786a4208a3f1a27237381dd600932b1",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "480": {
+      "artifacts": false,
+      "image_sha256": "fd8d46c2b793524f60c5247d270d496a5aa219946aa571921e9d71a2af151475",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "768": {
+      "artifacts": false,
+      "image_sha256": "9b642fb5e34500d6d8cf44956d3eff95af2b859884cb6d288ef8993709265f2c",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "fallback": {
+      "artifacts": false,
+      "image_sha256": "4748328704425f8435bf5d69025a83e4a941a7ba0d73508ce675de60417921c5",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    }
+  },
+  "schema_version": 1
+}
