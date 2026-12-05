@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 19536,
+      "format": "webp",
+      "height": 367,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-05-poppy-inkwell-mosaic-shapes-480.webp",
+      "quality": 84,
+      "sha256": "29fa68250b2a0389574aa601d77242f349d21fdab3c3962c8e1eb056cb2fb0a7",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 39852,
+      "format": "webp",
+      "height": 588,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-05-poppy-inkwell-mosaic-shapes-768.webp",
+      "quality": 84,
+      "sha256": "372b98df9967562df361979526b2955ab929b684d9d0af102818307d74a6b2b8",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 95622,
+      "format": "webp",
+      "height": 979,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-05-poppy-inkwell-mosaic-shapes-1280.webp",
+      "quality": 84,
+      "sha256": "94967910ebc27261140a9eb9ff77fa5d422e62f530899d2b19324c4cb30eaad5",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 164759,
+    "format": "jpeg",
+    "height": 979,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-05-poppy-inkwell-mosaic-shapes-fallback.jpg",
+    "quality": 84,
+    "sha256": "040b30b8587622aaa662394e6a946dd41cda5f13416ed12827ee0ffaf28f0738",
+    "width": 1280
+  },
+  "original_bytes": 1421804,
+  "original_height": 2601,
+  "original_path": "assets/daily/2026-12-05-poppy-inkwell-mosaic-shapes.jpg",
+  "original_sha256": "aa3d792e2a290d7638e6a6cbee10bfa57c516b961ea8a838069c03b61fb0d6dc",
+  "original_url": "https://openaccess-cdn.clevelandart.org/2018.289/2018.289_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-05-poppy-inkwell-mosaic-shapes-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-05-poppy-inkwell-mosaic-shapes-480.webp?v=29fa68250b2a 480w, 2026-12-05-poppy-inkwell-mosaic-shapes-768.webp?v=372b98df9967 768w, 2026-12-05-poppy-inkwell-mosaic-shapes-1280.webp?v=94967910ebc2 1280w"
+}

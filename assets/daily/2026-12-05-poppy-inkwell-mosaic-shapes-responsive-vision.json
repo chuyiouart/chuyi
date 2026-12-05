@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "agent_prompt": "Inspect this exact OUART Daily Art responsive asset at mobile-display scale. Judge whether the artwork’s principal subject (the poppy-shaped Favrile glass mosaic and bronze inkwell), silhouette, major color/glass divisions, and material cues remain clear and readable, and whether there are visible compression artifacts, scaling artifacts, corruption, severe blur, banding, halos, blockiness, or unintended cropping. This is an official museum collection image with no GPT-generated text, so OCR exact match is N/A. Report the observed content, mobile readability, and artifacts honestly; do not infer quality merely from dimensions or metadata. End with exactly: vision_mobile_readable=true|false; artifacts=true|false; ocr_exact_match=N/A",
+  "agent_prompt_sha256": "8cb2c27673ef4ca7a48c40b0d28d09d7c6c5da9d92800e174b9c019850ce437d",
+  "agent_output": "480.webp:\nThe complete inkwell is centered against a black-to-gray studio background. Its flared bronze silhouette, raised lid, dark leaf-like upper band, and vertical mosaic field are all clearly distinguishable at mobile scale. The glass shifts from pale green and gold in the center to turquoise, blue, and violet toward the sides and base; the bronze rim and relief remain readable. Fine mosaic joints are naturally less detailed at this smallest rendition, but there is no severe blur, corruption, banding, haloing, blockiness, scaling distortion, or unintended crop.\nvision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A\n\n768.webp:\nThe full object remains centered and uncropped. The flared body, lid profile, bronze framework, irregular dark upper relief, and individual vertical glass tesserae are crisp and readily legible at mobile-display scale. Iridescent green, gold, cyan, blue, and violet divisions remain separated, and the material contrast between reflective glass and darker bronze is clear. No visible compression blocks, halos, banding, corruption, severe blur, or scaling artifacts are present.\nvision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A\n\n1280.webp:\nThe complete inkwell and its base are visible with generous surrounding background and no unintended crop. The raised lid, scalloped bronze relief, side framing, lower rim, mosaic seams, irregular tesserae, and iridescent color transitions are sharply readable. Surface texture and the contrast of bronze with Favrile glass remain clear when considered at mobile scale. I see no corruption, severe blur, blockiness, ringing halos, banding, or scaling artifacts.\nvision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A\n\nfallback.jpg:\nThe fallback presents the same complete, centered composition without unintended cropping. The poppy-form inkwell’s flared silhouette, lid, bronze relief and frame, vertical mosaic arrangement, and green-gold-to-blue-violet glass transitions are clear and readable. Fine material texture is preserved, with no visible corruption, severe blur, compression blockiness, banding, halos, or scaling distortion at mobile-display scale.\nvision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A",
+  "agent_output_sha256": "aac6fe9c4cee416d89bd4aa30d5416bc6795bf16b58762ab24fea72decc91b76",
+  "results": {
+    "480": {
+      "image_sha256": "29fa68250b2a0389574aa601d77242f349d21fdab3c3962c8e1eb056cb2fb0a7",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "372b98df9967562df361979526b2955ab929b684d9d0af102818307d74a6b2b8",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "94967910ebc27261140a9eb9ff77fa5d422e62f530899d2b19324c4cb30eaad5",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "040b30b8587622aaa662394e6a946dd41cda5f13416ed12827ee0ffaf28f0738",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
