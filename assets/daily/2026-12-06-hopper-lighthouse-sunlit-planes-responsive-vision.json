@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "agent_prompt": "请对这张馆藏作品的移动端展示质量做严格视觉验收。确认主体（灯塔、建筑群、草坡与天空）是否清楚可读，是否存在明显压缩块、振铃、异常模糊、拉伸变形、裁切错误、色带断层或其他缩放/编码伪影。不要根据文件元数据推断，只依据实际图像像素观察。请明确给出 PASS 或 FAIL，并说明观察结果；该馆藏图没有 GPT 生成文字，OCR 不适用。",
+  "agent_prompt_sha256": "4aebb54e5d9aebbc0ca5f4723b17c68bddd41ad6e820e1b1cebc43a013da2688",
+  "agent_output": "PASS\n\n逐一实际打开并观察了 480 WebP、768 WebP、1280 WebP 与 fallback JPEG。四项均完整呈现同一横向画面：中央偏上的灯塔、前景建筑群、横贯下方的草坡及大面积天空均清楚可辨。\n\n480：移动端缩放下主体层级仍明确；灯塔轮廓、屋顶斜线、窗门和草坡色带可读。未见明显压缩块、边缘振铃、异常模糊、比例拉伸、错误裁切或天空色带断层。\n768：建筑与灯塔细节清楚，水彩边缘和纸面/颜料质感自然；未见编码噪点聚集、轮廓光晕、几何变形、裁切错误或明显缩放伪影。\n1280：主体细节与综合色阶保持良好，屋顶、墙面、草地笔触及天空层次连续；未见明显块效应、振铃、异常锐化、拉伸、裁切或色带断层。\nfallback：构图和比例与 WebP 版本一致，灯塔、建筑群、草坡和天空均清晰；未见明显 JPEG 块效应、振铃、异常模糊、变形、裁切错误或其他妨碍移动端阅读的伪影。\n\n结论：四项均适合移动端展示，vision_mobile_readable=true，artifacts=false。馆藏图无 GPT 生成文字，ocr_exact_match=N/A。",
+  "agent_output_sha256": "c0831db23aa84a58ee9d96fada0df807b9686a502ccf1ac67e53cae11bd8a8c3",
+  "results": {
+    "480": {
+      "image_sha256": "471c690dc7b2f50975c86edbb81ff1dad7978eea3c6d262090d12f39b15eb3bb",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "ecd2e8d1183c7c37950bf2135c26794d7fe7202301e55d15f4875f7e16db3c17",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "654a7bd5d2d2e5e858d1ddb06fe839d95a2c0a6de5aaad0c76b6d0e88fb5d19f",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "794e8529d93cb9d765047d49083dba87f98aa1c55db6a28fcf714656c3b65dce",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
