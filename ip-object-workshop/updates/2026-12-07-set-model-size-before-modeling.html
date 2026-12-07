@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="先定用途、单位和一个基准尺寸，再检查壁厚、连接与底部接触。AI能辅助写脚本，真实尺寸仍要人工核对和实测。" />
+  <title>模型多大，不能最后才决定 | IP 实物化实战营</title>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../course.css" />
+  <link rel="stylesheet" href="../update-article.css" />
+</head>
+<body class="update-page">
+  <header class="update-header">
+    <a href="../#updates">← 返回每日公开更新</a>
+    <a class="update-brand" href="../#course-intro">IP 实物化实战营</a>
+  </header>
+  <main class="update-article">
+    <header class="update-article-title">
+      <p class="update-meta"><time datetime="2026-12-07">2026-12-07</time> · 图文</p>
+      <h1>模型多大，不能最后才决定</h1>
+      <p class="update-lead">角色在屏幕上可以随意放大缩小，但准备修模、打印或做场景时，‘大概这么大’就不够了。目标总高、最宽处、底部占地和使用单位没有说清，后面的结构判断会建立在不同理解上。
+
+尺寸也不是最后导出时改一个倍率。整体变大或变小，会同时影响壁厚、连接、细节、重心、包装和观看距离。越晚决定，越可能把已经做过的建模和测试推倒重来。</p>
+    </header>
+    <figure class="update-hero">
+      <picture><source type="image/webp" srcset="../assets/updates/2026-12-07/01-website-hero-480.webp?v=e40562b47792 480w, ../assets/updates/2026-12-07/01-website-hero-768.webp?v=d91be4b7d743 768w, ../assets/updates/2026-12-07/01-website-hero-1280.webp?v=84a563775897 1280w" sizes="(max-width: 680px) 100vw, 760px" /><img src="../assets/updates/2026-12-07/01-website-hero-fallback.png?v=1c25f2698cad" srcset="../assets/updates/2026-12-07/01-website-hero-480.webp?v=e40562b47792 480w, ../assets/updates/2026-12-07/01-website-hero-768.webp?v=d91be4b7d743 768w, ../assets/updates/2026-12-07/01-website-hero-1280.webp?v=84a563775897 1280w" sizes="(max-width: 680px) 100vw, 760px" alt="模型多大，不能最后才决定" width="960" height="540" loading="eager" decoding="async" fetchpriority="high" /></picture>
+      <figcaption>课程流程示意图，不是往期学员案例。</figcaption>
+    </figure>
+    <section class="update-section"><h2>具体问题</h2><p>角色在屏幕上可以随意放大缩小，但准备修模、打印或做场景时，‘大概这么大’就不够了。目标总高、最宽处、底部占地和使用单位没有说清，后面的结构判断会建立在不同理解上。</p><p>尺寸也不是最后导出时改一个倍率。整体变大或变小，会同时影响壁厚、连接、细节、重心、包装和观看距离。越晚决定，越可能把已经做过的建模和测试推倒重来。</p></section><section class="update-section"><h2>核心判断</h2><p>先确定用途、单位和一个明确的基准尺寸，再让其余部位跟着这个基准接受检查。基准要写清从哪里量到哪里，不能只凭参考图、屏幕观感或一句‘桌面大小’。</p><p>AI可以辅助整理尺寸输入、生成Blender脚本和列检查项，但它不能替你决定缺失的数字，也不能证明结构已经可制造。单位、对象缩放、关键尺寸和实物样件仍要由人逐项核对。</p></section><section class="update-section"><h2>步骤或标准</h2><p>把尺寸从一句模糊要求变成能输入、能测量、能回到实物复查的约束。</p><ul><li>先写用途和目标总尺寸。摆在桌面、手持、穿戴、包装或进入某个场景，对总高、最宽处、底部占地和重量的要求不同；同时固定使用的单位。</li><li>选一个不会含糊的基准尺寸。可以是角色总高、肩背最宽处或底座接触宽度，并说明从哪里量到哪里。没有基准，图片比例和屏幕观感都不能代替尺寸。</li><li>把基准带回模型。核对软件单位、对象缩放和导出设置，再看头身、四肢、道具和场景件是否仍保持原设计关系，不只改导出时的整体倍率。</li><li>检查制造相关的局部。重点看最薄处、连接长度、插接间隙、底部接触、重心和细节深度；整体变小后，原来可见或可装的部分可能已经失效。</li><li>让AI只处理已经写清的输入。把用途、单位、基准尺寸和检查项交给AI，可请它辅助整理Blender脚本或检查清单；输出后仍要由人核对单位、对象尺寸和几何结果，不能让AI猜缺失数字。</li><li>做一个低成本验证。先导出带尺寸记录的检查版，制作局部样或小尺寸测试，实测关键位置；不通过就回到模型修正，并保留版本和失败原因。</li></ul></section><section class="update-section"><h2>常见错误</h2><p>尺寸问题常常不是软件不会用，而是输入和检查位置没有在建模前对齐。</p><ul><li>只说‘做大一点’或‘做成桌面摆件’，没有单位和量取位置。后果是建模、切片、包装各自理解不同，文件看似完成却无法对接。</li><li>建完后才整体缩放。后果是壁厚、孔位、连接、细节和重心一起改变，原来能制造的结构可能失效。</li><li>拿参考图里的相对比例当真实尺寸。后果是透视和裁切被误当测量依据，模型总高与局部关系没有可靠基准。</li><li>把AI脚本运行成功当成尺寸正确。后果是错误单位、未应用缩放或对象层级问题被带进导出，实物验证才暴露偏差。</li><li>只看软件面板，不做局部样和实测。后果是打印收缩、装配间隙、底部接触和材料强度没有被验证。</li></ul></section><section class="update-section"><h2>与短期课程的关系</h2><p>这项工作属于阶段2的AI辅助建模与人工修模。做完后要能拿出用途说明、统一单位、基准尺寸、模型内的对应位置、关键局部检查结果和一个可继续验证的版本。进入打印与灰模阶段前，导出尺寸、薄处、连接、底部接触和重心都要有明确记录。</p><p>3天聚焦路线可以围绕一个现有模型完成尺寸整理、局部修正和小样检查；4–5天可在这一步通过后继续切片和实物测试。若单位、缩放或结构仍对不上，就停在当前阶段修正，不用后续工序掩盖问题。</p></section><section class="update-section"><h2>事实 / 案例 / 完成度边界</h2><p>本文依据课程的阶段2检查方法编写。当天视觉规划用原创上色树脂角色‘收界’、透明边界框、两种大小的同角色灰模和无刻度宽度规解释尺寸判断。配图是课程方向示意，不是真实学员、真实课堂、实际测量记录或已经完成的树脂制造案例。</p><p>3–5天能推进到哪里取决于现有文件、模型复杂度、设备、材料和测试结果。课程不承诺AI自动得到可制造模型，也不承诺一次缩放就解决壁厚、连接、打印、包装或商业级成品；最终尺寸与结构必须经过真实软件检查和实物验证。</p></section><section class="update-section"><h2>报名入口</h2><p>如果你已有 IP / 角色资产，可以提交有权使用的源文件、当前模型、已知尺寸、准备做成的实物形式、最想解决的问题和可到课时间。我们会先检查单位、缩放和关键结构，再决定短训里优先修哪一段。</p><p>如果你只有想法、草图或初步设定，也可以提交原创设想、预期用途、希望的体量、手边资料、目标和可到课时间。我们会先把模糊大小变成一个可检查的尺寸边界，再安排青岛3–5天短训。公开报名地址：https://wj.qq.com/s2/27296919/9499/</p></section>
+    <div class="update-gallery"><picture><source type="image/webp" srcset="../assets/updates/2026-12-07/02-core-explanation-480.webp?v=ab6f3621306d 480w, ../assets/updates/2026-12-07/02-core-explanation-768.webp?v=cc3ffe6c2d6c 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-07/02-core-explanation-fallback.png?v=14b7e807dd09" srcset="../assets/updates/2026-12-07/02-core-explanation-480.webp?v=ab6f3621306d 480w, ../assets/updates/2026-12-07/02-core-explanation-768.webp?v=cc3ffe6c2d6c 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="模型多大，不能最后才决定 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-07/03-real-application-480.webp?v=383dad7d39e0 480w, ../assets/updates/2026-12-07/03-real-application-768.webp?v=697374c861e8 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-07/03-real-application-fallback.png?v=c0c170f4e3cf" srcset="../assets/updates/2026-12-07/03-real-application-480.webp?v=383dad7d39e0 480w, ../assets/updates/2026-12-07/03-real-application-768.webp?v=697374c861e8 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="模型多大，不能最后才决定 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-07/04-social-promotion-480.webp?v=b7860a905afd 480w, ../assets/updates/2026-12-07/04-social-promotion-768.webp?v=ad73ae7fefa1 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-07/04-social-promotion-fallback.png?v=20bdb177c415" srcset="../assets/updates/2026-12-07/04-social-promotion-480.webp?v=b7860a905afd 480w, ../assets/updates/2026-12-07/04-social-promotion-768.webp?v=ad73ae7fefa1 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="模型多大，不能最后才决定 配图" width="768" height="960" loading="lazy" decoding="async" /></picture></div>
+    <aside class="update-boundary">
+      <strong>课程边界</strong>
+      <p>3–5 天短训按起点确认范围：3 天聚焦一个优先目标，4–5 天串联首版项目流程；不承诺商业级量产、人人进入正式展览或必然产生销售。</p>
+    </aside>
+    <section class="update-cta">
+      <p>长期招生｜青岛｜3–5 天短训｜评估后预约跟班｜每班最多 10 人。<a href="../#enrollment">查看当前学习方案与费用</a></p>
+      <a href="https://wj.qq.com/s2/27296919/9499/" target="_blank" rel="noopener">填写报名资料 →</a>
+    </section>
+  </main>
+</body>
+</html>
