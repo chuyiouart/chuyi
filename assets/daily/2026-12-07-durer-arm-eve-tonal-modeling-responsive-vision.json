@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "agent_prompt": "[480]\n资产 480 WebP。请严格依据你实际看到的图像像素，验收这张馆藏作品在移动端缩放下的展示质量。确认主要主体（蓝灰纸面上一只从左上伸向右下的手臂与手掌、明暗塑形和纸面边界）是否清楚可读；检查明显压缩块、振铃/光晕、异常模糊、拉伸变形、裁切错误、色带断层或其他缩放/编码伪影。不要依据文件名、尺寸或元数据推断。请明确给出 PASS 或 FAIL，并逐项说明实际观察。该馆藏图没有 GPT 生成文字，OCR 不适用，必须写 ocr_exact_match=N/A；通过时明确写 vision_mobile_readable=true、artifacts=false。\n\n[768]\n资产 768 WebP。请严格依据你实际看到的图像像素，验收这张馆藏作品在移动端缩放下的展示质量。确认主要主体（蓝灰纸面上一只从左上伸向右下的手臂与手掌、明暗塑形和纸面边界）是否清楚可读；检查明显压缩块、振铃/光晕、异常模糊、拉伸变形、裁切错误、色带断层或其他缩放/编码伪影。不要依据文件名、尺寸或元数据推断。请明确给出 PASS 或 FAIL，并逐项说明实际观察。该馆藏图没有 GPT 生成文字，OCR 不适用，必须写 ocr_exact_match=N/A；通过时明确写 vision_mobile_readable=true、artifacts=false。\n\n[1280]\n资产 1280 WebP。请严格依据你实际看到的图像像素，验收这张馆藏作品在移动端缩放下的展示质量。确认主要主体（蓝灰纸面上一只从左上伸向右下的手臂与手掌、明暗塑形和纸面边界）是否清楚可读；检查明显压缩块、振铃/光晕、异常模糊、拉伸变形、裁切错误、色带断层或其他缩放/编码伪影。不要依据文件名、尺寸或元数据推断。请明确给出 PASS 或 FAIL，并逐项说明实际观察。该馆藏图没有 GPT 生成文字，OCR 不适用，必须写 ocr_exact_match=N/A；通过时明确写 vision_mobile_readable=true、artifacts=false。\n\n[fallback]\n资产 fallback JPEG。请严格依据你实际看到的图像像素，验收这张馆藏作品在移动端缩放下的展示质量。确认主要主体（蓝灰纸面上一只从左上伸向右下的手臂与手掌、明暗塑形和纸面边界）是否清楚可读；检查明显压缩块、振铃/光晕、异常模糊、拉伸变形、裁切错误、色带断层或其他缩放/编码伪影。不要依据文件名、尺寸或元数据推断。请明确给出 PASS 或 FAIL，并逐项说明实际观察。该馆藏图没有 GPT 生成文字，OCR 不适用，必须写 ocr_exact_match=N/A；通过时明确写 vision_mobile_readable=true、artifacts=false。",
+  "agent_prompt_sha256": "2d3d1429ba5a9c26c5403933aa507ef64444ccc99a97b35a89594b6d2f4960e3",
+  "agent_output": "[480]\nPASS\n\n实际观察 480 WebP：蓝灰纸面边界完整可见，弯曲的手臂从左下向右上延伸，手掌、五指及所扶圆形体清楚可辨；轮廓线、顺体积转折的细密排线、肘部与指间暗部在移动端尺寸下仍可读。纸面天然斑点与轻微色差保持连续，未见明显压缩块、振铃/光晕、异常模糊、比例拉伸、错误裁切或色带断层。主体没有被画框切断，缩放未产生妨碍阅读的编码伪影。\n\nocr_exact_match=N/A\nvision_mobile_readable=true\nartifacts=false\n\n[768]\nPASS\n\n实际观察 768 WebP：整张蓝灰纸与四边边缘完整，手臂、手腕、手掌、手指及圆形体的关系清楚；白色提亮、灰黑排线和转折暗部层次自然，指节与前臂的结构在移动端缩放下可读。未见明显块效应、边缘振铃、异常锐化光晕、异常模糊、拉伸变形、错误裁切、背景色带断层或其他缩放伪影。\n\nocr_exact_match=N/A\nvision_mobile_readable=true\nartifacts=false\n\n[1280]\nPASS\n\n实际观察 1280 WebP：画幅与纸面边界完整，手臂由肘部至手掌的连续轮廓、各手指对圆形体的包覆、细密交叉排线和白色高光均清楚可读；蓝灰纸的纤维感、斑点和综合色阶过渡自然。未见明显压缩块、振铃/光晕、异常模糊、几何拉伸、错误裁切、色带断层或编码造成的局部破损。\n\nocr_exact_match=N/A\nvision_mobile_readable=true\nartifacts=false\n\n[fallback]\nPASS\n\n实际观察 fallback JPEG：构图、比例和纸面边界完整，弯曲手臂、手掌与手指、圆形体及明暗塑形均清晰；细线排线、白色提亮与蓝灰底色过渡保持自然，适合移动端缩放阅读。未见明显 JPEG 方块、轮廓振铃/光晕、异常模糊、拉伸变形、错误裁切、色带断层或其他妨碍主体辨识的压缩伪影。\n\nocr_exact_match=N/A\nvision_mobile_readable=true\nartifacts=false",
+  "agent_output_sha256": "a42c17fcc2f89c17cff99323c8442662155d3b417aecaa15a4b927dbdda6745c",
+  "results": {
+    "480": {
+      "image_sha256": "a04511405270d5c1580fbc589aa278894625d58f734539d4de1bc65fa41a20a1",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "058f1b009e6763eb9cc0e0b054099024b83f4193f38df18c0e51334f3a6301d3",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "eec389460adf911926eafad7754e398c8345057af3cabe5d3dc930e9f4c779d7",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "6b689821efce9cb6196081e734a70f27b59cbb45f7a62e6ab3fc62f13a863665",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
