@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 44474,
+      "format": "webp",
+      "height": 600,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-07-durer-arm-eve-tonal-modeling-480.webp",
+      "quality": 84,
+      "sha256": "a04511405270d5c1580fbc589aa278894625d58f734539d4de1bc65fa41a20a1",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 139450,
+      "format": "webp",
+      "height": 960,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-07-durer-arm-eve-tonal-modeling-768.webp",
+      "quality": 84,
+      "sha256": "058f1b009e6763eb9cc0e0b054099024b83f4193f38df18c0e51334f3a6301d3",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 438672,
+      "format": "webp",
+      "height": 1601,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-07-durer-arm-eve-tonal-modeling-1280.webp",
+      "quality": 84,
+      "sha256": "eec389460adf911926eafad7754e398c8345057af3cabe5d3dc930e9f4c779d7",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 535669,
+    "format": "jpeg",
+    "height": 1601,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-07-durer-arm-eve-tonal-modeling-fallback.jpg",
+    "quality": 84,
+    "sha256": "6b689821efce9cb6196081e734a70f27b59cbb45f7a62e6ab3fc62f13a863665",
+    "width": 1280
+  },
+  "original_bytes": 4399081,
+  "original_height": 3400,
+  "original_path": "assets/daily/2026-12-07-durer-arm-eve-tonal-modeling.jpg",
+  "original_sha256": "1c0ee7f0854aa19b120bfb2ad82657f341abf7ed17636a3164375a8ea4cd723a",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1965.470/1965.470_print.jpg",
+  "original_width": 2719,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-07-durer-arm-eve-tonal-modeling-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-07-durer-arm-eve-tonal-modeling-480.webp?v=a04511405270 480w, 2026-12-07-durer-arm-eve-tonal-modeling-768.webp?v=058f1b009e67 768w, 2026-12-07-durer-arm-eve-tonal-modeling-1280.webp?v=eec389460adf 1280w"
+}
