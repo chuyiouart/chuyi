@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 78884,
+      "format": "webp",
+      "height": 688,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-08-hokusai-ono-waterfall-flow-480.webp",
+      "quality": 84,
+      "sha256": "ab14225f228c163097af1e44f83b40086a92be70de4a5ab6815c69a48266131e",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 191394,
+      "format": "webp",
+      "height": 1101,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-08-hokusai-ono-waterfall-flow-768.webp",
+      "quality": 84,
+      "sha256": "85aff6ea4067077e556443f26e1da05116e4966c4566e310ad50bb94ce62e561",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 506370,
+      "format": "webp",
+      "height": 1836,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-08-hokusai-ono-waterfall-flow-1280.webp",
+      "quality": 84,
+      "sha256": "4538e8d05f98cc3d45193be6f54b34f503e49aec7fd52e72a7773c12371562f0",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 683157,
+    "format": "jpeg",
+    "height": 1836,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-08-hokusai-ono-waterfall-flow-fallback.jpg",
+    "quality": 84,
+    "sha256": "f3734a73f5531f2f19b3fd5f6c501b693f9ba8094d1c720d72be2a8de4582c00",
+    "width": 1280
+  },
+  "original_bytes": 3139607,
+  "original_height": 3400,
+  "original_path": "assets/daily/2026-12-08-hokusai-ono-waterfall-flow.jpg",
+  "original_sha256": "546060440a4d9eb9ee20314942cf1e5a3b4e7a1da57f2248b6f38331b948e5cc",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1916.1137/1916.1137_print.jpg",
+  "original_width": 2371,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-08-hokusai-ono-waterfall-flow-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-08-hokusai-ono-waterfall-flow-480.webp?v=ab14225f228c 480w, 2026-12-08-hokusai-ono-waterfall-flow-768.webp?v=85aff6ea4067 768w, 2026-12-08-hokusai-ono-waterfall-flow-1280.webp?v=4538e8d05f98 1280w"
+}
