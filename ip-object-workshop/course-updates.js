@@ -3776,16 +3776,32 @@ window.WORKSHOP_UPDATES = [
     "date": "2026-12-08",
     "type": "视频",
     "time": "19:30",
-    "title": "让 AI 帮忙写 Blender 脚本，先搭一个初版模型",
-    "summary": "今天聊聊让 AI 帮忙写 Blender 脚本，先搭一个初版模型。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "title": "AI写了脚本，初版模型还要这样查",
+    "summary": "先把单位、体块和对象结构说清，再让AI写Blender脚本。脚本能运行不等于模型能继续用，初版还要人工检查和留版本。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
-    "cover": "",
-    "published": false,
-    "url": "",
-    "status": "planned",
+    "cover": "./assets/updates/2026-12-08/01-website-hero-fallback.png?v=921f968427fd",
+    "published": true,
+    "url": "./updates/2026-12-08-check-ai-blender-script-first-model.html",
+    "status": "published",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 2 / Gate 2",
-    "editorial_angle": "约束比较"
+    "editorial_angle": "约束比较",
+    "source_id": "workshop:2026-12-08",
+    "media_status": "complete",
+    "passedRoles": [
+      "website_hero",
+      "core_explanation",
+      "real_application",
+      "social_promotion"
+    ],
+    "pendingRoles": [],
+    "coverImage": {
+      "srcset": "./assets/updates/2026-12-08/01-website-hero-480.webp?v=584886dcb3c8 480w, ./assets/updates/2026-12-08/01-website-hero-768.webp?v=0d0e433cfdf3 768w, ./assets/updates/2026-12-08/01-website-hero-1280.webp?v=3828ba473b95 1280w",
+      "sizes": "(max-width: 680px) 100vw, 760px",
+      "fallback": "./assets/updates/2026-12-08/01-website-hero-fallback.png?v=921f968427fd",
+      "width": 960,
+      "height": 540
+    }
   },
   {
     "date": "2026-12-09",
@@ -5120,6 +5136,21 @@ window.WORKSHOP_UPDATES = [
     "status": "planned",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 2 / Gate 2",
+    "editorial_angle": "入门判断"
+  },
+  {
+    "date": "2027-03-08",
+    "type": "图文",
+    "time": "11:30",
+    "title": "模型里的单位弄错了，打印出来会怎样？",
+    "summary": "今天聊聊模型里的单位弄错了，打印出来会怎样。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "writing_policy_version": "ip-workshop-plain-language-v1",
+    "cover": "",
+    "published": false,
+    "url": "",
+    "status": "planned",
+    "content_policy_version": "ip-workshop-evergreen-v1",
+    "course_stage": "Day 3 / Gate 3",
     "editorial_angle": "入门判断"
   }
 ];

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="先把单位、体块和对象结构说清，再让AI写Blender脚本。脚本能运行不等于模型能继续用，初版还要人工检查和留版本。" />
+  <title>AI写了脚本，初版模型还要这样查 | IP 实物化实战营</title>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../course.css" />
+  <link rel="stylesheet" href="../update-article.css" />
+</head>
+<body class="update-page">
+  <header class="update-header">
+    <a href="../#updates">← 返回每日公开更新</a>
+    <a class="update-brand" href="../#course-intro">IP 实物化实战营</a>
+  </header>
+  <main class="update-article">
+    <header class="update-article-title">
+      <p class="update-meta"><time datetime="2026-12-08">2026-12-08</time> · 视频</p>
+      <h1>AI写了脚本，初版模型还要这样查</h1>
+      <p class="update-lead">AI可以很快写出一段Blender脚本，但一句‘帮我搭个角色’没有说明单位、体块、对象层级和可调参数。脚本可能顺利运行，得到的却只是一个难以继续修改的形体。
+
+初版模型的价值不在于看起来像成品，而在于把想法变成可编辑、可检查的结构。对象混在一起、缩放不清、模块边界错误，后面的人工修模和打印检查都会更费时间。</p>
+    </header>
+    <figure class="update-hero">
+      <picture><source type="image/webp" srcset="../assets/updates/2026-12-08/01-website-hero-480.webp?v=584886dcb3c8 480w, ../assets/updates/2026-12-08/01-website-hero-768.webp?v=0d0e433cfdf3 768w, ../assets/updates/2026-12-08/01-website-hero-1280.webp?v=3828ba473b95 1280w" sizes="(max-width: 680px) 100vw, 760px" /><img src="../assets/updates/2026-12-08/01-website-hero-fallback.png?v=921f968427fd" srcset="../assets/updates/2026-12-08/01-website-hero-480.webp?v=584886dcb3c8 480w, ../assets/updates/2026-12-08/01-website-hero-768.webp?v=0d0e433cfdf3 768w, ../assets/updates/2026-12-08/01-website-hero-1280.webp?v=3828ba473b95 1280w" sizes="(max-width: 680px) 100vw, 760px" alt="AI写了脚本，初版模型还要这样查" width="960" height="540" loading="eager" decoding="async" fetchpriority="high" /></picture>
+      <figcaption>课程流程示意图，不是往期学员案例。</figcaption>
+    </figure>
+    <section class="update-section"><h2>具体问题</h2><p>AI可以很快写出一段Blender脚本，但一句‘帮我搭个角色’没有说明单位、体块、对象层级和可调参数。脚本可能顺利运行，得到的却只是一个难以继续修改的形体。</p><p>初版模型的价值不在于看起来像成品，而在于把想法变成可编辑、可检查的结构。对象混在一起、缩放不清、模块边界错误，后面的人工修模和打印检查都会更费时间。</p></section><section class="update-section"><h2>核心判断</h2><p>先把对象、单位、主要体块、必须保留的关系和输出结构写清，再让AI说明方案并生成脚本。第一版只需要建立正确的起点，不必一次补齐细节。</p><p>脚本运行成功只是技术上的第一步。对象层级、原点、缩放、几何边界和参数能否修改，仍要由人逐项检查；发现问题时只改对应部分，并保留前一版。</p></section><section class="update-section"><h2>步骤或标准</h2><p>把AI写脚本分成输入、试跑、检查和留档四件事，每一步都有能回看的结果。</p><ul><li>把输入写成一张短清单：要做什么对象、使用什么单位、主要体块有哪些、哪些尺寸或比例必须保留，以及希望脚本创建哪些对象和参数。不要只给一张图或一句‘照着做’。</li><li>让AI先解释方案，再给脚本。要求它说明会创建哪些对象、对象之间怎样组织、哪些数值可修改、运行环境和前提是什么；看不懂的步骤先问清，不直接执行。</li><li>在副本和空白场景里运行。保存当前文件，确认Blender版本与单位，避免脚本覆盖已有对象、改动无关设置或把错误结果写进原文件。</li><li>检查脚本有没有真的生成预期结构。核对对象数量、层级、原点、单位、缩放、主要体块、对称或镜像关系，以及有没有重叠、破面或意外多出的几何。</li><li>把关键参数改一次。尺寸、分段或体块关系如果无法单独调整，说明初版虽然看起来像模型，却不方便继续修；记录问题后让AI只改对应脚本段。</li><li>保存脚本、输入、运行结果和失败信息。给版本编号，写清人工改过什么；再进入手工修模、封闭性、法线、壁厚、连接和实物小样检查。</li></ul></section><section class="update-section"><h2>常见错误</h2><p>最常见的问题不是脚本完全报错，而是它看似完成，却没有留下能继续修改的结构。</p><ul><li>只说‘帮我生成这个角色’，没有单位、体块和输出要求。后果是AI只能猜，脚本即使能跑，形体和对象结构也很难接着用。</li><li>把脚本直接跑在唯一的正式文件里。后果是已有对象、集合或设置可能被改动，出错后难以回到运行前状态。</li><li>看到视窗里出现模型就算完成。后果是重叠面、错误缩放、混在一起的对象和不可编辑结构会被带进后续修模。</li><li>一次让AI重写整份脚本。后果是已经正确的部分也会变化，错误来源更难定位，版本之间无法比较。</li><li>没有保存输入、脚本和报错信息。后果是下一次无法复现，也说不清人工做了哪些判断和修改。</li></ul></section><section class="update-section"><h2>与短期课程的关系</h2><p>这项练习属于阶段2的AI辅助建模与人工修模。做完后要能拿出明确输入、可复现脚本、独立运行副本、对象与单位检查结果、一次参数修改记录和保留问题的初版模型。进入下一阶段前，还要继续检查封闭性、法线、壁厚、连接、重心和导出尺寸。</p><p>3天聚焦路线可以围绕一个已有角色搭出可编辑初版并修正一个关键结构；4–5天可在初版通过人工检查后继续做局部样与打印验证。脚本结构仍混乱时就留在当前阶段，不用后续工序掩盖问题。</p></section><section class="update-section"><h2>事实 / 案例 / 完成度边界</h2><p>本文依据课程阶段2的AI辅助脚本、版本管理和人工验收方法编写。当天视觉规划用原创陶瓷人形‘试行者’、无字三维初版、两种对象组织和模块试装解释方法；配图是课程方向示意，不是真实学员、真实课堂、真实脚本输出或已烧制作品。</p><p>3–5天能推进到哪里取决于输入资料、角色复杂度、软件基础和测试结果。课程不承诺AI原生生成可制造模型，也不承诺一段脚本同时完成精细造型、打印结构、涂装、包装和商业级成品；模型仍需人工修正与实物验证。</p></section><section class="update-section"><h2>报名入口</h2><p>如果你已有 IP / 角色资产，可以提交有权使用的草图、模型、目标实物形式、当前软件文件、最想自动化的一段工作和可到课时间。我们会先看输入是否足够，再决定脚本从哪里起步。</p><p>如果你只有想法、草图或初步设定，也可以提交原创设想、希望保留的造型关系、目标、现有软件基础和可到课时间。我们会先缩小到一个可验证的初版，再安排青岛3–5天短训。公开报名地址：https://wj.qq.com/s2/27296919/9499/</p></section>
+    <div class="update-gallery"><picture><source type="image/webp" srcset="../assets/updates/2026-12-08/02-core-explanation-480.webp?v=ff62fab0a306 480w, ../assets/updates/2026-12-08/02-core-explanation-768.webp?v=5b9d22fdba48 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-08/02-core-explanation-fallback.png?v=e641caeeaa6a" srcset="../assets/updates/2026-12-08/02-core-explanation-480.webp?v=ff62fab0a306 480w, ../assets/updates/2026-12-08/02-core-explanation-768.webp?v=5b9d22fdba48 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="AI写了脚本，初版模型还要这样查 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-08/03-real-application-480.webp?v=c7308807a550 480w, ../assets/updates/2026-12-08/03-real-application-768.webp?v=eef32bdf2c50 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-08/03-real-application-fallback.png?v=343d4bfb5623" srcset="../assets/updates/2026-12-08/03-real-application-480.webp?v=c7308807a550 480w, ../assets/updates/2026-12-08/03-real-application-768.webp?v=eef32bdf2c50 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="AI写了脚本，初版模型还要这样查 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-08/04-social-promotion-480.webp?v=fba2bfd8c2e2 480w, ../assets/updates/2026-12-08/04-social-promotion-768.webp?v=439811503307 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-08/04-social-promotion-fallback.png?v=636dcf926e39" srcset="../assets/updates/2026-12-08/04-social-promotion-480.webp?v=fba2bfd8c2e2 480w, ../assets/updates/2026-12-08/04-social-promotion-768.webp?v=439811503307 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="AI写了脚本，初版模型还要这样查 配图" width="768" height="960" loading="lazy" decoding="async" /></picture></div>
+    <aside class="update-boundary">
+      <strong>课程边界</strong>
+      <p>3–5 天短训按起点确认范围：3 天聚焦一个优先目标，4–5 天串联首版项目流程；不承诺商业级量产、人人进入正式展览或必然产生销售。</p>
+    </aside>
+    <section class="update-cta">
+      <p>长期招生｜青岛｜3–5 天短训｜评估后预约跟班｜每班最多 10 人。<a href="../#enrollment">查看当前学习方案与费用</a></p>
+      <a href="https://wj.qq.com/s2/27296919/9499/" target="_blank" rel="noopener">填写报名资料 →</a>
+    </section>
+  </main>
+</body>
+</html>
