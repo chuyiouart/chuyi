@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "agent_prompt": "Asset: 480 WebP. Inspect this exact file visually as a mobile-width Daily Art image. Report whether the artwork’s main subject and key compositional forms remain clearly readable at mobile scale, and whether there are any visible compression or scaling artifacts (blocking, ringing, banding, severe blur, jagged edges, corruption, or unintended cropping). This is an official museum image with no GPT-generated text, so OCR exact-match is N/A. Return a concise, asset-specific assessment and explicit pass/fail for mobile readability and artifacts.\n\nAsset: 768 WebP. Inspect this exact file visually as a mobile-width Daily Art image. Report whether the artwork’s main subject and key compositional forms remain clearly readable at mobile scale, and whether there are any visible compression or scaling artifacts (blocking, ringing, banding, severe blur, jagged edges, corruption, or unintended cropping). This is an official museum image with no GPT-generated text, so OCR exact-match is N/A. Return a concise, asset-specific assessment and explicit pass/fail for mobile readability and artifacts.\n\nAsset: 1280 WebP. Inspect this exact file visually as a mobile-width Daily Art image. Report whether the artwork’s main subject and key compositional forms remain clearly readable at mobile scale, and whether there are any visible compression or scaling artifacts (blocking, ringing, banding, severe blur, jagged edges, corruption, or unintended cropping). This is an official museum image with no GPT-generated text, so OCR exact-match is N/A. Return a concise, asset-specific assessment and explicit pass/fail for mobile readability and artifacts.\n\nAsset: fallback JPEG. Inspect this exact file visually as a mobile-width Daily Art image. Report whether the artwork’s main subject and key compositional forms remain clearly readable at mobile scale, and whether there are any visible compression or scaling artifacts (blocking, ringing, banding, severe blur, jagged edges, corruption, or unintended cropping). This is an official museum image with no GPT-generated text, so OCR exact-match is N/A. Return a concise, asset-specific assessment and explicit pass/fail for mobile readability and artifacts.",
+  "agent_prompt_sha256": "17723abb6cd054cdfbd4926c2d43065f879d5df18ee5ef5211d2e12a9ecc4fcc",
+  "agent_output": "480 WebP: The tall waterfall, enclosing cliffs and trees, small red building, travelers, bridge, and foaming stream remain clearly distinguishable at mobile scale. Fine printed details and the upper-right inscription naturally become small, but the principal subject and compositional flow remain readable. No visible blocking, ringing, banding, severe blur, jagged-edge damage, corruption, or unintended cropping. Mobile readability: PASS. Artifacts: PASS (none visible).\n\n768 WebP: The waterfall’s dark vertical bands, rock walls, foliage masses, red building, travelers, bridge, and lower stream are all clearly readable at mobile scale, with more fine linework retained than in the 480 asset. No visible blocking, ringing, banding, severe blur, jagged-edge damage, corruption, or unintended cropping. Mobile readability: PASS. Artifacts: PASS (none visible).\n\n1280 WebP: The complete vertical composition is clear, including the waterfall ribbons and spray dots, cliff textures, tree silhouettes, building structure, figures, bridge, and patterned water. Fine woodblock linework remains coherent when scaled down. No visible blocking, ringing, banding, severe blur, jagged-edge damage, corruption, or unintended cropping. Mobile readability: PASS. Artifacts: PASS (none visible).\n\nFallback JPEG: The entire artwork and its principal hierarchy remain clear at mobile scale: the waterfall dominates, framed by cliffs and trees, while the building, travelers, bridge, and stream remain identifiable. The image is complete and naturally detailed, with no visible blocking, ringing, banding, severe blur, jagged-edge damage, corruption, or unintended cropping. Mobile readability: PASS. Artifacts: PASS (none visible).",
+  "agent_output_sha256": "5efc42225af91c83c143ba0e84b19bde284bc58564271d5deef404c814defbb8",
+  "results": {
+    "480": {
+      "image_sha256": "ab14225f228c163097af1e44f83b40086a92be70de4a5ab6815c69a48266131e",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "85aff6ea4067077e556443f26e1da05116e4966c4566e310ad50bb94ce62e561",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "4538e8d05f98cc3d45193be6f54b34f503e49aec7fd52e72a7773c12371562f0",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "f3734a73f5531f2f19b3fd5f6c501b693f9ba8094d1c720d72be2a8de4582c00",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
