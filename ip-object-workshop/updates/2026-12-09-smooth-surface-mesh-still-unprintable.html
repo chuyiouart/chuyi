@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="材质和灯光会把开口、叠面与翻转法线藏起来。打印前要检查壳体、面的方向、壁厚和切片结果，再用局部样验证。" />
+  <title>表面很光滑，网格也可能有问题 | IP 实物化实战营</title>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../course.css" />
+  <link rel="stylesheet" href="../update-article.css" />
+</head>
+<body class="update-page">
+  <header class="update-header">
+    <a href="../#updates">← 返回每日公开更新</a>
+    <a class="update-brand" href="../#course-intro">IP 实物化实战营</a>
+  </header>
+  <main class="update-article">
+    <header class="update-article-title">
+      <p class="update-meta"><time datetime="2026-12-09">2026-12-09</time> · 图文</p>
+      <h1>表面很光滑，网格也可能有问题</h1>
+      <p class="update-lead">模型在视窗里很圆润，转动起来也没有明显破洞，并不代表它已经能打印。平滑着色、材质和灯光会把开口边、叠面、翻转法线和内部多余面藏起来。
+
+这些问题进入切片后，可能表现为某几层突然缺失、空腔被错误填满、薄片消失或局部重复。等到完整打印才发现，不只浪费时间和材料，也会让后面的修模方向变得混乱。</p>
+    </header>
+    <figure class="update-hero">
+      <picture><source type="image/webp" srcset="../assets/updates/2026-12-09/01-website-hero-480.webp?v=39e3335276ca 480w, ../assets/updates/2026-12-09/01-website-hero-768.webp?v=f6046dd35541 768w, ../assets/updates/2026-12-09/01-website-hero-1280.webp?v=e838163d291a 1280w" sizes="(max-width: 680px) 100vw, 760px" /><img src="../assets/updates/2026-12-09/01-website-hero-fallback.png?v=b05d072de628" srcset="../assets/updates/2026-12-09/01-website-hero-480.webp?v=39e3335276ca 480w, ../assets/updates/2026-12-09/01-website-hero-768.webp?v=f6046dd35541 768w, ../assets/updates/2026-12-09/01-website-hero-1280.webp?v=e838163d291a 1280w" sizes="(max-width: 680px) 100vw, 760px" alt="表面很光滑，网格也可能有问题" width="1280" height="720" loading="eager" decoding="async" fetchpriority="high" /></picture>
+      <figcaption>课程流程示意图，不是往期学员案例。</figcaption>
+    </figure>
+    <section class="update-section"><h2>具体问题</h2><p>模型在视窗里很圆润，转动起来也没有明显破洞，并不代表它已经能打印。平滑着色、材质和灯光会把开口边、叠面、翻转法线和内部多余面藏起来。</p><p>这些问题进入切片后，可能表现为某几层突然缺失、空腔被错误填满、薄片消失或局部重复。等到完整打印才发现，不只浪费时间和材料，也会让后面的修模方向变得混乱。</p></section><section class="update-section"><h2>核心判断</h2><p>把‘外观看着顺’和‘网格结构可检查’分开。可继续制作的模型，至少要说清壳体是否闭合、法线是否一致、有没有重叠和内部面、关键位置有没有足够厚度。</p><p>软件检查只能帮忙找到风险，不能替代人工判断。修正后还要重新切片，并用关键局部样或小尺寸样验证；文件能导出、能切片，也不等于实物一定成功。</p></section><section class="update-section"><h2>步骤或标准</h2><p>检查顺序可以从壳体、面的方向和厚度开始，再进入切片与局部实测。每一步都保留能回看的结果。</p><ul><li>先保留原文件副本，再检查模型是不是一个清楚的壳体。查找开口边、孤立小片、内部多余面和互相穿插的部分，不要在唯一版本上直接清理。</li><li>关闭平滑显示或换成能看出面的检查方式。逐块看法线方向、面是否翻转、同一位置是否叠了两层，以及镜像或合并后有没有留下接缝。</li><li>检查壁厚和最薄位置。头部、手指、衣角、负形转角和连接附近尤其容易看着完整、实际却只有单面或薄到无法稳定制作。</li><li>把可疑区域单独截出做局部检查。修正开口、重叠和内部面后，重新运行网格检查，不用一次重做整个角色。</li><li>再做切片预览。看每层轮廓是否连续、有没有突然消失的薄片、空腔是否合理，以及支撑和摆放方向会不会暴露新的问题。</li><li>最后做一个小尺寸或关键局部样。记录软件版本、检查结果、修过的位置和实测反馈，通过后才继续完整打印或下一轮修模。</li></ul></section><section class="update-section"><h2>常见错误</h2><p>最容易误判的情况，是把显示效果当成几何事实，或者用一次自动修复代替逐处判断。</p><ul><li>只看渲染图很顺滑，就认为模型已经封闭。后果是开口边、内部面和叠面被材质与灯光遮住，切片时才出现缺层或异常填充。</li><li>用平滑着色掩盖破面和法线问题。后果是外观暂时变顺，几何错误仍在，导出或换软件后会重新暴露。</li><li>发现一个孔就直接自动封闭全部开口。后果是眼窝、衣口或需要保留的空腔也可能被错误封死，还会产生新的内部面。</li><li>只查模型是否封闭，不看壁厚与连接。后果是文件能切片，薄边、细连接和悬空结构仍可能在制作时变形或断裂。</li><li>修完不重新切片，也不留版本。后果是无法确认修改是否真的解决问题，新的破面或尺寸变化也难以追踪。</li></ul></section><section class="update-section"><h2>与短期课程的关系</h2><p>这项练习属于阶段2的AI辅助建模与人工修模。做完后要能拿出原文件副本、网格问题位置、法线和壁厚检查、修订版本以及切片预览。进入下一阶段前，还要确认单位、尺寸、连接、重心和关键局部样都能对应。</p><p>3天聚焦路线可以围绕一个已有角色修清最影响打印的网格问题，并完成一次局部验证；4–5天可在检查通过后继续切片、支撑和灰模测试。只要壳体、厚度或连接仍说不清，就留在当前阶段继续修，不急着打印完整件。</p></section><section class="update-section"><h2>事实 / 案例 / 完成度边界</h2><p>本文依据课程阶段2的网格检查、人工修模和阶段3前的实物验证要求编写。当天视觉规划用原创软胶人形‘藏缝者’和暖灰壳体剖面解释开口、叠面与壁厚；配图是课程方向示意，不是真实学员、真实课堂、真实打印失败或已经生产的软胶作品。</p><p>3–5天能推进到哪里，取决于原文件质量、角色复杂度、错误数量、目标尺寸和测试结果。课程不承诺AI或自动修复一键得到可制造模型，也不承诺完成精细造型、完整打印、涂装、包装和商业级成品；最终仍要人工修正与实物验证。</p></section><section class="update-section"><h2>报名入口</h2><p>如果你已有 IP / 角色资产，可以提交有权使用的模型、目标尺寸、计划使用的打印方式、当前报错或切片截图，以及可到课时间。我们会先判断最值得检查的网格和结构问题。</p><p>如果你只有想法、草图或初步设定，也可以提交原创设想、希望做成的实物形式、目标和可到课时间。我们会先缩小到一个可验证的形体与局部，再安排青岛3–5天短训。公开报名地址：https://wj.qq.com/s2/27296919/9499/</p></section>
+    <div class="update-gallery"><picture><source type="image/webp" srcset="../assets/updates/2026-12-09/02-core-explanation-480.webp?v=1f8c891108aa 480w, ../assets/updates/2026-12-09/02-core-explanation-768.webp?v=dc768b6bfb7e 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-09/02-core-explanation-fallback.png?v=f76f2c167c64" srcset="../assets/updates/2026-12-09/02-core-explanation-480.webp?v=1f8c891108aa 480w, ../assets/updates/2026-12-09/02-core-explanation-768.webp?v=dc768b6bfb7e 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="表面很光滑，网格也可能有问题 配图" width="960" height="960" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-09/03-real-application-480.webp?v=53a343ab0fc0 480w, ../assets/updates/2026-12-09/03-real-application-768.webp?v=6023bc601a50 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-09/03-real-application-fallback.png?v=ab9c2efc55fe" srcset="../assets/updates/2026-12-09/03-real-application-480.webp?v=53a343ab0fc0 480w, ../assets/updates/2026-12-09/03-real-application-768.webp?v=6023bc601a50 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="表面很光滑，网格也可能有问题 配图" width="960" height="960" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-09/04-social-promotion-480.webp?v=b520060373b0 480w, ../assets/updates/2026-12-09/04-social-promotion-768.webp?v=478e0070c31a 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-09/04-social-promotion-fallback.png?v=367de501547d" srcset="../assets/updates/2026-12-09/04-social-promotion-480.webp?v=b520060373b0 480w, ../assets/updates/2026-12-09/04-social-promotion-768.webp?v=478e0070c31a 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="表面很光滑，网格也可能有问题 配图" width="768" height="960" loading="lazy" decoding="async" /></picture></div>
+    <aside class="update-boundary">
+      <strong>课程边界</strong>
+      <p>3–5 天短训按起点确认范围：3 天聚焦一个优先目标，4–5 天串联首版项目流程；不承诺商业级量产、人人进入正式展览或必然产生销售。</p>
+    </aside>
+    <section class="update-cta">
+      <p>长期招生｜青岛｜3–5 天短训｜评估后预约跟班｜每班最多 10 人。<a href="../#enrollment">查看当前学习方案与费用</a></p>
+      <a href="https://wj.qq.com/s2/27296919/9499/" target="_blank" rel="noopener">填写报名资料 →</a>
+    </section>
+  </main>
+</body>
+</html>
