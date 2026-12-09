@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 28490,
+      "format": "webp",
+      "height": 464,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-09-egypt-marsh-layered-contours-480.webp",
+      "quality": 84,
+      "sha256": "08c192988fb9c48958fd8d934fd44f2a1bf76003dcead426d9d886101a602aa0",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 64492,
+      "format": "webp",
+      "height": 742,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-09-egypt-marsh-layered-contours-768.webp",
+      "quality": 84,
+      "sha256": "1fc40f20a9ada2475f29a4c61d3f5a255fb499d2026537c618f13081c2d19507",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 176756,
+      "format": "webp",
+      "height": 1236,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-09-egypt-marsh-layered-contours-1280.webp",
+      "quality": 84,
+      "sha256": "5d20938db8b631a0326cf91275f529903a7e7743eb8bcd0230a6c98930e43e09",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 287545,
+    "format": "jpeg",
+    "height": 1236,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-09-egypt-marsh-layered-contours-fallback.jpg",
+    "quality": 84,
+    "sha256": "3513da93af44b0c7de1a46d38fbea0845620e867ea97e67c5011b9491739db87",
+    "width": 1280
+  },
+  "original_bytes": 7653696,
+  "original_height": 3284,
+  "original_path": "assets/daily/2026-12-09-egypt-marsh-layered-contours.jpg",
+  "original_sha256": "f6b641d703d23fb49b929dc7424967f0acaeca733597f41e0f53b657a35ce745",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1949.498/1949.498_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-09-egypt-marsh-layered-contours-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-09-egypt-marsh-layered-contours-480.webp?v=08c192988fb9 480w, 2026-12-09-egypt-marsh-layered-contours-768.webp?v=1fc40f20a9ad 768w, 2026-12-09-egypt-marsh-layered-contours-1280.webp?v=5d20938db8b6 1280w"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "agent_prompt": "Asset: 480 WebP. OUART Daily Art responsive-image Vision QA for 2026-12-09. Inspect this exact file visually, as if scaled to a mobile viewport. Determine whether the artwork’s principal subject (the ancient Egyptian marsh relief, including cat, birds, papyrus stems, and carved contours) remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Report the asset label 480, observed content, mobile readability, and artifacts. Conclude explicitly with vision_mobile_readable=true or false, artifacts=false or true, and ocr_exact_match=N/A. Do not infer quality from metadata, dimensions, hashes, or decoding; judge the displayed pixels.\n\nAsset: 768 WebP. OUART Daily Art responsive-image Vision QA for 2026-12-09. Inspect this exact file visually, as if scaled to a mobile viewport. Determine whether the artwork’s principal subject (the ancient Egyptian marsh relief, including cat, birds, papyrus stems, and carved contours) remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Report the asset label 768, observed content, mobile readability, and artifacts. Conclude explicitly with vision_mobile_readable=true or false, artifacts=false or true, and ocr_exact_match=N/A. Do not infer quality from metadata, dimensions, hashes, or decoding; judge the displayed pixels.\n\nAsset: 1280 WebP. OUART Daily Art responsive-image Vision QA for 2026-12-09. Inspect this exact file visually, as if scaled to a mobile viewport. Determine whether the artwork’s principal subject (the ancient Egyptian marsh relief, including cat, birds, papyrus stems, and carved contours) remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Report the asset label 1280, observed content, mobile readability, and artifacts. Conclude explicitly with vision_mobile_readable=true or false, artifacts=false or true, and ocr_exact_match=N/A. Do not infer quality from metadata, dimensions, hashes, or decoding; judge the displayed pixels.\n\nAsset: fallback JPEG. OUART Daily Art responsive-image Vision QA for 2026-12-09. Inspect this exact file visually, as if scaled to a mobile viewport. Determine whether the artwork’s principal subject (the ancient Egyptian marsh relief, including cat, birds, papyrus stems, and carved contours) remains clearly readable and whether there are any visible compression or scaling artifacts. This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Report the asset label fallback, observed content, mobile readability, and artifacts. Conclude explicitly with vision_mobile_readable=true or false, artifacts=false or true, and ocr_exact_match=N/A. Do not infer quality from metadata, dimensions, hashes, or decoding; judge the displayed pixels.",
+  "agent_prompt_sha256": "c3122dd3656e4c11682b00be509b3f537e38b2c47ae7e8939ab0892e29321306",
+  "agent_output": "480 WebP: The limestone fragment is fully visible against the neutral background. The two large birds at the top, the smaller birds at lower right, the cat-like animal below, repeated papyrus stems and blossoms, and the principal carved contour lines remain distinguishable at mobile scale. The smallest surface wear and pigment traces are naturally reduced, but the subject and layered vertical rhythm stay clear. No visible blocking, ringing, banding, severe blur, jagged-edge damage, corruption, or unintended cropping. vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.\n\n768 WebP: The complete irregular relief fragment is clear. The large upper birds, papyrus flowers and straight stems, lower animal and birds, broken stone edges, incised outlines, and faded color areas remain readable when viewed at mobile scale. Fine carving is better retained than in the 480 asset, with no visible compression blocks, halos, banding, scaling distortion, corruption, or unintended crop. vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.\n\n1280 WebP: The relief’s entire composition is crisp and coherent at mobile scaling: upper birds overlap the papyrus field, repeated stems organize the slab, and the lower cat and birds are clearly separated by carved contours. Stone texture, damaged edges, shallow relief, and residual pigment remain natural rather than digitally distorted. No visible blocking, ringing, banding, severe blur, jagged-edge damage, corruption, or unintended cropping. vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.\n\nFallback JPEG: The full limestone fragment and its visual hierarchy remain clear at mobile scale. The upper birds, lower cat and birds, papyrus stems and blossoms, carved outlines, weathered surface, and irregular perimeter are all identifiable. The neutral background is smooth and the object edges are intact; no visible blocking, ringing, banding, severe blur, scaling artifacts, corruption, or unintended cropping are present. vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.",
+  "agent_output_sha256": "8da46fc16002a04691ba8d301eb4ae1f1d9e1218fa6d833e11cbafe678fce466",
+  "results": {
+    "480": {
+      "image_sha256": "08c192988fb9c48958fd8d934fd44f2a1bf76003dcead426d9d886101a602aa0",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "1fc40f20a9ada2475f29a4c61d3f5a255fb499d2026537c618f13081c2d19507",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "5d20938db8b631a0326cf91275f529903a7e7743eb8bcd0230a6c98930e43e09",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "3513da93af44b0c7de1a46d38fbea0845620e867ea97e67c5011b9491739db87",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
