@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 11402,
+      "format": "webp",
+      "height": 744,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-10-goryeo-chrysanthemum-bottle-contour-480.webp",
+      "quality": 84,
+      "sha256": "62e5a9ac094f5320dc7f147f9320b6afb7b84d473fcb3525fbd272627b2cba8b",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 26864,
+      "format": "webp",
+      "height": 1190,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-10-goryeo-chrysanthemum-bottle-contour-768.webp",
+      "quality": 84,
+      "sha256": "3f24b190c10d37a95db18bd82265c7650d7ebeaa7706351bb57c7999834f2858",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 73374,
+      "format": "webp",
+      "height": 1983,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-10-goryeo-chrysanthemum-bottle-contour-1280.webp",
+      "quality": 84,
+      "sha256": "50b80a87c63df185393243434cabb5bbdc281da5145f03729175c768b3840052",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 169861,
+    "format": "jpeg",
+    "height": 1983,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-10-goryeo-chrysanthemum-bottle-contour-fallback.jpg",
+    "quality": 84,
+    "sha256": "e8fadd06ffcc5cfc842f54c86d792791a43e3b70096f174925cec8a12af89fa0",
+    "width": 1280
+  },
+  "original_bytes": 3934197,
+  "original_height": 3400,
+  "original_path": "assets/daily/2026-12-10-goryeo-chrysanthemum-bottle-contour.jpg",
+  "original_sha256": "e6013df2ef10e7651870881048b6cf4a9f195d2c1a3c2e4114d4a8f05d6e5da6",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1918.454/1918.454_print.jpg",
+  "original_width": 2195,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-10-goryeo-chrysanthemum-bottle-contour-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-10-goryeo-chrysanthemum-bottle-contour-480.webp?v=62e5a9ac094f 480w, 2026-12-10-goryeo-chrysanthemum-bottle-contour-768.webp?v=3f24b190c10d 768w, 2026-12-10-goryeo-chrysanthemum-bottle-contour-1280.webp?v=50b80a87c63d 1280w"
+}

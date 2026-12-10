@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "agent_prompt": "OUART Daily Art responsive Vision QA. Asset key: 480. Expected SHA-256: 62e5a9ac094f5320dc7f147f9320b6afb7b84d473fcb3525fbd272627b2cba8b. Inspect the actual opened image as if scaled to a mobile viewport. Determine whether the artwork's main subject (the full celadon bottle, silhouette, neck/body relationship, chrysanthemum decoration, and repaired lip) remains clear and readable, and whether there are any visible compression or resizing artifacts (blocking, ringing, banding, severe blur, distortion, clipping, or corruption). This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual verdict with exactly these fields: asset_key, vision_mobile_readable (true/false), artifacts (true/false), ocr_exact_match (N/A), observations.\n\nOUART Daily Art responsive Vision QA. Asset key: 768. Expected SHA-256: 3f24b190c10d37a95db18bd82265c7650d7ebeaa7706351bb57c7999834f2858. Inspect the actual opened image as if scaled to a mobile viewport. Determine whether the artwork's main subject (the full celadon bottle, silhouette, neck/body relationship, chrysanthemum decoration, and repaired lip) remains clear and readable, and whether there are any visible compression or resizing artifacts (blocking, ringing, banding, severe blur, distortion, clipping, or corruption). This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual verdict with exactly these fields: asset_key, vision_mobile_readable (true/false), artifacts (true/false), ocr_exact_match (N/A), observations.\n\nOUART Daily Art responsive Vision QA. Asset key: 1280. Expected SHA-256: 50b80a87c63df185393243434cabb5bbdc281da5145f03729175c768b3840052. Inspect the actual opened image as if scaled to a mobile viewport. Determine whether the artwork's main subject (the full celadon bottle, silhouette, neck/body relationship, chrysanthemum decoration, and repaired lip) remains clear and readable, and whether there are any visible compression or resizing artifacts (blocking, ringing, banding, severe blur, distortion, clipping, or corruption). This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual verdict with exactly these fields: asset_key, vision_mobile_readable (true/false), artifacts (true/false), ocr_exact_match (N/A), observations.\n\nOUART Daily Art responsive Vision QA. Asset key: fallback. Expected SHA-256: e8fadd06ffcc5cfc842f54c86d792791a43e3b70096f174925cec8a12af89fa0. Inspect the actual opened image as if scaled to a mobile viewport. Determine whether the artwork's main subject (the full celadon bottle, silhouette, neck/body relationship, chrysanthemum decoration, and repaired lip) remains clear and readable, and whether there are any visible compression or resizing artifacts (blocking, ringing, banding, severe blur, distortion, clipping, or corruption). This is an official collection image with no GPT-generated text, so OCR exact match is N/A. Return a concise factual verdict with exactly these fields: asset_key, vision_mobile_readable (true/false), artifacts (true/false), ocr_exact_match (N/A), observations.",
+  "agent_prompt_sha256": "4016a7561f338018705ca8adcceb0191fc482871a1891420a471c526b269100d",
+  "agent_output": "asset_key: 480\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: The full bottle is visible and correctly proportioned; its tall neck, swelling body, chrysanthemum inlay, gold-toned repaired lip, side lug, and base remain clear at mobile scale. No blocking, ringing, banding, severe blur, distortion, clipping, or corruption is visible.\n\nasset_key: 768\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: The complete bottle silhouette and neck-to-body transition are crisp; the floral stems and blossoms, glaze crackle, repaired lip, lug, and base remain readable at mobile scale. No visible compression or resizing artifacts are present.\n\nasset_key: 1280\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: The entire vessel is clear with strong edge definition; the repaired lip, lug, crackled glaze, shoulder band, and chrysanthemum decoration retain fine detail when scaled for mobile viewing. No blocking, ringing, banding, severe blur, distortion, clipping, or corruption is visible.\n\nasset_key: fallback\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: The fallback clearly preserves the full celadon bottle, its long-necked silhouette, repaired rim, side lug, crackle texture, and inlaid chrysanthemum design. The image is intact and naturally detailed with no visible compression or scaling artifacts.",
+  "agent_output_sha256": "ff3b8ee919c4c78c7890fd360e041dc1e7131a9fa198a593b59503d5a60642d8",
+  "results": {
+    "480": {
+      "image_sha256": "62e5a9ac094f5320dc7f147f9320b6afb7b84d473fcb3525fbd272627b2cba8b",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "3f24b190c10d37a95db18bd82265c7650d7ebeaa7706351bb57c7999834f2858",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "50b80a87c63df185393243434cabb5bbdc281da5145f03729175c768b3840052",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "e8fadd06ffcc5cfc842f54c86d792791a43e3b70096f174925cec8a12af89fa0",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
