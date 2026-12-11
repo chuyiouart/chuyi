@@ -3880,15 +3880,14 @@
     "course_stage": "Day 2 / Gate 2",
     "editorial_angle": "约束比较",
     "source_id": "workshop:2026-12-11",
-    "media_status": "partial",
+    "media_status": "complete",
     "passedRoles": [
       "website_hero",
+      "core_explanation",
       "real_application",
       "social_promotion"
     ],
-    "pendingRoles": [
-      "core_explanation"
-    ],
+    "pendingRoles": [],
     "coverImage": {
       "srcset": "./assets/updates/2026-12-11/01-website-hero-480.webp?v=1511e344c122 480w, ./assets/updates/2026-12-11/01-website-hero-768.webp?v=906a01b2aa75 768w, ./assets/updates/2026-12-11/01-website-hero-1280.webp?v=f205745746b3 1280w",
       "sizes": "(max-width: 680px) 100vw, 760px",
