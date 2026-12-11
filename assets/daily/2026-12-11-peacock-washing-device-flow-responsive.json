@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 33674,
+      "format": "webp",
+      "height": 334,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-11-peacock-washing-device-flow-480.webp",
+      "quality": 84,
+      "sha256": "9e56e3982c995e87c62c4600866821b323e99e55fa2c6be149010f2434812f19",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 71882,
+      "format": "webp",
+      "height": 534,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-11-peacock-washing-device-flow-768.webp",
+      "quality": 84,
+      "sha256": "a79885848bf6eda3636c1ed8d4e72444404e2f4a1bbdf9c014108d17e3786cd0",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 175948,
+      "format": "webp",
+      "height": 890,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-11-peacock-washing-device-flow-1280.webp",
+      "quality": 84,
+      "sha256": "567723e5bb2ad274a641eae69cbbaef360dc0c0531e93c502de98c9c568cdd01",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 281823,
+    "format": "jpeg",
+    "height": 890,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-11-peacock-washing-device-flow-fallback.jpg",
+    "quality": 84,
+    "sha256": "2bcce50f5af0484d58630d9ad7c738897233a804ab376a84bef72da64a988b25",
+    "width": 1280
+  },
+  "original_bytes": 2986856,
+  "original_height": 2364,
+  "original_path": "assets/daily/2026-12-11-peacock-washing-device-flow.jpg",
+  "original_sha256": "0d1abdfb94c37125adcb1f17ee893263fb7f2ee1db533b6e92d36e7c6fa96a5a",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1945.383/1945.383_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-11-peacock-washing-device-flow-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-11-peacock-washing-device-flow-480.webp?v=9e56e3982c99 480w, 2026-12-11-peacock-washing-device-flow-768.webp?v=a79885848bf6 768w, 2026-12-11-peacock-washing-device-flow-1280.webp?v=567723e5bb2a 1280w"
+}

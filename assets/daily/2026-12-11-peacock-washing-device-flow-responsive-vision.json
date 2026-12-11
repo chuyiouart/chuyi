@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "agent_prompt": "请以手机端缩放显示为标准，仅检查当前这一个馆藏图像资产：主体（蓝色孔雀形净手装置、出水线、托碗人物与支架层次）是否清楚可辨，是否存在明显压缩块、色带、重影、锯齿、异常裁切、拉伸或缩放伪影。馆藏原图不含 GPT 生成文字，因此不要做文字逐字 OCR，OCR exact 一律记为 N/A。请明确输出：vision_mobile_readable=true/false；artifacts=true/false；并给出客观简短依据。",
+  "agent_prompt_sha256": "b3effff86d89fc84d48ec3b93fba3b261350432d6c7bb9bd3212a4e50ffac228",
+  "agent_output": "asset_key: 480\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: 手机端缩放下，蓝色孔雀的躯干与弯颈、喙下水线、托碗人物、平台和双立柱均可辨；整幅双页未见异常裁切或拉伸，也未见明显压缩块、色带、重影、锯齿或缩放伪影。\n\nasset_key: 768\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: 蓝色孔雀、连续出水线、人物手中碗以及支架的横竖与斜向层次清楚，纸张边缘和双页构图完整；未见明显压缩、重影、带状色阶、畸变或损坏。\n\nasset_key: 1280\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: 孔雀轮廓、羽翼色块、弯颈、细水线、托碗人物及下方结构均保持清晰，画面比例与边界正常；未见明显压缩块、色带、锯齿、重影、裁切或拉伸伪影。\n\nasset_key: fallback\nvision_mobile_readable: true\nartifacts: false\nocr_exact_match: N/A\nobservations: fallback 中主体和流程关系完整可读，孔雀、水线、人物、平台、立柱与箱体层次明确；双页无异常裁切或变形，未见可感知的压缩与缩放伪影。",
+  "agent_output_sha256": "242a7ace1192b50b7dcbc9daf8d464a6594f226bc645ff1eec27b12f95b835a3",
+  "results": {
+    "480": {
+      "image_sha256": "9e56e3982c995e87c62c4600866821b323e99e55fa2c6be149010f2434812f19",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "a79885848bf6eda3636c1ed8d4e72444404e2f4a1bbdf9c014108d17e3786cd0",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "567723e5bb2ad274a641eae69cbbaef360dc0c0531e93c502de98c9c568cdd01",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "2bcce50f5af0484d58630d9ad7c738897233a804ab376a84bef72da64a988b25",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
