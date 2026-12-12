@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "agent_prompt": "请对这张“每日一画”响应式馆藏图做严格的移动端视觉 QA。必须直接查看图像像素，而不是依据文件尺寸或元数据推断。判断：1）在移动端缩放观看时，主体、人物姿态与主要空间层次是否清楚可读；2）是否存在明显压缩块、条带、重影、异常锐化、拉伸、比例失真、裁切错误或其他生成/缩放伪影。馆藏原图没有 GPT 生成文字，因此 OCR exact match 固定为字符串 N/A，不要尝试把画中细小文字判为 exact。请只输出一个紧凑 JSON 对象，字段必须为 vision_mobile_readable（布尔值）、artifacts（布尔值）、ocr_exact_match（字符串 N/A）、observations（中文字符串）。只有真实通过才把前两项写为 true/false。",
+  "agent_prompt_sha256": "a34e58e45f63694a4d4c2230e43284e1de0f0d2ad0ef28f15825bd4a2be4f0b2",
+  "agent_output": "480\n{\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observations\":\"已直接查看 480 WebP 像素；移动端尺寸下人物面部、坐姿、画笔以及左右画架与器具形成的空间层次清楚。未见压缩块、条带、重影、异常锐化、拉伸、比例失真或裁切错误；可见细微划痕与斑点属于历史银版照片原作表面，不是响应式缩放伪影。\"}\n768\n{\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observations\":\"已直接查看 768 WebP 像素；人物姿态、衣纹、手部与工作室道具在移动端缩放下清楚，前景人物和两侧背景层次可辨。未见压缩块、条带、重影、异常锐化、拉伸、比例失真或裁切错误；原作固有的板面磨痕不计为衍生图伪影。\"}\n1280\n{\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observations\":\"已直接查看 1280 WebP 像素；人物五官、服饰纹样、座椅、画架与右侧器具均清晰，构图和纵深关系完整。未见压缩块、条带、重影、异常锐化、拉伸、比例失真、裁切错误或其他缩放伪影；历史照片表面的细线和斑点保持自然。\"}\nfallback\n{\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observations\":\"已直接查看 JPEG fallback 像素；移动端缩放时人物主体、坐姿及工作室主要空间层次清楚，完整边框与画面比例正常。未见明显 JPEG 块状压缩、条带、重影、异常锐化、拉伸、比例失真或裁切错误；可见表面划痕源于馆藏原作。\"}\n",
+  "agent_output_sha256": "31f3a07fa6959fd165bc726c2c4cd00680962c559404f7322c39a654d29ad6f2",
+  "results": {
+    "480": {
+      "image_sha256": "f3e1e01fa9c89b559e6bad1e1ec65934048f080f2201b149dd6842fb0b289312",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "ea0174a6ac289bfbe5c778c25d8da395e45e7ee5669bab99b3100704115ec338",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "35c82d55d49fd13ddbd558a10f7801c24fdbbf9764cb23eaf946b660a94da424",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "93e1807bf281e474ec09115376f92214053f57bff521a90036e47636305680fe",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
