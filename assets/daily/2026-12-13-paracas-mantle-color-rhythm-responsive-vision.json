@@ -1,0 +1,38 @@
+{
+  "agent_output": "[1/4] Asset: 480 WebP. Mobile readability: PASS. Artifacts: false. The dark central field remains distinct from the red patterned border; staggered figure blocks and the large irregular damaged areas at upper left remain readable. Fine border lines are reduced at this width as expected, with no visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.\n[2/4] Asset: 768 WebP. Mobile readability: PASS. Artifacts: false. The staggered figure grid, dark field, narrow inner bands, dense outer border, fringe, and damaged areas remain clearly separated. Repeated geometric details are cleaner than at 480 px, with no visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.\n[3/4] Asset: 1280 WebP. Mobile readability: PASS. Artifacts: false. Individual figure blocks, border panels, narrow patterned bands, fringe, and losses are all clearly legible; the red, orange, black, and dark green relationships remain stable. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.\n[4/4] Asset: fallback JPEG. Mobile readability: PASS. Artifacts: false. The central field, staggered repeated figures, dense border panels, fringe, and damaged/lost areas remain clear at mobile scaling. Fine textile lines retain useful separation without visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+  "agent_output_sha256": "0400c4fa5b5bb34d32999683f48f1d32f42d83b3f354067c31bd05b3859928ba",
+  "agent_prompt": "[1/4]\nDaily Art responsive QA for 2026-12-13. Inspect this exact attached 480 WebP at mobile display scale. Determine whether the textile remains visually readable: the dark central field, staggered repeated red-orange figure blocks, dense red patterned border, and visible damaged/lost areas must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.\n\n[2/4]\nDaily Art responsive QA for 2026-12-13. Inspect this exact attached 768 WebP at mobile display scale. Determine whether the textile remains visually readable: the dark central field, staggered repeated red-orange figure blocks, dense red patterned border, and visible damaged/lost areas must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.\n\n[3/4]\nDaily Art responsive QA for 2026-12-13. Inspect this exact attached 1280 WebP at mobile display scale. Determine whether the textile remains visually readable: the dark central field, staggered repeated red-orange figure blocks, dense red patterned border, and visible damaged/lost areas must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.\n\n[4/4]\nDaily Art responsive QA for 2026-12-13. Inspect this exact attached fallback JPEG at mobile display scale. Determine whether the textile remains visually readable: the dark central field, staggered repeated red-orange figure blocks, dense red patterned border, and visible damaged/lost areas must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.",
+  "agent_prompt_sha256": "fa4783353467b8161b40e9bf7430bfe76b5ffa252fa326ca4b55792c256d9735",
+  "date": "2026-12-13",
+  "results": {
+    "1280": {
+      "artifacts": false,
+      "evidence": "Asset: 1280 WebP. Mobile readability: PASS. Artifacts: false. Individual figure blocks, border panels, narrow patterned bands, fringe, and losses are all clearly legible; the red, orange, black, and dark green relationships remain stable. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "390134cd8aa922149553940bd4372d138529ff77526d03d57b9ba255062b4837",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "480": {
+      "artifacts": false,
+      "evidence": "Asset: 480 WebP. Mobile readability: PASS. Artifacts: false. The dark central field remains distinct from the red patterned border; staggered figure blocks and the large irregular damaged areas at upper left remain readable. Fine border lines are reduced at this width as expected, with no visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "8936c686ac99857c9d52fc1a32fa4390906f520f3eba8920ab93cc50c957e864",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "768": {
+      "artifacts": false,
+      "evidence": "Asset: 768 WebP. Mobile readability: PASS. Artifacts: false. The staggered figure grid, dark field, narrow inner bands, dense outer border, fringe, and damaged areas remain clearly separated. Repeated geometric details are cleaner than at 480 px, with no visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "bb445a60c4fc982c60268d1f19b47c0478508ff1a5fd9a4607034a0502b54286",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "fallback": {
+      "artifacts": false,
+      "evidence": "Asset: fallback JPEG. Mobile readability: PASS. Artifacts: false. The central field, staggered repeated figures, dense border panels, fringe, and damaged/lost areas remain clear at mobile scaling. Fine textile lines retain useful separation without visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "344d85d5fbc694e4482c3d5ff7f56da5a973e122e720f8faba58a61c9abfa910",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    }
+  },
+  "schema_version": 1
+}
