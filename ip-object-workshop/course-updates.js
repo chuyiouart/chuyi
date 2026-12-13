@@ -3931,16 +3931,32 @@ window.WORKSHOP_UPDATES = [
     "date": "2026-12-13",
     "type": "直播",
     "time": "20:00",
-    "title": "AI 做完初版模型，哪些地方还得手工改？",
-    "summary": "今天聊聊AI 做完初版模型，哪些地方还得手工改。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "title": "AI初版之后，手工先改哪里",
+    "summary": "先保护角色的脸、比例和剪影，再查肢体接触、厚度与支撑。每轮只修一个区域，保留版本并从三个角度复查。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
-    "cover": "",
-    "published": false,
-    "url": "",
-    "status": "planned",
+    "cover": "./assets/updates/2026-12-13/01-website-hero-fallback.png?v=823bda529392",
+    "published": true,
+    "url": "./updates/2026-12-13-manual-fixes-after-ai-first-model.html",
+    "status": "published",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 2 / Gate 2",
-    "editorial_angle": "约束比较"
+    "editorial_angle": "约束比较",
+    "source_id": "workshop:2026-12-13",
+    "media_status": "complete",
+    "passedRoles": [
+      "website_hero",
+      "core_explanation",
+      "real_application",
+      "social_promotion"
+    ],
+    "pendingRoles": [],
+    "coverImage": {
+      "srcset": "./assets/updates/2026-12-13/01-website-hero-480.webp?v=ede38d8accab 480w, ./assets/updates/2026-12-13/01-website-hero-768.webp?v=8ad832e41f9a 768w, ./assets/updates/2026-12-13/01-website-hero-1280.webp?v=2cb418da45ab 1280w",
+      "sizes": "(max-width: 680px) 100vw, 760px",
+      "fallback": "./assets/updates/2026-12-13/01-website-hero-fallback.png?v=823bda529392",
+      "width": 960,
+      "height": 540
+    }
   },
   {
     "date": "2026-12-14",
