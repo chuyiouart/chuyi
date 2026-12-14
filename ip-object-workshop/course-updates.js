@@ -3962,16 +3962,32 @@ window.WORKSHOP_UPDATES = [
     "date": "2026-12-14",
     "type": "图文",
     "time": "11:30",
-    "title": "模型里的单位弄错了，打印出来会怎样？",
-    "summary": "今天聊聊模型里的单位弄错了，打印出来会怎样。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "title": "参考图里的关系要分开写",
+    "summary": "先把参考图拆成角色形体、颜色材质、前后空隙和现场光影，再让AI做低细节初版。发现误读时一次只改一个关系。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
-    "cover": "",
-    "published": false,
-    "url": "",
-    "status": "planned",
+    "cover": "./assets/updates/2026-12-14/01-website-hero-fallback.png?v=374eab6856c4",
+    "published": true,
+    "url": "./updates/2026-12-14-separate-shape-color-and-spatial-relations-in-reference-images.html",
+    "status": "published",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 3 / Gate 3",
-    "editorial_angle": "约束比较"
+    "editorial_angle": "约束比较",
+    "source_id": "workshop:2026-12-14",
+    "media_status": "complete",
+    "passedRoles": [
+      "website_hero",
+      "core_explanation",
+      "real_application",
+      "social_promotion"
+    ],
+    "pendingRoles": [],
+    "coverImage": {
+      "srcset": "./assets/updates/2026-12-14/01-website-hero-480.webp?v=d6c8d3fab930 480w, ./assets/updates/2026-12-14/01-website-hero-768.webp?v=2d9a94875eff 768w, ./assets/updates/2026-12-14/01-website-hero-1280.webp?v=e7ff282c6d35 1280w",
+      "sizes": "(max-width: 680px) 100vw, 760px",
+      "fallback": "./assets/updates/2026-12-14/01-website-hero-fallback.png?v=374eab6856c4",
+      "width": 960,
+      "height": 540
+    }
   },
   {
     "date": "2026-12-15",
