@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 27964,
+      "format": "webp",
+      "height": 753,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-14-dovizia-figure-balance-480.webp",
+      "quality": 84,
+      "sha256": "9594c411b0ed0790019855b1c433a9c9c7a55f61080676a9965c37a82a4eea7c",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 74760,
+      "format": "webp",
+      "height": 1205,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-14-dovizia-figure-balance-768.webp",
+      "quality": 84,
+      "sha256": "afeebb5e0e73152632c90788f80d0efe81fd92fd725434a0e423994179e584d6",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 246776,
+      "format": "webp",
+      "height": 2009,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-14-dovizia-figure-balance-1280.webp",
+      "quality": 84,
+      "sha256": "f15c19ab76ab1fa09aff8b79ca57b1cc232ef15c929c77f66644b5baea4daf7e",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 395700,
+    "format": "jpeg",
+    "height": 2009,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-14-dovizia-figure-balance-fallback.jpg",
+    "quality": 84,
+    "sha256": "984a138d27ef2c2432bec5fe63d40c6f1cc761ea15f144c7fbac5f334b76902d",
+    "width": 1280
+  },
+  "original_bytes": 1712626,
+  "original_height": 2048,
+  "original_path": "assets/daily/2026-12-14-dovizia-figure-balance.jpg",
+  "original_sha256": "646ea66a7f7e46d6b79f66f6f68c181a1eca6b77ba06d24f4a7b2af646ba8332",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1940.343/1940.343_print.jpg",
+  "original_width": 1305,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-14-dovizia-figure-balance-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-14-dovizia-figure-balance-480.webp?v=9594c411b0ed 480w, 2026-12-14-dovizia-figure-balance-768.webp?v=afeebb5e0e73 768w, 2026-12-14-dovizia-figure-balance-1280.webp?v=f15c19ab76ab 1280w"
+}

@@ -1,0 +1,38 @@
+{
+  "agent_output": "[1/4] Asset: 480 WebP. Mobile readability: PASS. Artifacts: false. The full standing silhouette, turned head, fruit basket, side fruiting branch, both children, white drapery folds, colored fruit, and scattered surface losses remain distinguishable at mobile scale. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.\n[2/4] Asset: 768 WebP. Mobile readability: PASS. Artifacts: false. The load-bearing pose, facial turn, basket weave and fruit groups, branch, children, drapery directions, glaze highlights, and losses remain clear. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.\n[3/4] Asset: 1280 WebP. Mobile readability: PASS. Artifacts: false. Fine facial features, individual fruit and leaves, basket texture, hands, children, layered folds, glaze sheen, and chipped or pitted areas are clearly legible while the full silhouette stays intact. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.\n[4/4] Asset: fallback JPEG. Mobile readability: PASS. Artifacts: false. The woman, head basket, side branch, two children, white-glazed drapery, colored fruit, green base, and visible losses remain clear at mobile scaling. Fine edges and tonal transitions show no visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+  "agent_output_sha256": "1d3f469cb777e59ac185f61f23f99d8ae63b715716af19d24af5485f9509315a",
+  "agent_prompt": "[1/4]\nDaily Art responsive QA for 2026-12-14. Inspect this exact attached 480 WebP at mobile display scale. Determine whether the glazed terracotta sculpture remains visually readable: the standing woman's full silhouette and turned head, fruit basket balanced above her head, fruiting branch at her left side, two small children at the lower sides, white-glazed drapery, colored fruit, and visible surface losses must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.\n\n[2/4]\nDaily Art responsive QA for 2026-12-14. Inspect this exact attached 768 WebP at mobile display scale. Determine whether the glazed terracotta sculpture remains visually readable: the standing woman's full silhouette and turned head, fruit basket balanced above her head, fruiting branch at her left side, two small children at the lower sides, white-glazed drapery, colored fruit, and visible surface losses must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.\n\n[3/4]\nDaily Art responsive QA for 2026-12-14. Inspect this exact attached 1280 WebP at mobile display scale. Determine whether the glazed terracotta sculpture remains visually readable: the standing woman's full silhouette and turned head, fruit basket balanced above her head, fruiting branch at her left side, two small children at the lower sides, white-glazed drapery, colored fruit, and visible surface losses must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.\n\n[4/4]\nDaily Art responsive QA for 2026-12-14. Inspect this exact attached fallback JPEG at mobile display scale. Determine whether the glazed terracotta sculpture remains visually readable: the standing woman's full silhouette and turned head, fruit basket balanced above her head, fruiting branch at her left side, two small children at the lower sides, white-glazed drapery, colored fruit, and visible surface losses must remain distinguishable. Check for compression artifacts, ringing, blocking, color banding, unintended blur, distortion, or scaling damage. This is an official museum image with no GPT-generated text, so OCR exact match is N/A. Report the asset label, mobile readability pass/fail, artifacts true/false, and concise visual evidence.",
+  "agent_prompt_sha256": "c432563690f47dd04d6f9af2cb9eb59103a858a949c6e05a63fcafe8b2c8d9e2",
+  "date": "2026-12-14",
+  "results": {
+    "1280": {
+      "artifacts": false,
+      "evidence": "Asset: 1280 WebP. Mobile readability: PASS. Artifacts: false. Fine facial features, individual fruit and leaves, basket texture, hands, children, layered folds, glaze sheen, and chipped or pitted areas are clearly legible while the full silhouette stays intact. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "f15c19ab76ab1fa09aff8b79ca57b1cc232ef15c929c77f66644b5baea4daf7e",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "480": {
+      "artifacts": false,
+      "evidence": "Asset: 480 WebP. Mobile readability: PASS. Artifacts: false. The full standing silhouette, turned head, fruit basket, side fruiting branch, both children, white drapery folds, colored fruit, and scattered surface losses remain distinguishable at mobile scale. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "9594c411b0ed0790019855b1c433a9c9c7a55f61080676a9965c37a82a4eea7c",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "768": {
+      "artifacts": false,
+      "evidence": "Asset: 768 WebP. Mobile readability: PASS. Artifacts: false. The load-bearing pose, facial turn, basket weave and fruit groups, branch, children, drapery directions, glaze highlights, and losses remain clear. No visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "afeebb5e0e73152632c90788f80d0efe81fd92fd725434a0e423994179e584d6",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    },
+    "fallback": {
+      "artifacts": false,
+      "evidence": "Asset: fallback JPEG. Mobile readability: PASS. Artifacts: false. The woman, head basket, side branch, two children, white-glazed drapery, colored fruit, green base, and visible losses remain clear at mobile scaling. Fine edges and tonal transitions show no visible ringing, blocking, banding, unintended blur, distortion, or scaling damage.",
+      "image_sha256": "984a138d27ef2c2432bec5fe63d40c6f1cc761ea15f144c7fbac5f334b76902d",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true
+    }
+  },
+  "schema_version": 1
+}
