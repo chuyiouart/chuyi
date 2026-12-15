@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="把模型版本、尺寸、设备和材料条件交给AI整理，再由人逐项核对网格、壁厚、悬空、支撑、接口与局部试打。" />
+  <title>开打之前，这六项要查完 | IP 实物化实战营</title>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../course.css" />
+  <link rel="stylesheet" href="../update-article.css" />
+</head>
+<body class="update-page">
+  <header class="update-header">
+    <a href="../#updates">← 返回每日公开更新</a>
+    <a class="update-brand" href="../#course-intro">IP 实物化实战营</a>
+  </header>
+  <main class="update-article">
+    <header class="update-article-title">
+      <p class="update-meta"><time datetime="2026-12-15">2026-12-15</time> · 视频</p>
+      <h1>开打之前，这六项要查完</h1>
+      <p class="update-lead">模型在切片软件里能打开，也不代表现在就适合打印。单位可能错了十倍，薄片可能小于设备能稳定成形的厚度，悬空部位可能没有支撑，分件接口也可能没有留装配余量。直接开打，问题会变成耗材、时间和清理成本。
+
+AI适合把检查项整理成清单，但它不知道你用哪台设备、哪种材料、什么摆放方向，也看不到真实打印后的变形。输入条件不完整时，清单写得再整齐，也可能漏掉最影响这一次打印的项目。</p>
+    </header>
+    <figure class="update-hero">
+      <picture><source type="image/webp" srcset="../assets/updates/2026-12-15/01-website-hero-480.webp?v=9d0fd552661d 480w, ../assets/updates/2026-12-15/01-website-hero-768.webp?v=8bb8a11bac2a 768w, ../assets/updates/2026-12-15/01-website-hero-1280.webp?v=50e6063aef0a 1280w" sizes="(max-width: 680px) 100vw, 760px" /><img src="../assets/updates/2026-12-15/01-website-hero-fallback.png?v=98974ccb5de0" srcset="../assets/updates/2026-12-15/01-website-hero-480.webp?v=9d0fd552661d 480w, ../assets/updates/2026-12-15/01-website-hero-768.webp?v=8bb8a11bac2a 768w, ../assets/updates/2026-12-15/01-website-hero-1280.webp?v=50e6063aef0a 1280w" sizes="(max-width: 680px) 100vw, 760px" alt="开打之前，这六项要查完" width="960" height="540" loading="eager" decoding="async" fetchpriority="high" /></picture>
+      <figcaption>课程流程示意图，不是往期学员案例。</figcaption>
+    </figure>
+    <section class="update-section"><h2>具体问题</h2><p>模型在切片软件里能打开，也不代表现在就适合打印。单位可能错了十倍，薄片可能小于设备能稳定成形的厚度，悬空部位可能没有支撑，分件接口也可能没有留装配余量。直接开打，问题会变成耗材、时间和清理成本。</p><p>AI适合把检查项整理成清单，但它不知道你用哪台设备、哪种材料、什么摆放方向，也看不到真实打印后的变形。输入条件不完整时，清单写得再整齐，也可能漏掉最影响这一次打印的项目。</p></section><section class="update-section"><h2>核心判断</h2><p>打印前的清单要绑定这一次任务：文件版本、目标尺寸、打印工艺、材料、设备能力、摆放方向和装配方式。AI负责按这些条件列出待查项，人负责在切片软件、模型文件和实物小样上确认结果。</p><p>清单不是越长越好。先查会让任务直接失败的项目：单位与尺寸、网格是否封闭、壁厚和小特征、悬空与支撑、排液或排粉空间、分件接口与装配余量。每一项都要写明在哪里看、怎样算通过、没通过改什么。</p></section><section class="update-section"><h2>步骤或标准</h2><p>把设备、材料和模型条件交给AI，让它先整理检查顺序；随后逐项打开真实文件核对，并保存检查结果。</p><ul><li>写清文件名和版本、目标成品尺寸、打印工艺、材料、设备型号或已知能力，以及这次是否需要分件和装配。</li><li>让AI按“检查对象、检查位置、通过条件、失败处理”四列整理清单；没有设备数据的项目标成待确认，不让AI补造参数。</li><li>在建模软件里核对单位、整体尺寸、封闭网格、法线、重复面和相交结构；发现问题时保留原文件，另存修订版。</li><li>在切片软件里检查壁厚、小特征、悬空面、支撑接触、底面受力和预计用料；树脂件还要按实际结构检查排液与清洗通道。</li><li>分件模型逐一检查接口方向、插入深度和装配余量。数值来自设备、材料经验或实测，不把AI给出的通用数值直接当结论。</li><li>风险集中在一个局部时，先打印连接、薄壁或支撑小样。小样通过并记录参数后，再决定是否打印完整模型。</li></ul></section><section class="update-section"><h2>常见错误</h2><p>清单失效，通常不是少了漂亮格式，而是没有绑定真实文件和设备条件。</p><ul><li>只把模型截图交给AI。后果是单位、内部空腔、壁厚、法线和相交面没有真实文件依据，关键问题容易漏掉。</li><li>让AI直接给出唯一壁厚或装配余量。后果是通用数值与设备、材料、尺寸不匹配，打印或装配仍可能失败。</li><li>勾选“网格正常”却不记录检查工具和版本。后果是模型修改后无法确认旧结论是否仍然有效。</li><li>清单通过后立刻打印整件。后果是局部薄壁、接口或支撑问题会放大成整件报废，难以判断失败来自哪一步。</li><li>把切片预览当成实物验收。后果是变形、收缩、支撑痕和真实装配手感仍没有经过测试。</li></ul></section><section class="update-section"><h2>与短期课程的关系</h2><p>这项练习属于第3阶段的打印与实测准备。完成后应留下当前模型版本、设备和材料条件、逐项检查结果、修订文件，以及需要时的一枚局部小样计划。</p><p>3天聚焦路线可以完成一份绑定真实任务的打印前清单，并验证一个最高风险局部；4–5天可继续切片、打印、清理、装配和复查。单位、结构、支撑或接口仍有一项没有确认时，就暂不进入完整打印。</p></section><section class="update-section"><h2>事实 / 案例 / 完成度边界</h2><p>本文依据课程第3阶段的打印、灰模与实测方法编写。当日视觉规划用原创木质与布皮人形“停步者”和一组无字局部样说明检查顺序；配图是课程方向示意，不是真实学员、真实课堂、客户项目或已经打印完成的案例。</p><p>AI只能依据已经提供的设备状态整理检查项、解释软件提示和比较修订记录。切片预览、材料参数、局部试打和实物装配仍由人实际完成。3–5天不承诺完成复杂整件、批量生产、商业级涂装、订单或销售结果。</p></section><section class="update-section"><h2>报名入口</h2><p>如果你已有 IP / 角色资产，可以提交有权使用的模型文件、目标尺寸、计划使用的设备和材料、当前切片问题与可到课时间。我们先找出最可能导致打印失败的一项，再安排青岛跟班。</p><p>如果你只有想法、草图或初步设定，也可以提交原创设定、希望做成的尺寸和实物形式、可到课时间。我们会先缩小到一版适合建模和小样验证的目标，再安排青岛3–5天短训。公开报名地址：https://wj.qq.com/s2/27296919/9499/</p></section>
+    <div class="update-gallery"><picture><source type="image/webp" srcset="../assets/updates/2026-12-15/02-core-explanation-480.webp?v=94fb88f9f699 480w, ../assets/updates/2026-12-15/02-core-explanation-768.webp?v=98d0cd79473d 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-15/02-core-explanation-fallback.png?v=03b03247ad79" srcset="../assets/updates/2026-12-15/02-core-explanation-480.webp?v=94fb88f9f699 480w, ../assets/updates/2026-12-15/02-core-explanation-768.webp?v=98d0cd79473d 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="开打之前，这六项要查完 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-15/03-real-application-480.webp?v=d52f49bd84ba 480w, ../assets/updates/2026-12-15/03-real-application-768.webp?v=dcd9c49858c9 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-15/03-real-application-fallback.png?v=0a33ce7c220b" srcset="../assets/updates/2026-12-15/03-real-application-480.webp?v=d52f49bd84ba 480w, ../assets/updates/2026-12-15/03-real-application-768.webp?v=dcd9c49858c9 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="开打之前，这六项要查完 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-15/04-social-promotion-480.webp?v=c131dcb7f29c 480w, ../assets/updates/2026-12-15/04-social-promotion-768.webp?v=767d2eb9be88 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-15/04-social-promotion-fallback.png?v=95f904a2f7f7" srcset="../assets/updates/2026-12-15/04-social-promotion-480.webp?v=c131dcb7f29c 480w, ../assets/updates/2026-12-15/04-social-promotion-768.webp?v=767d2eb9be88 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="开打之前，这六项要查完 配图" width="480" height="600" loading="lazy" decoding="async" /></picture></div>
+    <aside class="update-boundary">
+      <strong>课程边界</strong>
+      <p>3–5 天短训按起点确认范围：3 天聚焦一个优先目标，4–5 天串联首版项目流程；不承诺商业级量产、人人进入正式展览或必然产生销售。</p>
+    </aside>
+    <section class="update-cta">
+      <p>长期招生｜青岛｜3–5 天短训｜评估后预约跟班｜每班最多 10 人。<a href="../#enrollment">查看当前学习方案与费用</a></p>
+      <a href="https://wj.qq.com/s2/27296919/9499/" target="_blank" rel="noopener">填写报名资料 →</a>
+    </section>
+  </main>
+</body>
+</html>
