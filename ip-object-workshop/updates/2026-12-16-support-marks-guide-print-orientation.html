@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="用同一个局部试件比较两种摆放方向，看支撑点落在哪里、是否容易清理，再决定完整模型怎样切片。" />
+  <title>支撑痕留在哪，摆放方向就要跟着改 | IP 实物化实战营</title>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../course.css" />
+  <link rel="stylesheet" href="../update-article.css" />
+</head>
+<body class="update-page">
+  <header class="update-header">
+    <a href="../#updates">← 返回每日公开更新</a>
+    <a class="update-brand" href="../#course-intro">IP 实物化实战营</a>
+  </header>
+  <main class="update-article">
+    <header class="update-article-title">
+      <p class="update-meta"><time datetime="2026-12-16">2026-12-16</time> · 图文</p>
+      <h1>支撑痕留在哪，摆放方向就要跟着改</h1>
+      <p class="update-lead">打印件取下来后，一排支撑点压在脸、衣领或外轮廓上，清理完仍会留下凹坑、白痕和磨平的细节。问题往往不只在支撑参数，也可能来自模型的摆放方向：原本适合藏在背面或内侧的接触点，被转到了最显眼的位置。
+
+只看切片里的支撑数量，很难判断哪种方向更合适。需要把表面重要性、悬空面积、受力路径、排液或散热条件、后处理空间放在同一次比较里，再用真实试件确认痕迹是否能接受。</p>
+    </header>
+    <figure class="update-hero">
+      <picture><source type="image/webp" srcset="../assets/updates/2026-12-16/01-website-hero-480.webp?v=d124f25570df 480w, ../assets/updates/2026-12-16/01-website-hero-768.webp?v=4b88e685e7b5 768w, ../assets/updates/2026-12-16/01-website-hero-1280.webp?v=a16f1188bab3 1280w" sizes="(max-width: 680px) 100vw, 760px" /><img src="../assets/updates/2026-12-16/01-website-hero-fallback.png?v=29d2af9f3a81" srcset="../assets/updates/2026-12-16/01-website-hero-480.webp?v=d124f25570df 480w, ../assets/updates/2026-12-16/01-website-hero-768.webp?v=4b88e685e7b5 768w, ../assets/updates/2026-12-16/01-website-hero-1280.webp?v=a16f1188bab3 1280w" sizes="(max-width: 680px) 100vw, 760px" alt="支撑痕留在哪，摆放方向就要跟着改" width="960" height="540" loading="eager" decoding="async" fetchpriority="high" /></picture>
+      <figcaption>课程流程示意图，不是往期学员案例。</figcaption>
+    </figure>
+    <section class="update-section"><h2>具体问题</h2><p>打印件取下来后，一排支撑点压在脸、衣领或外轮廓上，清理完仍会留下凹坑、白痕和磨平的细节。问题往往不只在支撑参数，也可能来自模型的摆放方向：原本适合藏在背面或内侧的接触点，被转到了最显眼的位置。</p><p>只看切片里的支撑数量，很难判断哪种方向更合适。需要把表面重要性、悬空面积、受力路径、排液或散热条件、后处理空间放在同一次比较里，再用真实试件确认痕迹是否能接受。</p></section><section class="update-section"><h2>核心判断</h2><p>摆放方向的目标不是让支撑最少，而是把不可避免的接触点放到更容易清理、对造型影响更小的位置，同时保证打印稳定。正脸、清楚的轮廓边、精细纹理和装配面通常要优先保护。</p><p>调整方向时一次只比较一个主要变化，例如把部件绕同一轴转动两个角度。模型、尺寸、层高、材料和支撑规则保持一致，打印后才看得出痕迹变化究竟来自方向，还是来自别的参数。</p></section><section class="update-section"><h2>步骤或标准</h2><p>从最需要保护的表面开始标出限制，再做两种方向的小范围比较；最后用真实打印痕迹决定完整模型的摆放。</p><ul><li>圈出必须保护的区域：脸部、外轮廓、精细纹理、可见衣领、插接面和后续需要贴合的边，不让主要支撑点压在这些位置。</li><li>检查每个候选方向的悬空面积、最长孤岛、受力路径和清理工具能否进入；树脂打印还要检查排液、吸杯效应和清洗空间。</li><li>只改变模型方向，保留同一文件版本、尺寸、层高、材料和支撑规则，截取同一个关键局部做两枚试件。</li><li>打印后在相同光线下观察接触点数量、凹坑深度、边缘缺损、表面拉裂和打磨后细节损失，并记录对应方向。</li><li>选择能稳定成形且痕迹落在背面、内侧或后续可处理区域的方向；若两种方向都伤到关键面，就回到分件或结构修改。</li><li>把选定角度、支撑接触区域、材料、设备和试件照片留在版本记录里，再用于完整模型的切片。</li></ul></section><section class="update-section"><h2>常见错误</h2><p>支撑痕迹反复出现，常见原因是只调一个数值，却没有核对痕迹落在模型的哪个表面。</p><ul><li>只追求支撑数量最少。后果是少量接触点可能集中压在脸部或轮廓边，单个缺陷反而更难修。</li><li>每次同时改方向、层高和接触直径。后果是试件结果无法对应到一个变量，下一次仍不知道该保留哪项修改。</li><li>只看切片预览，不打印关键局部。后果是拉裂、白痕、凹坑和打磨后的细节损失没有真实依据。</li><li>把痕迹全部交给后处理。后果是反复打磨会改变锐边、纹理和装配尺寸，修补时间也会超过重新摆放与试打。</li><li>把支撑移到装配面就算解决。后果是插接或贴合位置被破坏，外表看起来干净，实际装配却出现缝隙。</li></ul></section><section class="update-section"><h2>与短期课程的关系</h2><p>这项练习属于第3阶段的切片、打印和灰模验证。做完后应留下两个方向一致的局部试件、各自的切片条件、真实支撑痕迹和选择理由。</p><p>3天聚焦路线可以完成一个关键局部的方向比较；4–5天可继续处理分件、完整切片、打印和装配复查。关键表面、成形稳定和装配面尚未同时满足时，暂不进入完整模型打印。</p></section><section class="update-section"><h2>事实 / 案例 / 完成度边界</h2><p>本文依据课程第3阶段的切片与实测方法编写。当日视觉规划用原创布制服装可动人形“听风者”的硬质肩领试件说明方向比较；配图是课程方向示意，不是真实学员、真实课堂、客户项目或已经完成的打印案例。</p><p>AI可以协助整理候选方向、检查项目和记录格式，不能仅凭画面替代切片预览、设备参数与真实试打。3–5天不承诺完成复杂整件、批量生产、商业级涂装、正式包装、订单或销售结果。</p></section><section class="update-section"><h2>报名入口</h2><p>如果你已有 IP / 角色资产，可以提交有权使用的模型、打印工艺、材料、当前摆放方向、支撑痕迹和可到课时间。我们先选一个最影响外观或装配的局部，再安排青岛跟班。</p><p>如果你只有想法、草图或初步设定，也可以提交原创设定、希望做成的尺寸与材料、最想保留的表面细节和可到课时间。我们会先缩小到一版适合建模与局部试打的目标，再安排青岛3–5天短训。公开报名地址：https://wj.qq.com/s2/27296919/9499/</p></section>
+    <div class="update-gallery"><picture><source type="image/webp" srcset="../assets/updates/2026-12-16/02-core-explanation-480.webp?v=6d1803513319 480w, ../assets/updates/2026-12-16/02-core-explanation-768.webp?v=7dcb0fb25c48 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-16/02-core-explanation-fallback.png?v=7e278abfc0e3" srcset="../assets/updates/2026-12-16/02-core-explanation-480.webp?v=6d1803513319 480w, ../assets/updates/2026-12-16/02-core-explanation-768.webp?v=7dcb0fb25c48 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="支撑痕留在哪，摆放方向就要跟着改 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-16/03-real-application-480.webp?v=0be481ad611c 480w, ../assets/updates/2026-12-16/03-real-application-768.webp?v=b2606394cbee 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-16/03-real-application-fallback.png?v=d64f16a41f4a" srcset="../assets/updates/2026-12-16/03-real-application-480.webp?v=0be481ad611c 480w, ../assets/updates/2026-12-16/03-real-application-768.webp?v=b2606394cbee 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="支撑痕留在哪，摆放方向就要跟着改 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-16/04-social-promotion-480.webp?v=6224ba9d88f4 480w, ../assets/updates/2026-12-16/04-social-promotion-768.webp?v=0b5a25019129 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-16/04-social-promotion-fallback.png?v=51dc143c7ede" srcset="../assets/updates/2026-12-16/04-social-promotion-480.webp?v=6224ba9d88f4 480w, ../assets/updates/2026-12-16/04-social-promotion-768.webp?v=0b5a25019129 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="支撑痕留在哪，摆放方向就要跟着改 配图" width="768" height="960" loading="lazy" decoding="async" /></picture></div>
+    <aside class="update-boundary">
+      <strong>课程边界</strong>
+      <p>3–5 天短训按起点确认范围：3 天聚焦一个优先目标，4–5 天串联首版项目流程；不承诺商业级量产、人人进入正式展览或必然产生销售。</p>
+    </aside>
+    <section class="update-cta">
+      <p>长期招生｜青岛｜3–5 天短训｜评估后预约跟班｜每班最多 10 人。<a href="../#enrollment">查看当前学习方案与费用</a></p>
+      <a href="https://wj.qq.com/s2/27296919/9499/" target="_blank" rel="noopener">填写报名资料 →</a>
+    </section>
+  </main>
+</body>
+</html>

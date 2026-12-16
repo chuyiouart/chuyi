@@ -4024,16 +4024,32 @@ window.WORKSHOP_UPDATES = [
     "date": "2026-12-16",
     "type": "图文",
     "time": "11:30",
-    "title": "看打印留下的支撑痕迹，怎么调整摆放方向？",
-    "summary": "今天聊聊看打印留下的支撑痕迹，怎么调整摆放方向。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "title": "支撑痕留在哪，摆放方向就要跟着改",
+    "summary": "用同一个局部试件比较两种摆放方向，看支撑点落在哪里、是否容易清理，再决定完整模型怎样切片。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
-    "cover": "",
-    "published": false,
-    "url": "",
-    "status": "planned",
+    "cover": "./assets/updates/2026-12-16/01-website-hero-fallback.png?v=29d2af9f3a81",
+    "published": true,
+    "url": "./updates/2026-12-16-support-marks-guide-print-orientation.html",
+    "status": "published",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 3 / Gate 3",
-    "editorial_angle": "约束比较"
+    "editorial_angle": "约束比较",
+    "source_id": "workshop:2026-12-16",
+    "media_status": "complete",
+    "passedRoles": [
+      "website_hero",
+      "core_explanation",
+      "real_application",
+      "social_promotion"
+    ],
+    "pendingRoles": [],
+    "coverImage": {
+      "srcset": "./assets/updates/2026-12-16/01-website-hero-480.webp?v=d124f25570df 480w, ./assets/updates/2026-12-16/01-website-hero-768.webp?v=4b88e685e7b5 768w, ./assets/updates/2026-12-16/01-website-hero-1280.webp?v=a16f1188bab3 1280w",
+      "sizes": "(max-width: 680px) 100vw, 760px",
+      "fallback": "./assets/updates/2026-12-16/01-website-hero-fallback.png?v=29d2af9f3a81",
+      "width": 960,
+      "height": 540
+    }
   },
   {
     "date": "2026-12-17",
