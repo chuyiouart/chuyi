@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "agent_prompt": "[PROMPT 1/4]\nDaily Art responsive Vision QA for asset 480. Inspect the actual opened image at a mobile-display scale. Determine whether the complete museum object remains clear and readable, whether its silhouette and principal decorative bands remain distinguishable, and whether compression or resizing introduces visible blockiness, ringing, banding, blur, broken geometry, color corruption, or other artifacts. This official collection image has no GPT-generated text, so OCR exact-match must be reported exactly as N/A. Return a concise asset-specific finding and explicit fields: asset=480; vision_mobile_readable=true|false; artifacts=true|false; ocr_exact_match=N/A.\n\n[PROMPT 2/4]\nDaily Art responsive Vision QA for asset 768. Inspect the actual opened image at a mobile-display scale. Determine whether the complete museum object remains clear and readable, whether its silhouette and principal decorative bands remain distinguishable, and whether compression or resizing introduces visible blockiness, ringing, banding, blur, broken geometry, color corruption, or other artifacts. This official collection image has no GPT-generated text, so OCR exact-match must be reported exactly as N/A. Return a concise asset-specific finding and explicit fields: asset=768; vision_mobile_readable=true|false; artifacts=true|false; ocr_exact_match=N/A.\n\n[PROMPT 3/4]\nDaily Art responsive Vision QA for asset 1280. Inspect the actual opened image at a mobile-display scale. Determine whether the complete museum object remains clear and readable, whether its silhouette and principal decorative bands remain distinguishishable, and whether compression or resizing introduces visible blockiness, ringing, banding, blur, broken geometry, color corruption, or other artifacts. This official collection image has no GPT-generated text, so OCR exact-match must be reported exactly as N/A. Return a concise asset-specific finding and explicit fields: asset=1280; vision_mobile_readable=true|false; artifacts=true|false; ocr_exact_match=N/A.\n\n[PROMPT 4/4]\nDaily Art responsive Vision QA for asset fallback. Inspect the actual opened image at a mobile-display scale. Determine whether the complete museum object remains clear and readable, whether its silhouette and principal decorative bands remain distinguishable, and whether compression or resizing introduces visible blockiness, ringing, banding, blur, broken geometry, color corruption, or other artifacts. This official collection image has no GPT-generated text, so OCR exact-match must be reported exactly as N/A. Return a concise asset-specific finding and explicit fields: asset=fallback; vision_mobile_readable=true|false; artifacts=true|false; ocr_exact_match=N/A.",
+  "agent_prompt_sha256": "94d63d216469c63a73b9a840477961857bd956cc56509be272d4a22abbeaea07",
+  "agent_output": "[OUTPUT 1/4]\nThe complete ewer is clearly visible at 480 px. The long angled spout, high arched handle, faceted body, narrow neck, and flared foot remain distinct. The horizontal inscription bands and the central roundel band can be separated at mobile scale; the finest inlay is naturally reduced but does not merge into damaging blur. No visible blockiness, ringing, banding, broken geometry, or color corruption is present.\nasset=480; vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.\n\n[OUTPUT 2/4]\nThe complete ewer is clear at 768 px. Its spout, handle, twelve-sided body, neck, and foot read cleanly, while the animal panels, calligraphic bands, and circular sphinx medallions are visibly separated. Fine silver-colored inlay remains crisp without visible compression halos, blockiness, banding, blur, geometry breaks, or color corruption.\nasset=768; vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.\n\n[OUTPUT 3/4]\nThe complete ewer is sharply readable at 1280 px. The faceted silhouette, raised neck ornament, long handle, shoulder panels, calligraphic registers, circular sphinx band, lower inscription band, and foot are all distinct. Dense engraved and inlaid details retain coherent edges, with no visible blockiness, ringing, banding, resampling blur, broken geometry, or color corruption.\nasset=1280; vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.\n\n[OUTPUT 4/4]\nThe fallback JPEG clearly presents the complete ewer at mobile scale. The full silhouette and the principal stacked decorative registers remain distinct, including the shoulder animal panels, calligraphic band, circular medallions, and lower inscription. Fine detail is stable, with no visible JPEG blockiness, ringing, banding, blur, broken geometry, or color corruption.\nasset=fallback; vision_mobile_readable=true; artifacts=false; ocr_exact_match=N/A.",
+  "agent_output_sha256": "aa84cf67ce9e7b889497b8063cece314f61fa7e034cc9d20ee7aa2bf45d0f27c",
+  "results": {
+    "480": {
+      "image_sha256": "0befdfa925bfceab101f145a36bc9356d32a945de5d51b3b7ccf613dc7083911",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "fdeb7cb396a94ae8c3a80a957517fbb939af499c1714af254e54aa50664b2d42",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "9232455d86a0bc048e8e2cfd32149546f9ddb9e2f779a398ab825355a88c703f",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "50389b6a6fa98829479dc225b77df54f7a23a77cb9cb0d12e2bd6262be327f42",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
