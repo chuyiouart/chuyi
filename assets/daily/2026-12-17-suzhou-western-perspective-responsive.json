@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 63958,
+      "format": "webp",
+      "height": 450,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-17-suzhou-western-perspective-480.webp",
+      "quality": 84,
+      "sha256": "d72fde04f1d27b00f572f98d2910a51d206a681642e00d3cf90c8159e1f1c26c",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 156528,
+      "format": "webp",
+      "height": 720,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-17-suzhou-western-perspective-768.webp",
+      "quality": 84,
+      "sha256": "9746d0e3273b5df09be6f91729d2636963a0a991dc2521424115ee117397c62b",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 432518,
+      "format": "webp",
+      "height": 1201,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-17-suzhou-western-perspective-1280.webp",
+      "quality": 84,
+      "sha256": "9120e53384df199946758ca1cf2bc41924268bd8429747f5ef55fcf09c064263",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 512268,
+    "format": "jpeg",
+    "height": 1201,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-17-suzhou-western-perspective-fallback.jpg",
+    "quality": 84,
+    "sha256": "7265479f97ac0ab8f8e4476ed737fa5a91c664df8e7831c9844f8403fb9d7959",
+    "width": 1280
+  },
+  "original_bytes": 5306421,
+  "original_height": 3189,
+  "original_path": "assets/daily/2026-12-17-suzhou-western-perspective.jpg",
+  "original_sha256": "d3d200d2c66e5a989a1ea99a460d1eb0deb5cf2bd692dd03054fe33a34ac24a1",
+  "original_url": "https://openaccess-cdn.clevelandart.org/2025.68/2025.68_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-17-suzhou-western-perspective-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-17-suzhou-western-perspective-480.webp?v=d72fde04f1d2 480w, 2026-12-17-suzhou-western-perspective-768.webp?v=9746d0e3273b 768w, 2026-12-17-suzhou-western-perspective-1280.webp?v=9120e53384df 1280w"
+}

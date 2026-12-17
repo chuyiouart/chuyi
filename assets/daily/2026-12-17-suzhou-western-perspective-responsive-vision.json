@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "agent_prompt": "这是 2026-12-17 每日一画响应式资产逐项真实验收中的一个文件。请仅根据当前实际打开的图像，按移动端缩放显示评估：主体与构图是否清楚可读，人物、动物、建筑和透视关系是否仍可辨认，是否存在明显压缩块、振铃、条带、异常模糊、拉伸或缩放伪影。馆藏原图没有 GPT 生成文字，本项 OCR exact 固定为字符串 N/A，不要把画面内历史文字做 OCR 精确匹配。请明确给出 vision_mobile_readable=true/false 与 artifacts=true/false，并简述可见依据；任何不能确认之处必须说明。",
+  "agent_prompt_sha256": "0b378c9a3b786a1f8f39865810d5d5a6e9fe36f9196810609dfd8d963a5e940f",
+  "agent_output": "480：vision_mobile_readable=true，artifacts=false。实际打开的 480 WebP 中，三重门框、廊柱、地砖收束方向和中央通道清楚；近景人物、右侧条纹马形动物及中央动物均可辨认。细小线刻因尺寸缩小而自然简化，但未见明显压缩块、振铃、条带、异常模糊、拉伸或缩放伪影。历史横额不作 OCR 精确匹配。\n768：vision_mobile_readable=true，artifacts=false。实际打开的 768 WebP 中，柱列间距、屋檐套层、地砖网格与远处庭院保持清楚；人物、动物和两侧树木轮廓可辨。未见明显压缩块、振铃、条带、异常模糊、拉伸或缩放伪影。历史横额不作 OCR 精确匹配。\n1280：vision_mobile_readable=true，artifacts=false。实际打开的 1280 WebP 中，建筑线刻、柱面明暗、透视收束、人物与动物细节均清楚，纸张底色和原作细微斑痕可见。未见明显压缩块、振铃、条带、异常模糊、拉伸或缩放伪影。历史横额不作 OCR 精确匹配。\nfallback：vision_mobile_readable=true，artifacts=false。实际打开的 fallback JPEG 中，主体构图、建筑纵深、人物、动物与树木均清楚可辨，尺寸比例正常。未见明显压缩块、振铃、条带、异常模糊、拉伸或缩放伪影。历史横额不作 OCR 精确匹配。",
+  "agent_output_sha256": "cc70a35bcc7b84d4226947bda82644a8005e1f88e82d07ac8a15134413d0fbcc",
+  "results": {
+    "480": {
+      "image_sha256": "d72fde04f1d27b00f572f98d2910a51d206a681642e00d3cf90c8159e1f1c26c",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "9746d0e3273b5df09be6f91729d2636963a0a991dc2521424115ee117397c62b",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "9120e53384df199946758ca1cf2bc41924268bd8429747f5ef55fcf09c064263",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "7265479f97ac0ab8f8e4476ed737fa5a91c664df8e7831c9844f8403fb9d7959",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
