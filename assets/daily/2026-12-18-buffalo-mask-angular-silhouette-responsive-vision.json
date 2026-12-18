@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "agent_prompt": "Evaluate the attached responsive museum image as displayed at mobile width. Check whether the complete artwork subject remains clearly readable, including the paired horns, circular eyes, long muzzle, geometric painted divisions, and plant-fiber fringe. Look specifically for compression artifacts, ringing, blockiness, color banding, blur, jagged scaling, clipping, distortion, or any misleading loss of detail. This is an official collection image with no GPT-generated text, so OCR exact-match is N/A. Return a concise factual verdict stating mobile readability and whether artifacts are present; do not infer cultural meaning.",
+  "agent_prompt_sha256": "7cb92b9291f56b428501e33852a7c3bc17b0cd8481d37427c6310aa3699b3c2c",
+  "agent_output": "480: PASS — At mobile width the complete mask remains clearly readable: both horns and their central negative space, the circular eyes, long muzzle, geometric painted divisions, and plant-fiber fringe are distinct. No visible ringing, blockiness, color banding, objectionable blur, jagged scaling, clipping, distortion, or misleading loss of detail. Artifacts: false. OCR exact match: N/A.\n768: PASS — The full subject and all requested structural features remain clear at mobile scale. Surface wear, painted boundaries, fiber strands, and the horn silhouette retain natural detail without visible compression or scaling defects. Artifacts: false. OCR exact match: N/A.\n1280: PASS — The paired horns, eyes, muzzle, geometric divisions, and complete fiber fringe are sharply and accurately readable when scaled for mobile display. No visible compression, ringing, blockiness, banding, clipping, distortion, or misleading detail loss. Artifacts: false. OCR exact match: N/A.\nfallback: PASS — The fallback preserves the complete composition and all requested features at mobile scale, with clean edges, natural texture, and no visible compression or scaling artifacts. Artifacts: false. OCR exact match: N/A.",
+  "agent_output_sha256": "c812e6bae7dba9c9b46bac527f0fdaabc3d2a718a497b9977ab9bd0c4c5420b5",
+  "results": {
+    "480": {
+      "image_sha256": "8fad9920a04d8e04020b288c61b739d77d2ff21915c7ed8bae7012be5de3828e",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "b2b6f757738249af6d0b4923224fad84853d13427056548e00099b5518113d5d",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "5edec603934a21757ab13d882d75c5a66cef76072ac38c646404cfd9ee539945",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "b5220955854ced8e6a1001f12a88f10492fdf680bd536c3d2419d062bb63287b",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
