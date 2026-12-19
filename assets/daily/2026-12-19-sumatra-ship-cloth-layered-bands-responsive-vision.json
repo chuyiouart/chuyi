@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "agent_prompt": "Inspect this exact Daily Art derivative as a museum artwork image displayed at mobile width. Determine whether the main subject and major compositional bands remain clearly readable, and whether compression, resampling, ringing, banding, blocking, blur, or other delivery artifacts are visible. Do not judge or transcribe text; OCR is not applicable because this is an official collection image with no GPT-generated text. Return a concise asset-specific finding and explicit booleans vision_mobile_readable and artifacts.",
+  "agent_prompt_sha256": "a3f2106447ece3419f357b0359a16928e043f454d8754bf26e82fce0c2c5391d",
+  "agent_output": "480 WebP: At mobile scale, the central ship silhouette, nested deck/cabin forms, vertical mast-like divisions, surrounding figures, and contrasting upper/lower border bands remain clearly distinguishable. The smallest woven motifs are naturally reduced but the composition is readable. No visible blocking, ringing, banding, resampling distortion, or abnormal blur. vision_mobile_readable=true; artifacts=false.\n\n768 WebP: The central ship, figures, repeated vertical forms, and dark blue-black border bands are clear at mobile scale, with finer stepped and geometric motifs more distinct than in the 480 asset. No visible compression blocks, halos, banding, scaling distortion, or abnormal blur. vision_mobile_readable=true; artifacts=false.\n\n1280 WebP: The ship structure, human figures, repeated tree/mast-like forms, border rows, and textile weave remain sharply legible when scaled for mobile viewing. Natural fiber wear is visible as collection-object detail rather than a delivery defect. No visible compression, ringing, blocking, banding, or resampling artifacts. vision_mobile_readable=true; artifacts=false.\n\nFallback JPEG: The central ship and layered horizontal border system remain clear and stable at mobile scale; fine textile details and edge wear are preserved without obscuring the main subject. No visible JPEG blocking, ringing, banding, scaling distortion, or abnormal blur. vision_mobile_readable=true; artifacts=false.",
+  "agent_output_sha256": "8d0e8c942e481cc4330921071497b5490b9b44a0c3e643e26e6fcd35c3ad8eaa",
+  "results": {
+    "480": {
+      "image_sha256": "d94676cf8a945b612e486a9c6dd849d479ab224d17f7996d5f2f0280f86fae2a",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "b6c3af15662f98415c9b7da64460d29bc9c6134922285dd11ba65559c908577a",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "7eb3dd574231decadf7caacd080e63cd0fb06a3c05769680531074e025698973",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "b0f898cff8fa40d2200a13c16c4b5db40253987aa3a781993cf1fc108411c0fb",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}

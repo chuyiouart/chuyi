@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 87168,
+      "format": "webp",
+      "height": 527,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-19-sumatra-ship-cloth-layered-bands-480.webp",
+      "quality": 84,
+      "sha256": "d94676cf8a945b612e486a9c6dd849d479ab224d17f7996d5f2f0280f86fae2a",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 190746,
+      "format": "webp",
+      "height": 843,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-19-sumatra-ship-cloth-layered-bands-768.webp",
+      "quality": 84,
+      "sha256": "b6c3af15662f98415c9b7da64460d29bc9c6134922285dd11ba65559c908577a",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 471712,
+      "format": "webp",
+      "height": 1404,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-19-sumatra-ship-cloth-layered-bands-1280.webp",
+      "quality": 84,
+      "sha256": "7eb3dd574231decadf7caacd080e63cd0fb06a3c05769680531074e025698973",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 634896,
+    "format": "jpeg",
+    "height": 1404,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-19-sumatra-ship-cloth-layered-bands-fallback.jpg",
+    "quality": 84,
+    "sha256": "b0f898cff8fa40d2200a13c16c4b5db40253987aa3a781993cf1fc108411c0fb",
+    "width": 1280
+  },
+  "original_bytes": 5795533,
+  "original_height": 3400,
+  "original_path": "assets/daily/2026-12-19-sumatra-ship-cloth-layered-bands.jpg",
+  "original_sha256": "f2353d49cbf28218e4bc7a64fb27a242b51298932549a9d2a15e59e41368f00a",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1984.50/1984.50_print.jpg",
+  "original_width": 3099,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-19-sumatra-ship-cloth-layered-bands-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-19-sumatra-ship-cloth-layered-bands-480.webp?v=d94676cf8a94 480w, 2026-12-19-sumatra-ship-cloth-layered-bands-768.webp?v=b6c3af15662f 768w, 2026-12-19-sumatra-ship-cloth-layered-bands-1280.webp?v=7eb3dd574231 1280w"
+}
