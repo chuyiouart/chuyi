@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="从失败部位截取能复现问题的局部，只改一个主要变量，用相同条件复测，再决定是否改整件。" />
+  <title>结构返工前，先做哪一种小测试 | IP 实物化实战营</title>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../course.css" />
+  <link rel="stylesheet" href="../update-article.css" />
+</head>
+<body class="update-page">
+  <header class="update-header">
+    <a href="../#updates">← 返回每日公开更新</a>
+    <a class="update-brand" href="../#course-intro">IP 实物化实战营</a>
+  </header>
+  <main class="update-article">
+    <header class="update-article-title">
+      <p class="update-meta"><time datetime="2026-12-20">2026-12-20</time> · 直播</p>
+      <h1>结构返工前，先做哪一种小测试</h1>
+      <p class="update-lead">结构出了问题，直接重做整件会把材料、打印时间和后处理一起再花一遍。更麻烦的是，整件同时包含厚度、连接、重心和摆放方向，第二次失败后仍可能分不清原因。
+
+小测试要截取真正影响结果的那一段。例如角色踮起的脚踝反复下沉，就单独保留脚踝、脚底接触和相邻支撑，先比较一项改动。随手打印一个缩小模型看起来省事，却可能改变受力和厚度关系，得不到能用于整件的答案。</p>
+    </header>
+    <figure class="update-hero">
+      <picture><source type="image/webp" srcset="../assets/updates/2026-12-20/01-website-hero-480.webp?v=8918ccaa8fbb 480w, ../assets/updates/2026-12-20/01-website-hero-768.webp?v=d2bb9f0926b0 768w, ../assets/updates/2026-12-20/01-website-hero-1280.webp?v=61c91122b129 1280w" sizes="(max-width: 680px) 100vw, 760px" /><img src="../assets/updates/2026-12-20/01-website-hero-fallback.png?v=e1f9030af8a1" srcset="../assets/updates/2026-12-20/01-website-hero-480.webp?v=8918ccaa8fbb 480w, ../assets/updates/2026-12-20/01-website-hero-768.webp?v=d2bb9f0926b0 768w, ../assets/updates/2026-12-20/01-website-hero-1280.webp?v=61c91122b129 1280w" sizes="(max-width: 680px) 100vw, 760px" alt="结构返工前，先做哪一种小测试" width="1280" height="720" loading="eager" decoding="async" fetchpriority="high" /></picture>
+      <figcaption>课程流程示意图，不是往期学员案例。</figcaption>
+    </figure>
+    <section class="update-section"><h2>具体问题</h2><p>结构出了问题，直接重做整件会把材料、打印时间和后处理一起再花一遍。更麻烦的是，整件同时包含厚度、连接、重心和摆放方向，第二次失败后仍可能分不清原因。</p><p>小测试要截取真正影响结果的那一段。例如角色踮起的脚踝反复下沉，就单独保留脚踝、脚底接触和相邻支撑，先比较一项改动。随手打印一个缩小模型看起来省事，却可能改变受力和厚度关系，得不到能用于整件的答案。</p></section><section class="update-section"><h2>核心判断</h2><p>成本最低的测试，不是体积最小的测试，而是能隔离当前最高风险、保留关键受力关系，并给出明确通过条件的测试。测试范围应包含问题部位、相邻连接和真实接触面，删除与本轮判断无关的装饰。</p><p>一轮只比较一个主要变量。材料、尺寸、摆放方向和测试动作保持一致，只改局部厚度、支撑肋、接口余量或接触面积中的一项。旧样、条件和结果都保留，下一版才知道哪项变化有效。</p></section><section class="update-section"><h2>步骤或标准</h2><p>从整件失败的位置向外扩一圈，留下足以复现问题的结构，再写清一次测试要回答的问题。</p><ul><li>保存当前模型版本、目标尺寸、材料、设备与失败照片，标出问题发生的准确部位和当时的摆放方向。</li><li>写出本轮只回答的一个问题，例如“脚踝加一条内肋后，角色在同一平面上是否还会下沉”。</li><li>截取问题部位、相邻连接和真实接触面；外观装饰可以省去，受力路径、壁厚和接口位置要按目标尺寸保留。</li><li>准备旧版与一个单变量修订版，使用相同材料、设备参数、摆放方向、清理方式和测试动作。</li><li>提前写明通过条件，例如独立站立、接口能装回、连续轻压后没有明显变形，同时不挤坏相邻轮廓。</li><li>记录两枚样件的结果。局部条件通过后再把改动带回完整模型，并复查它是否引起新的干涉、重心或表面问题。</li></ul></section><section class="update-section"><h2>常见错误</h2><p>小测试花了时间却没有减少返工，通常是测试范围、变量或通过条件与整件问题没有对应起来。</p><ul><li>把整件等比例缩小后直接测试。后果是壁厚、接触面积和受力关系一起变化，结果无法代表目标尺寸。</li><li>只截下断裂点，不保留相邻连接和接触面。后果是样件缺少原来的约束，局部通过后装回整件仍可能失败。</li><li>同一版同时加厚、换方向并改接口。后果是结果改善时无法确认哪项变化有效，下一轮仍要重复排查。</li><li>测试前不写通过条件。后果是“看起来更结实”会替代站立、装配和变形检查，结论无法复核。</li><li>小样通过后直接认定整件通过。后果是新增厚度可能碰到服装、改变重心或遮住轮廓，完整模型里的新问题没有被发现。</li></ul></section><section class="update-section"><h2>与短期课程的关系</h2><p>这项练习属于第3阶段的打印、灰模与实测。做完后应留下当前版本与失败位置、一份局部测试范围、旧版和单变量修订版、相同条件下的结果，以及带回整件前的复查清单。</p><p>3天聚焦路线可以围绕一个最高风险部位完成局部取样、一次单变量修改和复测；4–5天可把通过的改动带回完整模型，再检查装配、重心与外观。样件没有复现原问题、测试条件无法对应，或通过标准仍未达到时，当前阶段继续修改。</p></section><section class="update-section"><h2>事实 / 案例 / 完成度边界</h2><p>本文依据课程第3阶段的局部样、单变量比较和实物复测方法编写。当日视觉规划用原创软胶人形“试步者”的踮脚脚踝与可拆局部样说明怎样缩小测试范围；配图是课程方向示意，不是真实学员、真实课堂、客户项目或已经开模生产的作品。</p><p>AI可以协助整理失败位置、列出变量和生成检查清单，真实材料、设备参数、承重、变形和装配仍要用实物确认。3–5天不承诺完成搪胶开模、复杂整件、批量生产、商业级涂装、正式包装、订单或销售结果。</p></section><section class="update-section"><h2>报名入口</h2><p>如果你已有 IP / 角色资产，可以提交有权使用的模型、目标尺寸、材料、失败位置、现有测试记录和可到课时间。我们会先选出一段能复现问题的局部，再安排青岛跟班。</p><p>如果你只有想法、草图或初步设定，也可以提交原创设定、希望做成的实物形式、最担心的结构和可到课时间。我们会先把目标缩到一项适合做小测试的问题，再安排青岛3–5天短训。公开报名地址：https://wj.qq.com/s2/27296919/9499/</p></section>
+    <div class="update-gallery"><picture><source type="image/webp" srcset="../assets/updates/2026-12-20/02-core-explanation-480.webp?v=1c82bc114407 480w, ../assets/updates/2026-12-20/02-core-explanation-768.webp?v=bfcb0fed5310 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-20/02-core-explanation-fallback.png?v=4a3ed91b8594" srcset="../assets/updates/2026-12-20/02-core-explanation-480.webp?v=1c82bc114407 480w, ../assets/updates/2026-12-20/02-core-explanation-768.webp?v=bfcb0fed5310 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="结构返工前，先做哪一种小测试 配图" width="960" height="960" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-20/03-real-application-480.webp?v=2cc97d12f578 480w, ../assets/updates/2026-12-20/03-real-application-768.webp?v=62348dfe35f5 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-20/03-real-application-fallback.png?v=c9b4784183c1" srcset="../assets/updates/2026-12-20/03-real-application-480.webp?v=2cc97d12f578 480w, ../assets/updates/2026-12-20/03-real-application-768.webp?v=62348dfe35f5 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="结构返工前，先做哪一种小测试 配图" width="768" height="768" loading="lazy" decoding="async" /></picture><picture><source type="image/webp" srcset="../assets/updates/2026-12-20/04-social-promotion-480.webp?v=2d72bb2cc390 480w, ../assets/updates/2026-12-20/04-social-promotion-768.webp?v=ed5f1f326afd 768w" sizes="(max-width: 680px) 100vw, 50vw" /><img src="../assets/updates/2026-12-20/04-social-promotion-fallback.png?v=1febb7502c3f" srcset="../assets/updates/2026-12-20/04-social-promotion-480.webp?v=2d72bb2cc390 480w, ../assets/updates/2026-12-20/04-social-promotion-768.webp?v=ed5f1f326afd 768w" sizes="(max-width: 680px) 100vw, 50vw" alt="结构返工前，先做哪一种小测试 配图" width="768" height="960" loading="lazy" decoding="async" /></picture></div>
+    <aside class="update-boundary">
+      <strong>课程边界</strong>
+      <p>3–5 天短训按起点确认范围：3 天聚焦一个优先目标，4–5 天串联首版项目流程；不承诺商业级量产、人人进入正式展览或必然产生销售。</p>
+    </aside>
+    <section class="update-cta">
+      <p>长期招生｜青岛｜3–5 天短训｜评估后预约跟班｜每班最多 10 人。<a href="../#enrollment">查看当前学习方案与费用</a></p>
+      <a href="https://wj.qq.com/s2/27296919/9499/" target="_blank" rel="noopener">填写报名资料 →</a>
+    </section>
+  </main>
+</body>
+</html>
