@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 9810,
+      "format": "webp",
+      "height": 288,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-20-haida-raven-rattle-contour-rhythm-480.webp",
+      "quality": 84,
+      "sha256": "41c04fa0461b027628a0e51203b0297a6d18962bf6c0709b7b3c6ee1e4e48c42",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 20826,
+      "format": "webp",
+      "height": 460,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-20-haida-raven-rattle-contour-rhythm-768.webp",
+      "quality": 84,
+      "sha256": "e0a976899766ee0e4f8b3803a7fa26dbe5149191e3f53034383da7b94e94809d",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 50264,
+      "format": "webp",
+      "height": 767,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-20-haida-raven-rattle-contour-rhythm-1280.webp",
+      "quality": 84,
+      "sha256": "567b7f6c13eef96177400426fb36c7e9e2de677da8576c56e584aa2a55a3db42",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 104875,
+    "format": "jpeg",
+    "height": 767,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-20-haida-raven-rattle-contour-rhythm-fallback.jpg",
+    "quality": 84,
+    "sha256": "d373d93a1ef08cd5f35aeb8678d21736ea8bf0a9da93f6937c2b787fae93b4d6",
+    "width": 1280
+  },
+  "original_bytes": 586771,
+  "original_height": 2037,
+  "original_path": "assets/daily/2026-12-20-haida-raven-rattle-contour-rhythm.jpg",
+  "original_sha256": "920edcc46a137c82ad7588c0b5930949874ebc049b65a3639c840dba5dca446b",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1921.1577/1921.1577_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-20-haida-raven-rattle-contour-rhythm-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-20-haida-raven-rattle-contour-rhythm-480.webp?v=41c04fa0461b 480w, 2026-12-20-haida-raven-rattle-contour-rhythm-768.webp?v=e0a976899766 768w, 2026-12-20-haida-raven-rattle-contour-rhythm-1280.webp?v=567b7f6c13ee 1280w"
+}
