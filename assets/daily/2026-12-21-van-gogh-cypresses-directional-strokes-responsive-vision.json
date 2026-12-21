@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "agent_prompt": "请对这张每日一画响应式馆藏图做真实视觉验收。按移动端宽度缩放观看，检查作品主体是否清楚可读，是否存在明显压缩伪影、缩放伪影、破图、裁切或视觉损坏。馆藏图没有 GPT 生成文字，OCR exact match 固定记为 N/A。请只依据实际图像作答，并明确给出：asset、vision_mobile_readable（true/false）、artifacts（true/false）、观察说明。",
+  "agent_prompt_sha256": "104d897796bc61288202dd58ac416709634c20b7d26a0d3c0bce2dc74c1d3a89",
+  "agent_output": "asset: 2026-12-21-van-gogh-cypresses-directional-strokes-480.webp\nvision_mobile_readable: true\nartifacts: false\n观察说明：画面完整，麦田、左侧灌木、右侧高耸柏树、远山和旋卷云层在移动端尺寸下均可辨认；笔触层次仍清楚。未见明显块状压缩、缩放锯齿、破图、异常裁切或视觉损坏。\n\nasset: 2026-12-21-van-gogh-cypresses-directional-strokes-768.webp\nvision_mobile_readable: true\nartifacts: false\n观察说明：主体与前中后景关系清楚，天空的旋卷笔触、柏树暗部和麦田短笔触可辨。画幅四边及黑色背景边缘完整，未见明显压缩或缩放伪影。\n\nasset: 2026-12-21-van-gogh-cypresses-directional-strokes-1280.webp\nvision_mobile_readable: true\nartifacts: false\n观察说明：作品主体完整清晰，厚涂笔触、冷暖色层和柏树轮廓细节保留良好。未见破图、异常裁切、色带、块状压缩或缩放损坏。\n\nasset: 2026-12-21-van-gogh-cypresses-directional-strokes-fallback.jpg\nvision_mobile_readable: true\nartifacts: false\n观察说明：fallback 与 WebP 版本构图一致，麦田、灌木、柏树、山丘和云层均清楚可读；边缘完整，未见明显 JPEG 块状伪影、缩放伪影、破图或裁切。",
+  "agent_output_sha256": "c013fbc708c5ebe85457c2d892dc14c79ed96f594b66233e05f91014896bdc87",
+  "results": {
+    "480": {
+      "image_sha256": "faa46476501f470603a4629baf5daf3a4a235e2d516c180d2851e8e96061fe78",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "1062efaed682c76d68e18b0a3cbc9a49a125981fc78c664db99192da863656f0",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "8d79d9d6945e6a6e60c59e9cfa2380e3aec1e55cdd946abfdbfcbc465118c634",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "fe1b67afde4d03d1777e85e46dcd44fbe454a82bf351a211212b5442092d3e4c",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
