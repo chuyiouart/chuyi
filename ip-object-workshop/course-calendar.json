@@ -4210,16 +4210,32 @@
     "date": "2026-12-22",
     "type": "视频",
     "time": "19:30",
-    "title": "让 AI 帮忙比较几种包装，看看哪种更合适",
-    "summary": "今天聊聊让 AI 帮忙比较几种包装，看看哪种更合适。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "title": "三种包装都能装，哪种更合适",
+    "summary": "让 AI 按同一组尺寸、脆弱部位和取放条件整理方案，再用真实大小局部样检查接触、晃动和手指空间。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
-    "cover": "",
-    "published": false,
-    "url": "",
-    "status": "planned",
+    "cover": "./assets/updates/2026-12-22/01-website-hero-fallback.png?v=bad167052823",
+    "published": true,
+    "url": "./updates/2026-12-22-compare-ai-packaging-options-with-one-physical-sample.html",
+    "status": "published",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 4 / Gate 4",
-    "editorial_angle": "约束比较"
+    "editorial_angle": "约束比较",
+    "source_id": "workshop:2026-12-22",
+    "media_status": "complete",
+    "passedRoles": [
+      "website_hero",
+      "core_explanation",
+      "real_application",
+      "social_promotion"
+    ],
+    "pendingRoles": [],
+    "coverImage": {
+      "srcset": "./assets/updates/2026-12-22/01-website-hero-480.webp?v=00336c32e675 480w, ./assets/updates/2026-12-22/01-website-hero-768.webp?v=59df6a575960 768w, ./assets/updates/2026-12-22/01-website-hero-1280.webp?v=568f1aae4fe5 1280w",
+      "sizes": "(max-width: 680px) 100vw, 760px",
+      "fallback": "./assets/updates/2026-12-22/01-website-hero-fallback.png?v=bad167052823",
+      "width": 960,
+      "height": 540
+    }
   },
   {
     "date": "2026-12-23",
@@ -5554,6 +5570,21 @@
     "status": "planned",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 4 / Gate 4",
+    "editorial_angle": "入门判断"
+  },
+  {
+    "date": "2027-03-22",
+    "type": "图文",
+    "time": "11:30",
+    "title": "作品上网前，图片、模型和说明怎么整理？",
+    "summary": "今天聊聊作品上网前，图片、模型和说明怎么整理。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "writing_policy_version": "ip-workshop-plain-language-v1",
+    "cover": "",
+    "published": false,
+    "url": "",
+    "status": "planned",
+    "content_policy_version": "ip-workshop-evergreen-v1",
+    "course_stage": "Day 5 / 发布验收",
     "editorial_angle": "入门判断"
   }
 ]
