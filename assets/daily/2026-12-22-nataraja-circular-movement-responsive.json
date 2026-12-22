@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 26002,
+      "format": "webp",
+      "height": 537,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-22-nataraja-circular-movement-480.webp",
+      "quality": 84,
+      "sha256": "1d3de21587a8cc6f1eba32bf1a044e38a83259350b9d3de5c8d0ab98debf5fdb",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 52246,
+      "format": "webp",
+      "height": 859,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-22-nataraja-circular-movement-768.webp",
+      "quality": 84,
+      "sha256": "ef8345a82615c09ea5e5c40ed7d28560dde6219b8cab69805f60b2d8c2193672",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 117024,
+      "format": "webp",
+      "height": 1432,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-22-nataraja-circular-movement-1280.webp",
+      "quality": 84,
+      "sha256": "7274eb2d318eebc229cce8936adaf34c0f1c0a77d81362e5f8014c6df684d0bd",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 199976,
+    "format": "jpeg",
+    "height": 1432,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-22-nataraja-circular-movement-fallback.jpg",
+    "quality": 84,
+    "sha256": "71a65528cd3ff2c826171b6cbdb5c6b5468c65fee78933def0f490bcab02a32b",
+    "width": 1280
+  },
+  "original_bytes": 1548608,
+  "original_height": 3400,
+  "original_path": "assets/daily/2026-12-22-nataraja-circular-movement.jpg",
+  "original_sha256": "f1701c525dc9ef0ef33f2cdf50749edcc1df9197a0dd0965d163ca153516fe6b",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1930.331/1930.331_print.jpg",
+  "original_width": 3039,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-22-nataraja-circular-movement-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-22-nataraja-circular-movement-480.webp?v=1d3de21587a8 480w, 2026-12-22-nataraja-circular-movement-768.webp?v=ef8345a82615 768w, 2026-12-22-nataraja-circular-movement-1280.webp?v=7274eb2d318e 1280w"
+}

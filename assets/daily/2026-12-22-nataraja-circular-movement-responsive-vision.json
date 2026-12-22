@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "agent_prompt": "Inspect this exact Daily Art responsive asset as it would appear scaled on a mobile screen. This is an official museum collection photograph, not GPT-generated text; OCR exact match must therefore be reported as N/A. Determine whether the artwork's main subject and important visual structure remain clearly readable at mobile display size, and whether compression, resizing, ringing, blocking, banding, blur, distortion, cropping, or other delivery artifacts are present. Return a concise factual assessment and end with exactly these three lines: vision_mobile_readable=true or false; artifacts=true or false; ocr_exact_match=N/A.",
+  "agent_prompt_sha256": "a60387d8167bb4e01fc98215fca81bb07c666c5283f044e67db1bc53ce60ef3a",
+  "agent_output": "480: The full bronze figure, circular flame aureole, four arm positions, crossed raised leg, supporting leg, and base remain clearly distinguishable at mobile scale. Fine surface ornament is reduced as expected, but the silhouette and structural relationships are sharp. No visible blocking, ringing, banding, distortion, unintended crop, or resizing artifact is present.\nvision_mobile_readable=true\nartifacts=false\nocr_exact_match=N/A\n\n768: The main figure and complete circular frame are clearly readable. Hands, drum, flame, crossed limbs, supporting foot, subdued figure, and base retain clean separation at mobile scale. Edges and tonal gradients show no visible compression, blur, ringing, blocking, banding, distortion, or crop artifact.\nvision_mobile_readable=true\nartifacts=false\nocr_exact_match=N/A\n\n1280: The sculpture is sharply resolved, with the complete flame ring, four arms, facial features, jewelry, crossed legs, base figures, and patinated surface remaining clear when scaled to mobile display. No visible delivery artifact, geometric distortion, banding, blocking, ringing, blur, or unintended crop is present.\nvision_mobile_readable=true\nartifacts=false\nocr_exact_match=N/A\n\nfallback: The JPEG fallback preserves the full composition and clean separation of the figure, flame ring, limbs, attributes, and base at mobile scale. Detail and smooth gray background gradients remain natural, with no visible blocking, ringing, banding, blur, distortion, or unintended crop.\nvision_mobile_readable=true\nartifacts=false\nocr_exact_match=N/A",
+  "agent_output_sha256": "859a774079e09b386cee05cbc30e6d07c5388367873c73c325ed4a196b91b0f9",
+  "results": {
+    "480": {
+      "image_sha256": "1d3de21587a8cc6f1eba32bf1a044e38a83259350b9d3de5c8d0ab98debf5fdb",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "ef8345a82615c09ea5e5c40ed7d28560dde6219b8cab69805f60b2d8c2193672",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "7274eb2d318eebc229cce8936adaf34c0f1c0a77d81362e5f8014c6df684d0bd",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "71a65528cd3ff2c826171b6cbdb5c6b5468c65fee78933def0f490bcab02a32b",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
