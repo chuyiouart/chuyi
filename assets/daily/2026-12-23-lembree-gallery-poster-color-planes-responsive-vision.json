@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "agent_prompt": "你是每日一画响应式资产的移动端视觉验收 Agent。请真实查看本次提供的图像像素，并仅评估这一文件：在约 360px 宽移动端等比缩放时，主体人物、画架、左侧设备、底部标题带及主要色块是否仍清楚可辨；是否存在明显压缩块、条带、重影、异常锐化、断裂轮廓、比例拉伸或其他缩放/压缩伪影。馆藏图没有 GPT 生成文字，OCR exact 必须记为字符串 N/A，不评价馆藏原有法文的逐字正确性。请输出客观观察、vision_mobile_readable=true/false、artifacts=true/false及理由；发现任一阻碍阅读的缺陷必须判失败。",
+  "agent_prompt_sha256": "e95d8722fa587c1e792fc2061e49b3cbece93bfaf2468d22d395bfeca933dfc7",
+  "agent_output": "480：已真实打开并查看 480 WebP。约 360px 宽等比缩放时，右侧橙色长裙人物、黑色发饰、手持纸张、中央画架、左侧橙色设备和底部浅黄色标题带均可辨；橙、浅绿、赭黄与深蓝轮廓的主要色面分离清楚。左侧较小装饰文字会随移动端缩放变小，但不影响主体和构图识别。未见压缩块、条带、重影、异常锐化、断裂轮廓或比例拉伸。vision_mobile_readable=true；artifacts=false；ocr_exact_match=N/A。\n\n768：已真实打开并查看 768 WebP。约 360px 宽等比缩放时，人物侧脸、层叠披肩、长裙外轮廓、画架支腿、左侧设备和底部标题带保持清楚，人物与背景浅绿色大色面的边界稳定。未见阻碍阅读的压缩、缩放或几何伪影。vision_mobile_readable=true；artifacts=false；ocr_exact_match=N/A。\n\n1280：已真实打开并查看 1280 WebP。约 360px 宽等比缩放时，主体人物、画架、左侧设备、底部标题带及大色面层级均清楚可辨；细线和轮廓连续，纵横比例自然。未见明显压缩块、条带、重影、异常锐化、断裂轮廓或拉伸。vision_mobile_readable=true；artifacts=false；ocr_exact_match=N/A。\n\nfallback：已真实打开并查看 JPEG fallback。约 360px 宽等比缩放时，人物橙色大形、浅绿背景、画架深色支架、左侧设备与底部标题带均保持可辨；构图完整，边缘和色面没有影响阅读的损伤。未见明显压缩块、条带、重影、异常锐化、断裂轮廓、比例拉伸或其他阻碍阅读的伪影。vision_mobile_readable=true；artifacts=false；ocr_exact_match=N/A。",
+  "agent_output_sha256": "f83e9314a856ea41853bbc6badd4de9de6957fcedf5083c7a401c673de9a5465",
+  "results": {
+    "480": {
+      "image_sha256": "44cdc785db1f7f33a4a505f517307e747854582bde57bcdd386e4bc1110482b4",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "aef282f8531344bd962cd9ba35bab4d398966eebd3fff7acb46012ba09c8d8fb",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "4ad68e58f6003f1104ed7e0b974512620df590ef73fba027487d632e96477f9e",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "1a85b57f0e5515ff7c4166e4c008f6f185af5251cf2f3c04b7680b193f5a4ca0",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
