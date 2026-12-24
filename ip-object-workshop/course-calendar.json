@@ -4272,16 +4272,33 @@
     "date": "2026-12-24",
     "type": "视频",
     "time": "19:30",
-    "title": "让 AI 帮忙核对说明和实物是不是同一版",
-    "summary": "今天聊聊让 AI 帮忙核对说明和实物是不是同一版。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "title": "说明和实物，得先确认是同一版",
+    "summary": "锁定唯一当前版，让AI逐项比较说明、照片和实物，再由人复核身份特征、尺寸、材料与完成状态。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
-    "cover": "",
-    "published": false,
-    "url": "",
-    "status": "planned",
+    "cover": "./assets/updates/2026-12-24/01-website-hero-fallback.png?v=a65443bdaeaa",
+    "published": true,
+    "url": "./updates/2026-12-24-verify-instructions-and-physical-object-same-version.html",
+    "status": "published",
     "content_policy_version": "ip-workshop-evergreen-v1",
     "course_stage": "Day 4 / Gate 4",
-    "editorial_angle": "约束比较"
+    "editorial_angle": "约束比较",
+    "source_id": "workshop:2026-12-24",
+    "media_status": "partial",
+    "passedRoles": [
+      "website_hero",
+      "core_explanation",
+      "real_application"
+    ],
+    "pendingRoles": [
+      "social_promotion"
+    ],
+    "coverImage": {
+      "srcset": "./assets/updates/2026-12-24/01-website-hero-480.webp?v=3b445fca7c67 480w, ./assets/updates/2026-12-24/01-website-hero-768.webp?v=9f68aaf352ad 768w, ./assets/updates/2026-12-24/01-website-hero-1280.webp?v=095d344b370a 1280w",
+      "sizes": "(max-width: 680px) 100vw, 760px",
+      "fallback": "./assets/updates/2026-12-24/01-website-hero-fallback.png?v=a65443bdaeaa",
+      "width": 960,
+      "height": 540
+    }
   },
   {
     "date": "2026-12-25",
@@ -5609,6 +5626,21 @@
     "time": "19:30",
     "title": "用 Codex 帮忙搭一个以后还能改的作品页",
     "summary": "今天聊聊用 Codex 帮忙搭一个以后还能改的作品页。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
+    "writing_policy_version": "ip-workshop-plain-language-v1",
+    "cover": "",
+    "published": false,
+    "url": "",
+    "status": "planned",
+    "content_policy_version": "ip-workshop-evergreen-v1",
+    "course_stage": "Day 5 / 发布验收",
+    "editorial_angle": "入门判断"
+  },
+  {
+    "date": "2027-03-24",
+    "type": "图文",
+    "time": "11:30",
+    "title": "三维模型能打开了，还要检查什么？",
+    "summary": "今天聊聊三维模型能打开了，还要检查什么。讲清先做什么、怎么检查，以及没做好时怎么改。3–5 天具体学到哪一步，先看你的起点。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
     "cover": "",
     "published": false,
