@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 34416,
+      "format": "webp",
+      "height": 471,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-24-striding-warriors-diagonal-motion-480.webp",
+      "quality": 84,
+      "sha256": "39278f1dbbb0180921e72460a807042e4bfd4350604d3e7d862f29bf212c8206",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 88626,
+      "format": "webp",
+      "height": 754,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-24-striding-warriors-diagonal-motion-768.webp",
+      "quality": 84,
+      "sha256": "e027e687083930fd8575b8f2131201387a4afff853cd2f678d6d871cc86251e6",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 249052,
+      "format": "webp",
+      "height": 1257,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-24-striding-warriors-diagonal-motion-1280.webp",
+      "quality": 84,
+      "sha256": "947b4e85b64a44ee99f86c07429aa5ddf5cf13d2c39a716d12600217c2c3fcda",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 341987,
+    "format": "jpeg",
+    "height": 1257,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-24-striding-warriors-diagonal-motion-fallback.jpg",
+    "quality": 84,
+    "sha256": "2a11a8417e83cad6d7a3f173186d24d0262959f3b0389ef8cf0a02a1a8291a2b",
+    "width": 1280
+  },
+  "original_bytes": 8757601,
+  "original_height": 3338,
+  "original_path": "assets/daily/2026-12-24-striding-warriors-diagonal-motion.jpg",
+  "original_sha256": "81a0222d645f967dacc07b60169d07a1476751fb2c47026cadca85076b94842a",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1927.436/1927.436_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-24-striding-warriors-diagonal-motion-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-24-striding-warriors-diagonal-motion-480.webp?v=39278f1dbbb0 480w, 2026-12-24-striding-warriors-diagonal-motion-768.webp?v=e027e6870839 768w, 2026-12-24-striding-warriors-diagonal-motion-1280.webp?v=947b4e85b64a 1280w"
+}
