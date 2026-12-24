@@ -4283,15 +4283,14 @@
     "course_stage": "Day 4 / Gate 4",
     "editorial_angle": "约束比较",
     "source_id": "workshop:2026-12-24",
-    "media_status": "partial",
+    "media_status": "complete",
     "passedRoles": [
       "website_hero",
       "core_explanation",
-      "real_application"
-    ],
-    "pendingRoles": [
+      "real_application",
       "social_promotion"
     ],
+    "pendingRoles": [],
     "coverImage": {
       "srcset": "./assets/updates/2026-12-24/01-website-hero-480.webp?v=3b445fca7c67 480w, ./assets/updates/2026-12-24/01-website-hero-768.webp?v=9f68aaf352ad 768w, ./assets/updates/2026-12-24/01-website-hero-1280.webp?v=095d344b370a 1280w",
       "sizes": "(max-width: 680px) 100vw, 760px",
