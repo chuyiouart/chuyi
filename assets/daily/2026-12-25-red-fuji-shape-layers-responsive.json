@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 35018,
+      "format": "webp",
+      "height": 329,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-25-red-fuji-shape-layers-480.webp",
+      "quality": 84,
+      "sha256": "8bb2ea960e363b00b039b96b848e82d31772df552efdf006877907c53b124da6",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 81378,
+      "format": "webp",
+      "height": 526,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-25-red-fuji-shape-layers-768.webp",
+      "quality": 84,
+      "sha256": "6c1ea56ee0a93fac606778156eaeb526004588239ff8995ccef0871be3437dbe",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 227592,
+      "format": "webp",
+      "height": 877,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-25-red-fuji-shape-layers-1280.webp",
+      "quality": 84,
+      "sha256": "d7a1ce930c243b35e6cc82e9b46d5d561a961d0b9a98660aca3ce1b73492f06e",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 299293,
+    "format": "jpeg",
+    "height": 877,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-25-red-fuji-shape-layers-fallback.jpg",
+    "quality": 84,
+    "sha256": "e7d1a9a6b630505a45ea6b0a928e74edc3ceb18791c478376c3d4b63f81350f8",
+    "width": 1280
+  },
+  "original_bytes": 3613854,
+  "original_height": 2329,
+  "original_path": "assets/daily/2026-12-25-red-fuji-shape-layers.jpg",
+  "original_sha256": "cfcc5c5b94307bf8d97ba0a9dfe0374e0fb541b49f2939b6cd16b33b4e0aaaf2",
+  "original_url": "https://openaccess-cdn.clevelandart.org/1930.189/1930.189_print.jpg",
+  "original_width": 3400,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-25-red-fuji-shape-layers-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-25-red-fuji-shape-layers-480.webp?v=8bb2ea960e36 480w, 2026-12-25-red-fuji-shape-layers-768.webp?v=6c1ea56ee0a9 768w, 2026-12-25-red-fuji-shape-layers-1280.webp?v=d7a1ce930c24 1280w"
+}
