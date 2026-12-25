@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "agent_prompt": "请以移动端缩放显示的视觉质量为准，检查这张馆藏作品图。逐项回答：1）作品主体是否清楚可辨；2）是否存在明显压缩伪影、异常模糊、锯齿、色带、拉伸、裁切或缩放失真；3）图像是否完整且适合作为网页主图。不得依据文件尺寸或元数据推断，只依据实际打开后看到的像素。最后明确给出 PASS 或 FAIL；只有主体清楚、无明显伪影且图像完整时才给 PASS。馆藏图没有 GPT 生成文字，OCR exact match 固定为 N/A。",
+  "agent_prompt_sha256": "32e3a37f7f79525b34ff152d6b656cad9d933b348b4b614dcac393d1854d3a96",
+  "agent_output": "[480]\n1）主体清楚可辨：富士山的大三角轮廓、山顶积雪、左侧层叠云带和下方深色林地均可辨认；移动端缩放下主要形体关系清楚。\n2）未见明显压缩块、异常模糊、锯齿、色带、拉伸、裁切或缩放失真。细小题签与林木纹理受较小显示尺寸限制，但没有影响作品主体辨识。\n3）画面与四周纸边完整，适合作为网页主图。\n结论：PASS。OCR exact match：N/A。\n\n[768]\n1）主体清楚可辨：富士山轮廓、雪线、云带、前景林地及左上题签层次明确，移动端缩放下细节保持清楚。\n2）未见明显压缩伪影、异常模糊、锯齿、色带、拉伸、裁切或缩放失真。\n3）画面完整，边缘与构图均未缺失，适合作为网页主图。\n结论：PASS。OCR exact match：N/A。\n\n[1280]\n1）主体清楚可辨：富士山的山体色层、白色雪沟、横向云带、深蓝林地和纸面木纹均有清楚表现。\n2）未见明显压缩伪影、异常模糊、锯齿、色带、拉伸、裁切或缩放失真；原作纸面与版印纹理保持自然。\n3）图像完整，四周纸边与全部构图可见，适合作为网页主图。\n结论：PASS。OCR exact match：N/A。\n\n[fallback]\n1）主体清楚可辨：富士山、积雪、云带、林地、题签和版印纹理均清晰，移动端缩放下主次关系明确。\n2）未见明显压缩伪影、异常模糊、锯齿、色带、拉伸、裁切或缩放失真。\n3）图像完整，四周边界与构图没有缺失，适合作为网页主图。\n结论：PASS。OCR exact match：N/A。",
+  "agent_output_sha256": "0d157d728f726ab64f0c58fde4bffaa1d9c215c51b75a5f977e0829922b66d03",
+  "results": {
+    "480": {
+      "image_sha256": "8bb2ea960e363b00b039b96b848e82d31772df552efdf006877907c53b124da6",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "6c1ea56ee0a93fac606778156eaeb526004588239ff8995ccef0871be3437dbe",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "d7a1ce930c243b35e6cc82e9b46d5d561a961d0b9a98660aca3ce1b73492f06e",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "e7d1a9a6b630505a45ea6b0a928e74edc3ceb18791c478376c3d4b63f81350f8",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
