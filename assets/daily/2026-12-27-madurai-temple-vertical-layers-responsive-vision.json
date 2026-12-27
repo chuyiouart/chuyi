@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "agent_prompt": "[480]\nInspect this exact 480px WebP derivative as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the architectural subject remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).\n\n[768]\nInspect this exact 768px WebP derivative as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the architectural subject remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).\n\n[1280]\nInspect this exact 1280px WebP derivative as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the architectural subject remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).\n\n[fallback]\nInspect this exact JPEG fallback as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the architectural subject remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).",
+  "agent_prompt_sha256": "d7bc2cd6f1c7a907bcebdacd82eb4b4ec1c1ae6cd0520301d0f32fba502b538f",
+  "agent_output": "[480]\n{\"asset\":\"480\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"The full temple court remains legible at mobile scale: the illuminated masonry and vimana on the left, the dark colonnade on the right, the paving, and the distant cross-gallery are distinct. Fine historic photographic grain is natural to the source; no visible blocking, ringing, banding, stretching, cropping, decoding failure, or resize artifact is present.\"}\n\n[768]\n{\"asset\":\"768\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"The left wall courses and tower ornament, repeated right-hand columns, central sky opening, and receding stone pavement are clear at mobile scale. Tonal transitions remain continuous, with no visible compression blocks, halos, banding, distortion, crop loss, or decoding artifact.\"}\n\n[1280]\n{\"asset\":\"1280\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"Architectural edges, carved tower detail, colonnade rhythm, paving joints, and the distant gallery remain clear when scaled for mobile viewing. The image preserves the source photograph’s grain without visible WebP blocking, ringing, banding, stretching, clipping, or decode defects.\"}\n\n[fallback]\n{\"asset\":\"fallback\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"The JPEG fallback clearly presents the illuminated left architecture, dark right colonnade, central negative space, and receding court at mobile scale. Natural historic print texture is retained; no visible abnormal blur, blocking, ringing, banding, stretching, crop loss, or decoding defect is present.\"}",
+  "agent_output_sha256": "4ea90fd26fc4868c52abfa5741380a8167bb1a57920891b0f68a25748f25e7e8",
+  "results": {
+    "480": {
+      "image_sha256": "77f0888bbaf172b9343fca3e68fa899d2a4d30ded5bbf460c84f4d9c31edd7b3",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "37df4d47a0e6986f168f6db59990fe53a78a662c560f0ecc42b06dd15b33400a",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "2a1a7d69e59af43acb83775aa4a7ba4dc2c03ca822a18a366243759ebd4cf3a0",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "7909b6b9d3cfae6bdeb42acb70be72d8ea60264b0268abba94120c3ae2715366",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}

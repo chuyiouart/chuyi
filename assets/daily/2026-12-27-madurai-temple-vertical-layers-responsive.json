@@ -1,0 +1,74 @@
+{
+  "derivatives": [
+    {
+      "budget_bytes": 184320,
+      "bytes": 50246,
+      "format": "webp",
+      "height": 603,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-27-madurai-temple-vertical-layers-480.webp",
+      "quality": 84,
+      "sha256": "77f0888bbaf172b9343fca3e68fa899d2a4d30ded5bbf460c84f4d9c31edd7b3",
+      "width": 480
+    },
+    {
+      "budget_bytes": 460800,
+      "bytes": 116076,
+      "format": "webp",
+      "height": 965,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-27-madurai-temple-vertical-layers-768.webp",
+      "quality": 84,
+      "sha256": "37df4d47a0e6986f168f6db59990fe53a78a662c560f0ecc42b06dd15b33400a",
+      "width": 768
+    },
+    {
+      "budget_bytes": 819200,
+      "bytes": 305160,
+      "format": "webp",
+      "height": 1609,
+      "mime": "image/webp",
+      "page_use": "hero",
+      "path": "assets/daily/2026-12-27-madurai-temple-vertical-layers-1280.webp",
+      "quality": 84,
+      "sha256": "2a1a7d69e59af43acb83775aa4a7ba4dc2c03ca822a18a366243759ebd4cf3a0",
+      "width": 1280
+    }
+  ],
+  "effective_date": "2026-08-12",
+  "expected_text": [],
+  "fallback": {
+    "bytes": 420335,
+    "format": "jpeg",
+    "height": 1609,
+    "mime": "image/jpeg",
+    "page_use": "fallback",
+    "path": "assets/daily/2026-12-27-madurai-temple-vertical-layers-fallback.jpg",
+    "quality": 84,
+    "sha256": "7909b6b9d3cfae6bdeb42acb70be72d8ea60264b0268abba94120c3ae2715366",
+    "width": 1280
+  },
+  "original_bytes": 3022324,
+  "original_height": 3400,
+  "original_path": "assets/daily/2026-12-27-madurai-temple-vertical-layers.jpg",
+  "original_sha256": "032f3843bcf66ac0468ccbaaec564f5cc881ea4d96e7f846ff9ee065c2d7af8c",
+  "original_url": "https://openaccess-cdn.clevelandart.org/2020.209/2020.209_print.jpg",
+  "original_width": 2705,
+  "page_role": "hero",
+  "qa_policy": {
+    "artifacts_must_be_false": true,
+    "ocr_exact_match": "N/A",
+    "ocr_reason": "official_collection_image_has_no_GPT_generated_text",
+    "receipt_must_bind_prompt_and_every_asset_sha256": true,
+    "vision_mobile_readable_required": true
+  },
+  "qa_receipt_path": "assets/daily/2026-12-27-madurai-temple-vertical-layers-responsive-vision.json",
+  "qa_receipts": {},
+  "require_text_qa": false,
+  "schema_version": 1,
+  "sizes": "(max-width: 680px) 100vw, 70vw",
+  "source_preserved": true,
+  "srcset": "2026-12-27-madurai-temple-vertical-layers-480.webp?v=77f0888bbaf1 480w, 2026-12-27-madurai-temple-vertical-layers-768.webp?v=37df4d47a0e6 768w, 2026-12-27-madurai-temple-vertical-layers-1280.webp?v=2a1a7d69e59a 1280w"
+}
