@@ -4368,7 +4368,7 @@
     "title": "包装和说明，要跟实物对上",
     "summary": "拿当前版本的实物走一遍装入和取出，确认受力、避让、手指位与说明内容都对得上。",
     "writing_policy_version": "ip-workshop-plain-language-v1",
-    "cover": "./assets/updates/2026-12-27/02-core-explanation-fallback.png?v=73498905dc6c",
+    "cover": "./assets/updates/2026-12-27/01-website-hero-fallback.png?v=09e151f81026",
     "published": true,
     "url": "./updates/2026-12-27-match-package-instructions-to-current-object.html",
     "status": "published",
@@ -4376,21 +4376,20 @@
     "course_stage": "Day 4 / Gate 4",
     "editorial_angle": "约束比较",
     "source_id": "workshop:2026-12-27",
-    "media_status": "partial",
+    "media_status": "complete",
     "passedRoles": [
+      "website_hero",
       "core_explanation",
       "real_application",
       "social_promotion"
     ],
-    "pendingRoles": [
-      "website_hero"
-    ],
+    "pendingRoles": [],
     "coverImage": {
-      "srcset": "./assets/updates/2026-12-27/02-core-explanation-480.webp?v=ffdaab574b7a 480w, ./assets/updates/2026-12-27/02-core-explanation-768.webp?v=90311d8bd774 768w",
-      "sizes": "(max-width: 680px) 100vw, 50vw",
-      "fallback": "./assets/updates/2026-12-27/02-core-explanation-fallback.png?v=73498905dc6c",
-      "width": 768,
-      "height": 768
+      "srcset": "./assets/updates/2026-12-27/01-website-hero-480.webp?v=e6501728c329 480w, ./assets/updates/2026-12-27/01-website-hero-768.webp?v=72d580d655d0 768w, ./assets/updates/2026-12-27/01-website-hero-1280.webp?v=97b0a358ae60 1280w",
+      "sizes": "(max-width: 680px) 100vw, 760px",
+      "fallback": "./assets/updates/2026-12-27/01-website-hero-fallback.png?v=09e151f81026",
+      "width": 960,
+      "height": 540
     }
   },
   {
