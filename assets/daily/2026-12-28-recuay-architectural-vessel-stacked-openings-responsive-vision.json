@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "agent_prompt": "[480]\nInspect this exact 480px WebP derivative as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the ceramic architectural vessel remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).\n\n[768]\nInspect this exact 768px WebP derivative as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the ceramic architectural vessel remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).\n\n[1280]\nInspect this exact 1280px WebP derivative as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the ceramic architectural vessel remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).\n\n[fallback]\nInspect this exact JPEG fallback as it would appear scaled on a mobile screen. This is an official museum collection photograph with no GPT-generated text, so OCR exact match is N/A. Determine whether the ceramic architectural vessel remains clear and readable and whether there are any visible compression, resizing, banding, ringing, blocking, or other artifacts. Return a concise asset-specific finding and explicit values for vision_mobile_readable (true/false), artifacts (true/false), and ocr_exact_match (N/A).",
+  "agent_prompt_sha256": "c88e351df6ff068e806951a8419ffeedfe99561465d6edaebb3787ad32add1eb",
+  "agent_output": "[480]\n{\"asset\":\"480\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"The stacked vessel body, upper architectural block, pitched roof, central doorway, three visible heads, and black-white-red painted motifs remain distinct at mobile scale. Fine ceramic surface wear is natural to the object; no visible blocking, ringing, banding, stretching, crop loss, or decoding defect is present.\"}\n\n[768]\n{\"asset\":\"768\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"The lower vessel, projecting platform, upper wall, roof opening, figures, doorway, and separate painted panels are clearly readable at mobile scale. Edges and tonal gradients remain clean, with no visible compression blocks, halos, banding, distortion, unintended blur, or resize artifact.\"}\n\n[1280]\n{\"asset\":\"1280\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"Architectural tiers, roof ridge, modeled heads, recessed doorway, geometric border, animal-like wall motifs, and the large lower face design remain sharply distinguishable when scaled for mobile viewing. The image shows no visible WebP blocking, ringing, banding, stretching, clipping, or decode defect.\"}\n\n[fallback]\n{\"asset\":\"fallback\",\"vision_mobile_readable\":true,\"artifacts\":false,\"ocr_exact_match\":\"N/A\",\"observation\":\"The JPEG fallback clearly presents the full vessel silhouette, stacked construction, roof and openings, figures, and painted surface organization at mobile scale. Natural clay texture and age-related wear are retained; no visible abnormal blur, blocking, ringing, banding, distortion, crop loss, or decoding defect is present.\"}",
+  "agent_output_sha256": "9553fc29e73b39e2f32732b97951e9d170ea9cb41c217f3fb5b4e9f6b58e7e55",
+  "results": {
+    "480": {
+      "image_sha256": "56d63125b9bdddd254176f2740b296f8eefd92fccc57d5761d8917bd77ad78eb",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "768": {
+      "image_sha256": "58bdf12df0b4ca98b445808692a2e11902c791b944f0189673dab2ada2657608",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "1280": {
+      "image_sha256": "0c98e4ab3c96bdc2ec3043542b13b2c73d7b2a1d887f2632bfa3fc0c10162bcd",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    },
+    "fallback": {
+      "image_sha256": "cbd1a3ec09eb1cf9d39929969d5064bdac6ec0ceb088621757170354da8b50f1",
+      "ocr_exact_match": "N/A",
+      "vision_mobile_readable": true,
+      "artifacts": false
+    }
+  }
+}
